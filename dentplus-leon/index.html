@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta de rediseño · Clínica Dental Dentplus León (demo)</title>
+<meta name="description" content="Propuesta conceptual de rediseño web preparada por Hoijtink Digital para Clínica Dental Dentplus (León). No es la web oficial.">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>
+:root{--ink:#0f2a33;--teal:#0e7c7b;--teal-d:#0a5d5c;--mint:#d9f2ee;--cream:#fbf8f3;--line:#e3ebe9;--muted:#5d7379}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.6 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--cream)}
+a{color:inherit}
+.concept{background:#0f2a33;color:#cfe7e3;font-size:12.5px;text-align:center;padding:7px 12px}
+.concept b{color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:50;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:28px;height:74px}
+.logo{display:flex;align-items:center;gap:10px;font:700 22px Fraunces,serif;text-decoration:none}
+.logo span span{color:var(--teal)}
+.logo-mark{width:36px;height:36px;border-radius:11px;background:var(--teal);display:grid;place-items:center}
+.nav ul{display:flex;gap:24px;list-style:none;margin:0 0 0 auto;padding:0;font-weight:500;font-size:15px}
+.nav ul a{text-decoration:none;opacity:.8}.nav ul a:hover{opacity:1;color:var(--teal)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:13px 22px;font:700 15px Manrope,sans-serif;text-decoration:none;cursor:pointer;transition:.2s}
+.btn-p{background:var(--teal);color:#fff}.btn-p:hover{background:var(--teal-d)}
+.btn-o{background:transparent;border:1.5px solid var(--ink)}.btn-o:hover{background:var(--ink);color:#fff}
+.urg{background:var(--mint);font-size:14px}
+.urg .wrap{display:flex;gap:10px;align-items:center;justify-content:center;padding:9px 24px;flex-wrap:wrap}
+.urg b{color:var(--teal-d)}
+.hero{padding:70px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:16px}
+h1{font:600 clamp(40px,5.6vw,68px)/1.04 Fraunces,serif;margin:0 0 22px;letter-spacing:-.02em}
+h1 em{font-style:italic;color:var(--teal)}
+.lead{font-size:19px;color:var(--muted);max-width:540px;margin:0 0 30px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap}
+.trust div{font-size:13.5px;color:var(--muted)}.trust b{display:block;font:600 24px Fraunces,serif;color:var(--ink)}
+.hero-art{position:relative;aspect-ratio:1/1.05;border-radius:36px;background:linear-gradient(160deg,#cdebe6,#9fd6cf 60%,#0e7c7b);overflow:hidden}
+.hero-art svg{position:absolute;inset:0;width:100%;height:100%}
+.float{position:absolute;background:#fff;border-radius:18px;padding:14px 16px;box-shadow:0 18px 40px -18px rgba(15,42,51,.45);font-size:13.5px}
+.float b{display:block;font-size:15px}
+.f1{left:18px;bottom:40px}.f2{right:18px;top:26px}
+section{padding:80px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px;flex-wrap:wrap}
+h2{font:600 clamp(30px,3.6vw,44px)/1.1 Fraunces,serif;margin:0;letter-spacing:-.01em;max-width:640px}
+.sec-head p{max-width:420px;color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(15,42,51,.35);border-color:#bfe1dc}
+.ico{width:46px;height:46px;border-radius:14px;background:var(--mint);display:grid;place-items:center;margin-bottom:16px;color:var(--teal-d)}
+.card h3{font:600 20px Fraunces,serif;margin:0 0 6px}
+.card p{font-size:14.5px;color:var(--muted);margin:0}
+.plans{background:var(--ink);color:#e6f3f1;border-radius:40px;margin:0 16px}
+.plans h2{color:#fff}.plans .sec-head p{color:#a9c6c2}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.plan{background:#163a45;border:1px solid #24505c;border-radius:24px;padding:28px}
+.plan .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:#0e7c7b;color:#fff;border-radius:999px;padding:5px 10px;margin-bottom:16px}
+.plan h3{font:600 24px Fraunces,serif;margin:0 0 8px;color:#fff}
+.plan .price{font:600 34px Fraunces,serif;color:#7fe0d4;margin:8px 0}
+.plan ul{padding-left:18px;margin:12px 0 0;font-size:14.5px;color:#bcd6d2}
+.small{font-size:12.5px;color:#88a8a3;margin-top:24px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+.step{position:relative;padding-top:56px}
+.step:before{counter-increment:s;content:"0" counter(s);position:absolute;top:0;font:600 40px Fraunces,serif;color:var(--teal)}
+.step h3{font:600 21px Fraunces,serif;margin:0 0 6px}.step p{color:var(--muted);margin:0}
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.info{background:var(--mint);border-radius:28px;padding:32px}
+.info h3{font:600 24px Fraunces,serif;margin:0 0 14px}
+.row{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #bfe1dc;font-size:15px}.row:last-child{border:0}
+.row b{min-width:96px}
+form.cita{background:#fff;border:1px solid var(--line);border-radius:28px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form.cita h3{grid-column:1/-1;font:600 26px Fraunces,serif;margin:0}
+form.cita p{grid-column:1/-1;margin:-6px 0 4px;color:var(--muted);font-size:14.5px}
+label{font-size:13px;font-weight:700;display:flex;flex-direction:column;gap:6px}
+input,select,textarea{font:inherit;font-weight:400;border:1.5px solid var(--line);border-radius:12px;padding:12px;background:#fbfdfc}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal)}
+.full{grid-column:1/-1}
+.ok{display:none;grid-column:1/-1;background:var(--mint);border-radius:14px;padding:14px;font-size:14.5px}
+details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+summary:after{content:"+";color:var(--teal);font-size:22px;line-height:1}details[open] summary:after{content:"–"}
+details p{color:var(--muted);margin:10px 0 0}
+.botcta{display:flex;align-items:center;gap:24px;background:linear-gradient(120deg,#0e7c7b,#0a5d5c);color:#fff;border-radius:28px;padding:30px 34px;margin-top:30px;flex-wrap:wrap}
+.botcta h3{font:600 26px Fraunces,serif;margin:0 0 4px}.botcta p{margin:0;opacity:.85}
+.botcta .btn{background:#fff;color:var(--teal-d);margin-left:auto}
+footer{background:var(--ink);color:#a9c6c2;padding:50px 0 110px;font-size:14px;margin-top:40px}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;font:600 18px Fraunces,serif;margin:0 0 10px}
+.disc{grid-column:1/-1;border-top:1px solid #24505c;padding-top:18px;font-size:12.5px}
+.mbar{display:none}
+@media (max-width:960px){.hero .wrap,.book{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.pgrid,.steps{grid-template-columns:1fr}.nav ul{display:none}.hero-art{max-width:520px}footer .wrap{grid-template-columns:1fr}}
+@media (max-width:600px){.grid{grid-template-columns:1fr}form.cita{grid-template-columns:1fr}.nav .btn{display:none}section{padding:56px 0}.plans{margin:0;border-radius:28px}
+.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding:10px;gap:10px}.mbar a{flex:1;justify-content:center}
+.hd-bot-launch{bottom:84px!important}}
+</style>
+</head>
+<body>
+<div class="concept">🔎 <b>Propuesta conceptual de rediseño</b> preparada por Hoijtink Digital para Clínica Dental Dentplus. No es la web oficial de la clínica.</div>
+<header><div class="wrap nav">
+  <a class="logo" href="#"><span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 3c-2.2-1.3-6.5-1.2-7.6 2.3-1 3.3.6 6.2 1.4 9.4.6 2.4.8 6.3 2.7 6.3 1.6 0 1.8-3.4 2.3-5 .3-1 .7-1.3 1.2-1.3s.9.3 1.2 1.3c.5 1.6.7 5 2.3 5 1.9 0 2.1-3.9 2.7-6.3.8-3.2 2.4-6.1 1.4-9.4C18.5 1.8 14.2 1.7 12 3z"/></svg></span><span>Dent<span>plus</span></span></a>
+  <ul><li><a href="#tratamientos">Tratamientos</a></li><li><a href="#planes">Planes y precios</a></li><li><a href="#visita">Primera visita</a></li><li><a href="#faq">Dudas</a></li><li><a href="#cita">Contacto</a></li></ul>
+  <a class="btn btn-p" href="#cita">Pedir cita</a>
+</div></header>
+<div class="urg"><div class="wrap">🦷 <span><b>¿Dolor o urgencia?</b> Te atendemos el mismo día:</span> <a href="tel:+34987262579"><b>987 262 579</b></a></div></div>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Clínica dental en el centro de León</span>
+    <h1>Implantes, ortodoncia y estética dental <em>con calma</em> y sin sorpresas.</h1>
+    <p class="lead">Primera visita y presupuesto sin coste, financiación propia sin bancos y un equipo que te explica cada paso antes de empezar.</p>
+    <div class="hero-ctas"><a class="btn btn-p" href="#cita">Reservar primera visita gratis</a><a class="btn btn-o" href="#" data-open-bot="¿Cuánto cuesta un implante?">Preguntar al asistente</a></div>
+    <div class="trust"><div><b>Mismo día</b>urgencias dentales</div><div><b>0 €</b>primera visita y estudio</div><div><b>59 €/mes</b>ortodoncia sin bancos</div></div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 500 525"><defs><radialGradient id="g" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+      <circle cx="250" cy="230" r="210" fill="url(#g)"/><circle cx="250" cy="250" r="150" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 10"/>
+      <path d="M250 120c-30-18-92-17-108 33-14 47 9 89 20 134 9 34 12 90 39 90 23 0 26-49 33-71 4-14 10-19 16-19s12 5 16 19c7 22 10 71 33 71 27 0 30-56 39-90 11-45 34-87 20-134-16-50-78-51-108-33z" fill="#fff"/>
+      <path d="M205 160c10-10 30-12 45-4" stroke="#9fd6cf" stroke-width="8" stroke-linecap="round" fill="none"/>
+      <g fill="#fff" opacity=".9"><path d="M392 92l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/><path d="M100 380l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/></g>
+    </svg>
+    <div class="float f1"><b>Plan Renove</b>Cambia tu dentadura por implantes</div>
+    <div class="float f2"><b>★ Sin coste</b>Estudio de ortodoncia invisible</div>
+  </div>
+</div></section>
+
+<section id="tratamientos"><div class="wrap">
+  <div class="sec-head"><h2>Todo lo que tu boca necesita, en una sola clínica</h2><p>Explicado de forma sencilla para que sepas qué tratamiento te conviene antes de venir.</p></div>
+  <div class="grid">
+    <div class="card"><div class="ico">◎</div><h3>Implantes</h3><p>Convencionales, inmediatos y sin cirugía abierta cuando el caso lo permite.</p></div>
+    <div class="card"><div class="ico">≋</div><h3>Ortodoncia invisible</h3><p>Alineadores transparentes con estudio fotográfico inicial sin coste.</p></div>
+    <div class="card"><div class="ico">▣</div><h3>Ortodoncia convencional</h3><p>Para niños y adultos, con cuota mensual fija y sin financiación bancaria.</p></div>
+    <div class="card"><div class="ico">✦</div><h3>Blanqueamiento LED</h3><p>Sonrisa más luminosa en consulta, con revisión previa incluida.</p></div>
+    <div class="card"><div class="ico">◐</div><h3>Periodoncia</h3><p>Tratamiento de encías, sangrado y enfermedad periodontal. Injertos de encía.</p></div>
+    <div class="card"><div class="ico">◍</div><h3>Endodoncia</h3><p>Salvamos el diente natural cuando el nervio está dañado.</p></div>
+    <div class="card"><div class="ico">⌓</div><h3>Prótesis y coronas</h3><p>Fijas, removibles, coronas y puentes. Gerodontología para mayores.</p></div>
+    <div class="card"><div class="ico">☾</div><h3>Bruxismo y otros</h3><p>Sensibilidad, halitosis, bruxismo y trastornos del sueño.</p></div>
+  </div>
+</div></section>
+
+<section id="planes" class="plans"><div class="wrap">
+  <div class="sec-head"><h2>Planes claros. Precios desde el primer día.</h2><p>Mostrar precios orientativos genera confianza y filtra mejor las consultas que llegan a recepción.</p></div>
+  <div class="pgrid">
+    <div class="plan"><span class="tag">Más pedido</span><h3>Ortodoncia</h3><div class="price">59 €/mes</div><p>Entrada + 24 cuotas, sin financiación bancaria.</p><ul><li>Niños y adultos</li><li>Opción sin entrada</li><li>Primera visita sin coste</li></ul></div>
+    <div class="plan"><span class="tag">Implantes</span><h3>Plan Renove</h3><div class="price">Hasta 1.000 €</div><p>de valoración por tu dentadura antigua (Plan Renove Plus).</p><ul><li>2 implantes + prótesis con sistema Locator</li><li>Rehabilitación de porcelana sobre 4 o 6 implantes</li><li>Estudio y presupuesto gratis</li></ul></div>
+    <div class="plan"><span class="tag">Básicos</span><h3>Empastes y estética</h3><div class="price">desde 49 €</div><p>Empaste simple. Blanqueamiento LED con 10 % de descuento.</p><ul><li>Revisión y presupuesto sin cargo</li><li>Urgencias el mismo día</li></ul></div>
+  </div>
+  <p class="small">Precios y promociones tomados de la web actual de la clínica a modo de ejemplo. En la versión definitiva se revisan con el equipo.</p>
+</div></section>
+
+<section id="visita"><div class="wrap">
+  <div class="sec-head"><h2>Tu primera visita, paso a paso</h2><p>Quitar la incertidumbre es la mejor forma de que un paciente se decida a llamar.</p></div>
+  <div class="steps">
+    <div class="step"><h3>Reserva en 1 minuto</h3><p>Por teléfono, con el formulario o desde el asistente, a cualquier hora.</p></div>
+    <div class="step"><h3>Diagnóstico sin coste</h3><p>Revisión, fotografías y explicación de las opciones con lenguaje claro.</p></div>
+    <div class="step"><h3>Presupuesto cerrado</h3><p>Sabes lo que pagas y cómo: cuota mensual, entrada o pago único.</p></div>
+  </div>
+  <div class="botcta"><div><h3>¿Dudas a las 23:00? El asistente responde.</h3><p>Precios orientativos, tratamientos, horarios y solicitud de cita, sin esperar a que abra la clínica.</p></div><a class="btn" href="#" data-open-bot="Quiero pedir cita">Probar el asistente</a></div>
+</div></section>
+
+<section id="cita"><div class="wrap book">
+  <div class="info"><h3>Clínica Dental Dentplus</h3>
+    <div class="row"><b>Dirección</b><span>C/ Burgo Nuevo, 14 – 2º I<br>24001 León</span></div>
+    <div class="row"><b>Teléfono</b><span><a href="tel:+34987262579">987 262 579</a> (también urgencias)</span></div>
+    <div class="row"><b>Email</b><span>info@dentplus.es</span></div>
+    <div class="row"><b>Horario</b><span>L–J: 10:00–13:30 y 16:00–20:00<br>V: 10:00–13:30</span></div>
+  </div>
+  <form class="cita" onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
+    <h3>Solicita tu cita</h3><p>Te llamamos para confirmar el día y la hora.</p>
+    <label>Nombre<input required placeholder="Tu nombre"></label>
+    <label>Teléfono<input required type="tel" placeholder="6XX XXX XXX"></label>
+    <label>Motivo<select><option>Primera visita / revisión</option><option>Implantes</option><option>Ortodoncia invisible</option><option>Blanqueamiento</option><option>Dolor o urgencia</option></select></label>
+    <label>Preferencia<select><option>Mañana</option><option>Tarde</option></select></label>
+    <label class="full">Comentario (opcional)<textarea rows="3" placeholder="Cuéntanos brevemente qué te pasa"></textarea></label>
+    <button class="btn btn-p full">Enviar solicitud</button>
+    <div class="ok">✅ Demostración: en la web real, la solicitud llegaría a recepción y al paciente le llegaría un aviso de confirmación. En esta demo no se envía nada.</div>
+  </form>
+</div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>Preguntas frecuentes</h2></div>
+  <details><summary>¿La primera visita tiene coste?</summary><p>No. La primera visita, la revisión y el presupuesto son sin cargo.</p></details>
+  <details><summary>¿Puedo pagar la ortodoncia a plazos sin pedir un préstamo?</summary><p>Sí. La clínica ofrece una cuota de 59 €/mes durante 24 meses sin financiación bancaria, con o sin entrada.</p></details>
+  <details><summary>Tengo dolor, ¿me podéis ver hoy?</summary><p>Las urgencias se atienden el mismo día, encajándolas entre citas. Llama al 987 262 579.</p></details>
+  <details><summary>Llevo dentadura postiza, ¿puedo pasarme a implantes?</summary><p>Con el Plan Renove te valoramos la dentadura antigua y estudiamos la rehabilitación sobre implantes.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <div><h4>Dentplus · León</h4>C/ Burgo Nuevo, 14 – 2º I, 24001 León · 987 262 579</div>
+  <div><h4>Tratamientos</h4>Implantes · Ortodoncia · Estética</div>
+  <div><h4>Horario</h4>L–J 10–13:30 / 16–20 · V 10–13:30</div>
+  <div class="disc">Propuesta conceptual de rediseño preparada por Hoijtink Digital. Ilustraciones y textos propios; los datos de contacto, tratamientos y promociones proceden de la web pública actual de la clínica y deben validarse antes de publicar. No es la web oficial de Clínica Dental Dentplus.</div>
+</div></footer>
+<div class="mbar"><a class="btn btn-o" href="tel:+34987262579">Llamar</a><a class="btn btn-p" href="#cita">Pedir cita</a></div>
+
+<script>
+window.BOT_CONFIG = {
+  brand: 'Clínica Dental Dentplus', botName: 'Asistente Dentplus', avatar: '🦷', subtitle: 'Responde al instante, también fuera de horario',
+  accent: '#0e7c7b', quickText: '#0a5d5c', headBg: 'linear-gradient(135deg,#0e7c7b,#0f2a33)', font: 'Manrope,system-ui,sans-serif', launchLabel: '¿Dudas? Pregunta',
+  greeting: ['¡Hola! 👋 Soy el asistente de Dentplus.', 'Puedo explicarte tratamientos y precios orientativos, contarte el horario o ayudarte a pedir cita. ¿Qué necesitas?'],
+  quick: ['Pedir cita', 'Precio de implantes', 'Ortodoncia invisible', 'Tengo dolor', 'Horario y dirección'],
+  quickMap: { 'Pedir cita': 'cita', 'Precio de implantes': 'implantes', 'Ortodoncia invisible': 'orto', 'Tengo dolor': 'urg', 'Horario y dirección': 'horario', 'Hablar con recepción': 'humano', 'Financiación': 'fin' },
+  intents: [
+    { id: 'cita', k: ['cita', 'reservar', 'pedir hora', 'primera visita', 'revision'], flow: 'cita' },
+    { id: 'implantes', k: ['implante', 'dentadura', 'renove', 'protesis', 'me falta un diente', 'muela'], a: ['Hacemos implantes convencionales, inmediatos y, cuando el caso lo permite, sin cirugía abierta.', 'Si llevas dentadura, el <b>Plan Renove</b> incluye 2 implantes + prótesis con sistema Locator, y el <b>Renove Plus</b> valora tu dentadura antigua en hasta 1.000 € al pasar a una rehabilitación sobre 4 o 6 implantes.', 'El precio exacto depende de tu caso, por eso el estudio y el presupuesto son <b>gratis</b>. ¿Te reservo una valoración?'], quick: ['Pedir cita', 'Financiación', 'Hablar con recepción'] },
+    { id: 'orto', k: ['ortodoncia', 'invisible', 'alineador', 'brackets', 'aparato', 'dientes torcidos'], a: ['Tenemos ortodoncia invisible y convencional para niños y adultos.', 'En ortodoncia invisible la <b>primera visita y el estudio fotográfico son sin coste</b>. Además hay cuota de <b>59 €/mes durante 24 meses</b> sin financiación bancaria (también sin entrada).'], quick: ['Pedir cita', 'Financiación'] },
+    { id: 'fin', k: ['financ', 'plazos', 'cuota', 'pagar', 'mensual'], a: 'Ofrecemos pago a plazos <b>sin bancos</b>: por ejemplo, ortodoncia por 59 €/mes durante 24 meses. En implantes te proponemos el plan de pago junto al presupuesto, que es gratuito.' },
+    { id: 'precio', k: ['precio', 'cuanto cuesta', 'cuesta', 'tarifa', 'empaste', 'blanqueamiento'], a: ['Algunos precios orientativos:', '<ul><li>Empaste simple: desde 49 €</li><li>Blanqueamiento LED: 10 % de descuento</li><li>Ortodoncia: 59 €/mes</li><li>Primera visita y presupuesto: gratis</li></ul>', '¿Sobre qué tratamiento quieres saber más?'], quick: ['Precio de implantes', 'Ortodoncia invisible', 'Pedir cita'] },
+    { id: 'urg', k: ['dolor', 'urgencia', 'urgente', 'me duele', 'flemon', 'se me ha roto', 'roto', 'hinchado'], a: ['Siento que estés así. 😟 Las urgencias se atienden <b>el mismo día</b>, encajándote entre citas.', 'Lo más rápido es llamar al <b>987 262 579</b>. Si es fuera de horario, déjame tus datos y la clínica te llamará a primera hora.'], quick: ['Pedir cita', 'Horario y dirección'] },
+    { id: 'horario', k: ['horario', 'abierto', 'abris', 'hora', 'direccion', 'donde', 'ubicacion', 'como llegar'], a: ['📍 C/ Burgo Nuevo, 14 – 2º I, 24001 León (centro).', '🕘 Lunes a jueves de 10:00 a 13:30 y de 16:00 a 20:00. Viernes de 10:00 a 13:30.', '📞 987 262 579'] },
+    { id: 'seguro', k: ['seguro', 'asisa', 'mutua', 'aseguradora', 'poliza'], a: 'La clínica figura en el cuadro médico dental de ASISA en León. Para otras aseguradoras, recepción te lo confirma al pedir cita. ¿Quieres que te ayude a reservar?', quick: ['Pedir cita', 'Hablar con recepción'] },
+    { id: 'humano', k: ['persona', 'humano', 'recepcion', 'llamar', 'hablar con alguien'], a: ['Claro. En la versión real, aquí pasaría la conversación a recepción con todo el historial, para que no tengas que repetir nada.', 'Mientras tanto: 📞 987 262 579 · ✉️ info@dentplus.es'] },
+    { id: 'gracias', k: ['gracias', 'genial', 'perfecto', 'vale'], a: '¡A ti! Si te surge cualquier otra duda, aquí estoy. 😊' }
+  ],
+  flows: {
+    cita: {
+      intro: 'Perfecto, te ayudo a pedir cita. Son 4 preguntas rápidas.',
+      steps: [
+        { field: 'motivo', q: '¿Cuál es el motivo de la visita?', options: ['Revisión / primera visita', 'Implantes', 'Ortodoncia', 'Dolor o urgencia', 'Blanqueamiento'] },
+        { field: 'nombre', q: '¿Cómo te llamas?' },
+        { field: 'tel', q: (d) => `Gracias, ${d.nombre.split(' ')[0]}. ¿En qué teléfono te llamamos para confirmar?`, validate: (t) => (t.replace(/\D/g, '').length < 9 ? 'Parece que faltan cifras. ¿Me lo escribes de nuevo? (9 dígitos)' : null) },
+        { field: 'franja', q: '¿Prefieres mañana o tarde?', options: ['Mañana', 'Tarde', 'Me da igual'] }
+      ],
+      done: (d) => ({
+        msgs: [`¡Listo, ${d.nombre.split(' ')[0]}! Así llegaría tu solicitud al equipo de la clínica:`],
+        card: { title: 'Nueva solicitud de cita', rows: [['Paciente', d.nombre], ['Teléfono', d.tel], ['Motivo', d.motivo], ['Preferencia', d.franja], ['Prioridad', /dolor|urgencia/i.test(d.motivo) ? '🔴 Urgente: mismo día' : 'Normal']], note: 'Demostración: no se ha enviado nada. En producción se registraría en la agenda o el CRM de la clínica.' },
+        after: ['¿Te ayudo con algo más?']
+      })
+    }
+  },
+  fallback: ['No estoy seguro de haberte entendido. 🤔', 'Puedo ayudarte con tratamientos, precios orientativos, urgencias, horario o pedir cita. Y si prefieres, te paso con recepción.'],
+  fallbackQuick: ['Pedir cita', 'Precio de implantes', 'Tengo dolor', 'Hablar con recepción']
+};
+</script>
+<script src="../assets/chatbot.js"></script>
+</body>
+</html>

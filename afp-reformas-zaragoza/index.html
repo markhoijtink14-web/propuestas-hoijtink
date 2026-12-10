@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta de rediseño · Reformas AFP Zaragoza (demo)</title>
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>
+:root{--ch:#16181b;--ch2:#212429;--or:#ff6a1a;--or-d:#e0560a;--bone:#f1efea;--line:#2e3238;--mut:#9aa0a8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.6 Archivo,system-ui,sans-serif;color:var(--ch);background:var(--bone)}
+a{color:inherit;text-decoration:none}
+.concept{background:var(--or);color:#16181b;font-size:12.5px;text-align:center;padding:7px 12px;font-weight:600}
+.wrap{max-width:1240px;margin:0 auto;padding:0 26px}
+header{background:var(--ch);color:#fff;position:sticky;top:0;z-index:40}
+header .wrap{display:flex;align-items:center;height:76px;gap:30px}
+.logo{font:900 26px/1 Archivo;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;background:var(--or);display:grid;place-items:center;font-style:normal;color:var(--ch);font-size:15px}
+.logo small{font:600 11px Archivo;letter-spacing:.2em;color:var(--mut);display:block;margin-top:3px}
+nav{margin-left:auto;display:flex;gap:28px;font-weight:600;font-size:15px}nav a{color:#cfd3d8}nav a:hover{color:var(--or)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;padding:16px 24px;font:800 15px Archivo;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;transition:.2s}
+.btn-o{background:var(--or);color:var(--ch)}.btn-o:hover{background:#fff}
+.btn-w{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}.btn-w:hover{background:#fff;color:var(--ch)}
+.hero{background:var(--ch);color:#fff;padding:70px 0 0;overflow:hidden}
+.hero h1{font:900 clamp(46px,7.4vw,108px)/.9 Archivo;letter-spacing:-.045em;margin:0;text-transform:uppercase}
+.hero h1 span{color:var(--or)}
+.hero h1 .out{-webkit-text-stroke:2px #fff;color:transparent}
+.hrow{display:grid;grid-template-columns:1fr 380px;gap:50px;align-items:end;margin-top:40px;padding-bottom:60px}
+.hrow p{font-size:20px;color:#cfd3d8;max-width:620px;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.score{background:var(--ch2);border:1px solid var(--line);padding:26px}
+.score b{font:900 64px/1 Archivo;color:var(--or)}.score b small{font-size:24px;color:#fff}
+.score p{margin:8px 0 0;font-size:15px;color:var(--mut)}
+.ticker{background:var(--or);color:var(--ch);font:900 22px Archivo;text-transform:uppercase;white-space:nowrap;overflow:hidden;padding:16px 0}
+.ticker div{display:inline-block;animation:tk 30s linear infinite}
+@keyframes tk{to{transform:translateX(-50%)}}
+section{padding:96px 0}
+.lab{font:800 13px Archivo;letter-spacing:.2em;text-transform:uppercase;color:var(--or)}
+h2{font:900 clamp(36px,4.8vw,66px)/.95 Archivo;letter-spacing:-.035em;margin:12px 0 0;text-transform:uppercase}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:46px;flex-wrap:wrap}.sh p{max-width:420px;margin:0;color:#555b63}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#d8d4cc;border:2px solid #d8d4cc}
+.s{background:var(--bone);padding:34px 30px;position:relative;min-height:250px;transition:.25s}
+.s:hover{background:var(--ch);color:#fff}.s:hover p{color:var(--mut)}
+.s .n{font:900 56px/1 Archivo;color:#d8d4cc}.s:hover .n{color:var(--or)}
+.s h3{font:800 24px Archivo;margin:18px 0 8px;text-transform:uppercase;letter-spacing:-.01em}.s p{margin:0;color:#555b63;font-size:15.5px}
+.calc{background:var(--ch);color:#fff}
+.calc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.calc h2{color:#fff}
+.calc .intro{color:#cfd3d8;font-size:18px;margin:20px 0}
+.cbox{background:var(--ch2);border:1px solid var(--line);padding:32px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 22px}
+.opts button{background:transparent;border:1.5px solid var(--line);color:#fff;padding:14px;font:700 15px Archivo;cursor:pointer;text-align:left}
+.opts button.on{border-color:var(--or);background:rgba(255,106,26,.12);color:var(--or)}
+.cbox label{font:800 12px Archivo;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+input[type=range]{width:100%;accent-color:var(--or);margin:10px 0 22px}
+.m2{float:right;color:#fff;font-size:15px}
+.res{border-top:1px solid var(--line);padding-top:22px;margin-top:6px}
+.res b{font:900 46px/1 Archivo;color:var(--or);display:block;letter-spacing:-.02em}
+.res small{color:var(--mut);font-size:13px;display:block;margin-top:10px}
+.revs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.r{background:#fff;padding:26px;border-top:4px solid var(--or)}
+.r .st{color:var(--or);letter-spacing:3px}.r p{font-size:15.5px;margin:12px 0 16px}.r b{font-size:14px}
+.zones{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.zones span{border:2px solid var(--ch);padding:10px 16px;font:800 14px Archivo;text-transform:uppercase}
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--ch)}
+.p{padding:28px 26px 0 0}.p b{font:900 15px Archivo;color:var(--or)}.p h3{font:800 21px Archivo;text-transform:uppercase;margin:8px 0}.p p{margin:0;color:#555b63;font-size:15.5px}
+.ct{background:var(--or);color:var(--ch)}
+.ct .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+.ct h2{font-size:clamp(40px,5.4vw,76px)}
+.ct .d{font:700 18px/1.9 Archivo}
+.ct .btn-o{background:var(--ch);color:#fff}.ct .btn-o:hover{background:#000}
+footer{background:var(--ch);color:var(--mut);font-size:13.5px;padding:34px 0 100px}
+@media (max-width:980px){nav{display:none}.hrow,.calc .wrap,.ct .wrap{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.revs,.proc{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.svc,.revs,.proc{grid-template-columns:1fr}header .btn{display:none}section{padding:64px 0}.opts{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="concept">🔎 Propuesta conceptual de rediseño preparada por Hoijtink Digital para Reformas AFP Zaragoza. No es la web oficial de la empresa.</div>
+<header><div class="wrap">
+  <a class="logo" href="#"><i>AFP</i><span>REFORMAS<small>ZARAGOZA · DESDE HACE 15 AÑOS</small></span></a>
+  <nav><a href="#servicios">Servicios</a><a href="#calculadora">Calcula tu reforma</a><a href="#opiniones">Opiniones</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn btn-o" href="#calculadora">Presupuesto</a>
+</div></header>
+
+<section class="hero" style="padding-bottom:0"><div class="wrap">
+  <h1>Reformas <span>integrales</span><br>en Zaragoza <span class="out">sin sustos.</span></h1>
+  <div class="hrow">
+    <div><p>Pisos, baños, cocinas y locales. Equipo propio con arquitectos y aparejadores, presupuesto detallado sin compromiso y limpieza final incluida.</p>
+      <div class="cta"><a class="btn btn-o" href="#calculadora">Calcular mi reforma →</a><a class="btn btn-w" href="#" data-open-bot="Quiero un presupuesto">Hablar con el asistente</a></div></div>
+    <div class="score"><b>8,8<small>/10</small></b><p>Valoración media con 162 reseñas en el directorio Trustlocal. 15 años reformando viviendas y negocios en Zaragoza.</p></div>
+  </div>
+</div>
+<div class="ticker"><div>Reformas integrales ✦ Baños ✦ Cocinas ✦ Locales y oficinas ✦ Pintura ✦ Albañilería ✦ Carpintería ✦ Reformas integrales ✦ Baños ✦ Cocinas ✦ Locales y oficinas ✦ Pintura ✦ Albañilería ✦ Carpintería ✦&nbsp;</div></div>
+</section>
+
+<section id="servicios"><div class="wrap">
+  <div class="sh"><div><span class="lab">Qué hacemos</span><h2>Una sola empresa.<br>Toda la obra.</h2></div><p>Desde la demolición hasta la limpieza final: un único interlocutor y un presupuesto con cada partida explicada.</p></div>
+  <div class="svc">
+    <div class="s"><div class="n">01</div><h3>Reforma integral</h3><p>Demoliciones, instalaciones, redistribución, acabados y limpieza final.</p></div>
+    <div class="s"><div class="n">02</div><h3>Baños</h3><p>Baño completo o cambio de bañera por plato de ducha, con fontanería, alicatado y mampara.</p></div>
+    <div class="s"><div class="n">03</div><h3>Cocinas</h3><p>A medida: distribución, instalaciones, mobiliario y encimera.</p></div>
+    <div class="s"><div class="n">04</div><h3>Locales y oficinas</h3><p>Tiendas, oficinas y hostelería listas para abrir.</p></div>
+    <div class="s"><div class="n">05</div><h3>Pintura y albañilería</h3><p>Trabajos sueltos de pintura, albañilería y carpintería a medida.</p></div>
+    <div class="s"><div class="n">06</div><h3>Fachadas y obra nueva</h3><p>Rehabilitación de fachadas y construcción de vivienda nueva.</p></div>
+  </div>
+</div></section>
+
+<section class="calc" id="calculadora"><div class="wrap">
+  <div><span class="lab">Calculadora</span><h2>¿Cuánto cuesta tu reforma?</h2>
+    <p class="intro">Elige el tipo de obra y los metros: te damos una horquilla orientativa al momento. Después, un técnico visita la vivienda y cierra el presupuesto.</p>
+    <p style="color:var(--mut);font-size:14px">La calculadora convierte visitas curiosas en solicitudes cualificadas: la empresa recibe el tipo de obra, los metros y la horquilla que ya ha visto el cliente.</p></div>
+  <div class="cbox">
+    <label>Tipo de reforma</label>
+    <div class="opts" id="tipos"><button class="on" data-t="integral">Piso completo</button><button data-t="bano">Baño</button><button data-t="cocina">Cocina</button><button data-t="local">Local / oficina</button></div>
+    <label>Superficie <span class="m2" id="m2v">80 m²</span></label>
+    <input type="range" id="m2" min="4" max="250" value="80">
+    <label>Acabados</label>
+    <div class="opts" id="cal"><button data-c="0.9">Básicos</button><button class="on" data-c="1">Medios</button><button data-c="1.3">Altos</button></div>
+    <div class="res"><span style="color:var(--mut);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase">Estimación orientativa</span><b id="out">—</b>
+      <small>Rangos de ejemplo para esta demo, configurables con los precios reales de AFP. No es un presupuesto.</small>
+      <a class="btn btn-o" style="margin-top:18px;width:100%" href="#" id="toBot">Pedir visita técnica gratis</a></div>
+  </div>
+</div></section>
+
+<section id="opiniones"><div class="wrap">
+  <div class="sh"><div><span class="lab">Clientes</span><h2>Lo que dicen<br>de nosotros</h2></div><p>Opiniones publicadas en la web actual de la empresa (resumidas).</p></div>
+  <div class="revs">
+    <div class="r"><div class="st">★★★★★</div><p>Destaca el cuidado de los detalles, los materiales y el trato recibido.</p><b>Juan Sebastián F.</b></div>
+    <div class="r"><div class="st">★★★★★</div><p>Reforma de cocina y baño sin un solo conflicto y con limpieza final impecable.</p><b>EVT</b></div>
+    <div class="r"><div class="st">★★★★★</div><p>Presupuesto completo, bien explicado y a buen precio.</p><b>Alberto Á.</b></div>
+    <div class="r"><div class="st">★★★★★</div><p>Muy serios y profesionales.</p><b>Alexandru V.</b></div>
+  </div>
+  <div style="margin-top:60px"><span class="lab">Dónde trabajamos</span>
+    <div class="zones"><span>Casco Antiguo</span><span>Universidad</span><span>Delicias</span><span>Actur</span><span>San José</span><span>Las Fuentes</span><span>La Almunia de Doña Godina</span><span>Toda Zaragoza</span></div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="sh"><div><span class="lab">Proceso</span><h2>Así trabajamos</h2></div></div>
+  <div class="proc">
+    <div class="p"><b>01</b><h3>Visita</h3><p>Un técnico mide y escucha lo que necesitas.</p></div>
+    <div class="p"><b>02</b><h3>Presupuesto</h3><p>Detallado por partidas y sin compromiso.</p></div>
+    <div class="p"><b>03</b><h3>Obra</h3><p>Equipo propio y un único interlocutor.</p></div>
+    <div class="p"><b>04</b><h3>Entrega</h3><p>Revisión final y limpieza incluida.</p></div>
+  </div>
+</div></section>
+
+<section class="ct" id="contacto"><div class="wrap">
+  <div><span class="lab" style="color:var(--ch)">Contacto</span><h2>¿Empezamos tu reforma?</h2></div>
+  <div><div class="d">📍 P.º de la Independencia, 24 · Planta 5, of. 5 · 50004 Zaragoza<br>📞 663 052 457<br>✉️ reformasafpzaragoza@gmail.com</div>
+    <a class="btn btn-o" style="margin-top:22px" href="#" data-open-bot="Quiero un presupuesto">Pedir presupuesto ahora</a></div>
+</div></section>
+<footer><div class="wrap">Propuesta conceptual de rediseño preparada por Hoijtink Digital. Diseño y textos propios; servicios, zonas, opiniones y datos de contacto tomados de la web pública actual de Reformas AFP Zaragoza y de Trustlocal, a validar antes de publicar. No es la web oficial de la empresa.</div></footer>
+
+<script>
+const R={integral:[400,750,'m2'],bano:[4000,9000,'fijo'],cocina:[6000,14000,'fijo'],local:[300,600,'m2']};
+let T='integral',Cq=1;
+const fmt=n=>Math.round(n/100)*100;
+function calc(){const m=+m2.value;m2v.textContent=m+' m²';const r=R[T];let lo,hi;
+ if(r[2]==='m2'){lo=r[0]*m*Cq;hi=r[1]*m*Cq}else{const f=Math.max(.8,Math.min(1.6,m/(T==='bano'?5:10)));lo=r[0]*f*Cq;hi=r[1]*f*Cq}
+ out.textContent=fmt(lo).toLocaleString('es-ES')+' – '+fmt(hi).toLocaleString('es-ES')+' €';return [fmt(lo),fmt(hi)];}
+tipos.onclick=e=>{const b=e.target.closest('button');if(!b)return;tipos.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');T=b.dataset.t;
+ m2.value=T==='bano'?5:T==='cocina'?10:T==='local'?120:80;calc()};
+cal.onclick=e=>{const b=e.target.closest('button');if(!b)return;cal.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');Cq=+b.dataset.c;calc()};
+m2.oninput=calc;calc();
+toBot.onclick=e=>{e.preventDefault();HDBot.open();setTimeout(()=>HDBot.send('Quiero un presupuesto'),700)};
+const names={integral:'Piso completo',bano:'Baño',cocina:'Cocina',local:'Local / oficina'};
+function est(tipo,m){const k=Object.keys(names).find(k=>names[k]===tipo)||'integral';const r=R[k];m=parseInt(m)||80;
+ if(r[2]==='m2')return fmt(r[0]*m).toLocaleString('es-ES')+' – '+fmt(r[1]*m).toLocaleString('es-ES')+' €';const f=Math.max(.8,Math.min(1.6,m/(k==='bano'?5:10)));return fmt(r[0]*f).toLocaleString('es-ES')+' – '+fmt(r[1]*f).toLocaleString('es-ES')+' €';}
+window.BOT_CONFIG={
+ brand:'Reformas AFP Zaragoza',botName:'Asistente AFP Reformas',avatar:'AFP',subtitle:'Presupuestos orientativos al momento',
+ accent:'#ff6a1a',accentText:'#16181b',headText:'#fff',quickText:'#c24c08',headBg:'#16181b',font:'Archivo,system-ui,sans-serif',launchLabel:'Presupuesto rápido',
+ greeting:['¡Hola! 👷 Soy el asistente de Reformas AFP.','Te doy una horquilla de precio orientativa en 1 minuto y te reservo una visita técnica gratuita. ¿Qué quieres reformar?'],
+ quick:['Quiero un presupuesto','¿Cuánto tarda una reforma?','¿Dónde trabajáis?','Hablar con un técnico'],
+ quickMap:{'Quiero un presupuesto':'presu','¿Cuánto tarda una reforma?':'plazo','¿Dónde trabajáis?':'zona','Hablar con un técnico':'humano'},
+ intents:[
+  {id:'presu',k:['presupuesto','precio','cuanto cuesta','cuesta','reformar','reforma','baño','bano','cocina','piso','local','visita'],flow:'presu'},
+  {id:'plazo',k:['cuanto tarda','plazo','tiempo','semanas','duracion','cuando acabais'],a:['Depende del tipo de obra y del estado de la vivienda.','En la visita técnica te damos un <b>calendario por escrito</b> con las fases de la obra, para que sepas cuándo entra cada gremio.'],quick:['Quiero un presupuesto']},
+  {id:'zona',k:['donde','zona','barrio','trabajais','almunia','zaragoza','alrededores'],a:'Trabajamos en toda Zaragoza (Casco Antiguo, Universidad, Delicias, Actur, San José, Las Fuentes…) y alrededores, como La Almunia de Doña Godina.'},
+  {id:'permisos',k:['permiso','licencia','ayuntamiento','comunidad'],a:'Cada obra necesita unos permisos distintos según su alcance. En la visita técnica te indicamos cuáles requiere la tuya.',quick:['Quiero un presupuesto']},
+  {id:'equipo',k:['arquitecto','aparejador','equipo','subcontrat','experiencia','años'],a:'AFP lleva 15 años en el sector, con un equipo que incluye arquitectos y aparejadores, y se encarga de la obra de principio a fin, limpieza final incluida.'},
+  {id:'contacto',k:['telefono','email','oficina','direccion','contacto'],a:['📍 P.º de la Independencia, 24, planta 5, of. 5 · Zaragoza','📞 663 052 457','✉️ reformasafpzaragoza@gmail.com']},
+  {id:'humano',k:['persona','tecnico','hablar','llamar'],a:['Claro. En la versión real, el asistente avisaría a un técnico con tu resumen para que te llame.','Ahora mismo: 📞 663 052 457']},
+  {id:'gracias',k:['gracias','perfecto','genial'],a:'¡A ti! Cuando quieras seguimos con tu reforma. 🧱'}],
+ flows:{presu:{intro:'¡Vamos allá! 5 preguntas rápidas.',steps:[
+   {field:'tipo',q:'¿Qué quieres reformar?',options:['Piso completo','Baño','Cocina','Local / oficina']},
+   {field:'m2',q:(d)=>d.tipo==='Baño'?'¿Cuántos m² tiene el baño, más o menos? (ej. 5)':d.tipo==='Cocina'?'¿Cuántos m² tiene la cocina? (ej. 10)':'¿Cuántos m² aproximadamente? (ej. 85)'},
+   {field:'cuando',q:'¿Cuándo te gustaría empezar?',options:['Lo antes posible','En 1-3 meses','Solo estoy mirando']},
+   {field:'barrio',q:'¿En qué barrio o localidad está la vivienda?'},
+   {field:'nombre',q:'¿Cómo te llamas?'},
+   {field:'tel',q:'¿Teléfono para coordinar la visita técnica gratuita?',validate:(t)=>t.replace(/\D/g,'').length<9?'Necesito 9 dígitos para que el técnico te llame.':null}],
+   done:(d)=>{const e=est(d.tipo,d.m2);const hot=/antes posible/.test(d.cuando);return{msgs:[`Gracias, ${d.nombre.split(' ')[0]}. Para un ${d.tipo.toLowerCase()} de unos ${parseInt(d.m2)||'—'} m², la horquilla orientativa es <b>${e}</b> (acabados medios).`,'El precio final se cierra tras la visita técnica, que es gratuita.'],card:{title:hot?'🔥 Lead caliente: visita técnica':'Nueva solicitud de visita',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Obra',d.tipo],['Superficie',(parseInt(d.m2)||'—')+' m²'],['Zona',d.barrio],['Inicio',d.cuando],['Horquilla vista',e]],note:'Demostración: no se ha enviado nada. En producción llegaría al móvil del encargado con prioridad según urgencia.'}}}}},
+ fallback:['No te he entendido del todo. 🤔','Puedo darte un presupuesto orientativo, contarte cómo trabajamos o pasarte con un técnico.'],
+ fallbackQuick:['Quiero un presupuesto','Hablar con un técnico']};
+</script>
+<script src="../assets/chatbot.js"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta de rediseño · Despacho Jurídico Liliana Miguel, Valladolid (demo)</title>
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>
+:root{--navy:#13233d;--navy2:#1c3254;--gold:#b8945a;--gold-l:#e9dcc4;--paper:#f7f5f0;--line:#dcd6ca;--muted:#5e6676}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.65 'Source Sans 3',system-ui,sans-serif;color:var(--navy);background:var(--paper)}
+a{color:inherit;text-decoration:none}
+.concept{background:var(--gold);color:#13233d;font-size:12.5px;text-align:center;padding:7px 12px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{background:var(--navy);color:#c7d0de;font-size:14px}
+.top .wrap{display:flex;gap:24px;height:40px;align-items:center}.top .r{margin-left:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
+header .wrap{display:flex;align-items:center;height:82px;gap:30px}
+.logo{display:flex;align-items:center;gap:14px}
+.mono{width:46px;height:46px;border:1.5px solid var(--gold);display:grid;place-items:center;font:700 19px 'Playfair Display',serif;color:var(--gold)}
+.logo b{display:block;font:700 19px/1.1 'Playfair Display',serif}.logo small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+nav{margin-left:auto;display:flex;gap:28px;font-weight:600;font-size:15.5px}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;padding:14px 24px;font:700 15px 'Source Sans 3';cursor:pointer;transition:.2s;letter-spacing:.02em}
+.btn-g{background:var(--gold);color:#fff}.btn-g:hover{background:#9c7a43}
+.btn-n{background:var(--navy);color:#fff}.btn-n:hover{background:var(--navy2)}
+.btn-line{border:1.5px solid #fff;color:#fff;background:transparent}.btn-line:hover{background:#fff;color:var(--navy)}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;padding-top:90px;padding-bottom:90px;position:relative;z-index:2}
+.hero:before{content:"";position:absolute;right:-120px;top:-120px;width:560px;height:560px;border:1px solid rgba(184,148,90,.35);border-radius:50%}
+.hero:after{content:"";position:absolute;right:-40px;top:-40px;width:400px;height:400px;border:1px solid rgba(184,148,90,.25);border-radius:50%}
+.over{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font:500 clamp(40px,5vw,64px)/1.08 'Playfair Display',serif;margin:18px 0 22px}
+h1 i{color:var(--gold)}
+.hero p{color:#c7d0de;font-size:19px;max-width:560px;margin:0 0 34px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.depts{display:grid;gap:14px;align-content:center}
+.dept{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);padding:22px 24px;display:flex;gap:18px;align-items:flex-start;transition:.2s}
+.dept:hover{background:rgba(184,148,90,.12);border-color:var(--gold)}
+.dept span{font:500 30px 'Playfair Display',serif;color:var(--gold);line-height:1}
+.dept h3{margin:0 0 2px;font:600 20px 'Playfair Display',serif}.dept p{margin:0;font-size:15px;color:#aab6c8}
+section{padding:90px 0}
+h2{font:500 clamp(32px,3.8vw,46px)/1.12 'Playfair Display',serif;margin:12px 0 18px}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:46px}
+.intro p{color:var(--muted);margin:0}
+.areas{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.area{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 26px;background:#fff;transition:.2s;cursor:pointer}
+.area:hover{background:var(--navy);color:#fff}.area:hover p{color:#aab6c8}
+.area small{color:var(--gold);font-weight:700;letter-spacing:.14em}
+.area h3{font:600 22px 'Playfair Display',serif;margin:10px 0 6px}.area p{margin:0;font-size:15px;color:var(--muted)}
+.feat{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feat .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.check{list-style:none;padding:0;margin:24px 0 30px}
+.check li{padding:12px 0 12px 34px;border-bottom:1px solid var(--line);position:relative}
+.check li:before{content:"";position:absolute;left:0;top:18px;width:16px;height:9px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+.quote{background:var(--navy);color:#fff;padding:44px;position:relative}
+.quote:before{content:"“";position:absolute;top:-10px;left:28px;font:700 120px/1 'Playfair Display',serif;color:var(--gold)}
+.quote p{font:italic 500 24px/1.45 'Playfair Display',serif;margin:30px 0 20px}
+.quote .stars{color:var(--gold);letter-spacing:4px}
+.quote small{color:#aab6c8;display:block;margin-top:6px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.st{border-top:2px solid var(--gold);padding-top:20px}
+.st b{font:500 15px 'Playfair Display',serif;color:var(--gold)}.st h3{font:600 21px 'Playfair Display',serif;margin:6px 0}.st p{margin:0;color:var(--muted);font-size:15.5px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#fff;border:1px solid var(--line)}
+.ci{padding:46px;background:var(--navy);color:#fff}
+.ci h2{color:#fff}.ci .l{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:16px}.ci .l b{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+form{padding:46px;display:grid;gap:14px}
+form h3{font:600 28px 'Playfair Display',serif;margin:0}
+label{display:flex;flex-direction:column;gap:5px;font-weight:700;font-size:14px}
+input,select,textarea{font:inherit;font-size:16px;font-weight:400;border:1px solid var(--line);padding:12px;background:var(--paper)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:transparent}
+.ok{display:none;background:var(--gold-l);padding:14px;font-size:15px}
+.priv{font-size:13px;color:var(--muted)}
+footer{background:var(--navy);color:#8c99ad;font-size:14px;padding:40px 0 100px}
+@media (max-width:980px){.hero .wrap,.intro,.feat .wrap,.contact{grid-template-columns:1fr}.areas{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}nav,.top .r{display:none}}
+@media (max-width:600px){.areas,.steps{grid-template-columns:1fr}header .btn{display:none}.ci,form{padding:28px}.top{display:none}section{padding:60px 0}}
+</style>
+</head>
+<body>
+<div class="concept">🔎 <b>Propuesta conceptual de rediseño</b> preparada por Hoijtink Digital para el Despacho Jurídico Liliana Miguel. No es la web oficial del despacho.</div>
+<div class="top"><div class="wrap"><span>☎ 983 18 92 70</span><span>✉ administracion@lilianamiguel.es</span><span class="r">Lunes a viernes 9:00–15:00 · Tardes con cita previa</span></div></div>
+<header><div class="wrap">
+  <a class="logo" href="#"><span class="mono">LM</span><span><b>Liliana Miguel</b><small>Despacho jurídico</small></span></a>
+  <nav><a href="#areas">Áreas</a><a href="#herencias">Herencias</a><a href="#fincas">Fincas y seguros</a><a href="#proceso">Cómo trabajamos</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn btn-g" href="#contacto">Solicitar consulta</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div><span class="over">Valladolid · Abogacía · Fincas · Seguros</span>
+    <h1>Asesoramiento legal con <i>preparación, experiencia y honestidad</i>.</h1>
+    <p>Herencias, familia, derecho bancario y comunidades de propietarios. Un solo despacho para resolver lo legal, lo patrimonial y lo asegurador, con trato cercano.</p>
+    <div class="cta"><a class="btn btn-g" href="#contacto">Reservar primera consulta</a><a class="btn btn-line" href="#" data-open-bot="Tengo una consulta">Contar mi caso al asistente</a></div></div>
+  <div class="depts">
+    <a class="dept" href="#areas"><span>I</span><div><h3>Servicios jurídicos</h3><p>Herencias, familia, penal, bancario, civil y laboral.</p></div></a>
+    <a class="dept" href="#fincas"><span>II</span><div><h3>Administración de fincas</h3><p>Gestión integral de comunidades de propietarios.</p></div></a>
+    <a class="dept" href="#fincas"><span>III</span><div><h3>Correduría de seguros</h3><p>Asesoramiento y gestión de pólizas.</p></div></a>
+  </div>
+</div></section>
+
+<section id="areas"><div class="wrap">
+  <div class="intro"><div><span class="over">Áreas de práctica</span><h2>¿En qué podemos ayudarte?</h2></div><p>Cada área explica en lenguaje claro qué situaciones cubre, para que sepas desde el primer momento si este es tu despacho.</p></div>
+  <div class="areas">
+    <div class="area" data-open-bot="Consulta sobre una herencia"><small>01</small><h3>Herencias</h3><p>Testamentos, aceptación y reparto, impuesto de sucesiones y conflictos entre herederos.</p></div>
+    <div class="area" data-open-bot="Consulta de familia o divorcio"><small>02</small><h3>Familia</h3><p>Divorcios, custodia, pensiones y modificación de medidas.</p></div>
+    <div class="area" data-open-bot="Consulta de derecho bancario"><small>03</small><h3>Bancario</h3><p>Reclamaciones a entidades, cláusulas abusivas y productos financieros.</p></div>
+    <div class="area" data-open-bot="Consulta penal"><small>04</small><h3>Penal</h3><p>Asistencia y defensa en procedimientos penales.</p></div>
+    <div class="area" data-open-bot="Consulta sobre mi comunidad de propietarios"><small>05</small><h3>Propiedad horizontal</h3><p>Conflictos vecinales, juntas, morosidad y obras en comunidad.</p></div>
+    <div class="area" data-open-bot="Tengo una consulta"><small>06</small><h3>Derecho civil</h3><p>Contratos, arrendamientos, reclamaciones de cantidad.</p></div>
+    <div class="area" data-open-bot="Tengo una consulta laboral"><small>07</small><h3>Laboral</h3><p>Despidos, reclamaciones salariales y relaciones laborales.</p></div>
+    <div class="area" data-open-bot="Certificado digital"><small>08</small><h3>Certificado digital</h3><p>Somos Operador de Registro: obtén tu certificado en el despacho.</p></div>
+  </div>
+</div></section>
+
+<section class="feat" id="herencias"><div class="wrap">
+  <div><span class="over">Especialidad</span><h2>Herencias sin conflictos ni plazos perdidos</h2>
+    <p style="color:var(--muted)">Una herencia mal gestionada puede salir cara. Te acompañamos desde el primer documento hasta la inscripción de los bienes.</p>
+    <ul class="check"><li>Revisión del testamento o declaración de herederos</li><li>Inventario y valoración de bienes</li><li>Liquidación del impuesto de sucesiones en plazo</li><li>Mediación cuando los herederos no se ponen de acuerdo</li></ul>
+    <a class="btn btn-n" href="#" data-open-bot="Consulta sobre una herencia">¿Qué documentos necesito?</a></div>
+  <div class="quote"><p>Profesionalidad, trato cercano y rapidez resolviendo cada consulta.</p><div class="stars">★★★★★</div><small>Resumen de las opiniones públicas de clientes del despacho</small></div>
+</div></section>
+
+<section id="fincas"><div class="wrap">
+  <div class="intro"><div><span class="over">Fincas y seguros</span><h2>Tu comunidad, en manos de juristas</h2></div><p>Administrar una comunidad con un despacho jurídico detrás significa resolver conflictos antes de que lleguen al juzgado.</p></div>
+  <div class="areas" style="grid-template-columns:repeat(3,1fr)">
+    <div class="area"><small>Fincas</small><h3>Gestión diaria</h3><p>Secretaría, contabilidad, juntas y atención a vecinos.</p></div>
+    <div class="area"><small>Fincas</small><h3>Asesoría legal incluida</h3><p>Morosidad, obras y protección de datos de la comunidad.</p></div>
+    <div class="area"><small>Seguros</small><h3>Correduría</h3><p>Comparamos y gestionamos pólizas de comunidad, hogar y más.</p></div>
+  </div>
+</div></section>
+
+<section id="proceso" style="padding-top:0"><div class="wrap">
+  <div class="intro"><div><span class="over">Cómo trabajamos</span><h2>Sin letra pequeña</h2></div></div>
+  <div class="steps">
+    <div class="st"><b>01</b><h3>Nos cuentas tu caso</h3><p>Por teléfono, en el despacho o a través del formulario.</p></div>
+    <div class="st"><b>02</b><h3>Primera consulta</h3><p>Analizamos la documentación y las opciones reales.</p></div>
+    <div class="st"><b>03</b><h3>Presupuesto claro</h3><p>Honorarios por escrito antes de empezar.</p></div>
+    <div class="st"><b>04</b><h3>Seguimiento</h3><p>Te informamos de cada avance del asunto.</p></div>
+  </div>
+</div></section>
+
+<section id="contacto" style="padding-top:0"><div class="wrap contact">
+  <div class="ci"><span class="over">Contacto</span><h2>Hablemos de tu caso</h2>
+    <div class="l"><b>Servicios jurídicos</b>C/ Atrio de Santiago 1, 4º C · 47001 Valladolid</div>
+    <div class="l"><b>Fincas y seguros</b>C/ San Lorenzo 3, entreplanta · 47001 Valladolid</div>
+    <div class="l"><b>Teléfono</b>983 18 92 70</div>
+    <div class="l"><b>Email</b>administracion@lilianamiguel.es</div>
+    <div class="l"><b>Horario</b>Lunes a viernes de 9:00 a 15:00 · Tardes con cita previa</div></div>
+  <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
+    <h3>Solicita tu primera consulta</h3>
+    <label>Área<select><option>Herencias</option><option>Familia / divorcio</option><option>Bancario</option><option>Penal</option><option>Comunidad de propietarios</option><option>Laboral</option><option>Otro</option></select></label>
+    <label>Nombre<input required></label>
+    <label>Teléfono o email<input required></label>
+    <label>Cuéntanos brevemente<textarea rows="3"></textarea></label>
+    <span class="priv">La información se trata con confidencialidad.</span>
+    <button class="btn btn-g">Enviar solicitud</button>
+    <div class="ok">✅ Demostración: en la web real, la solicitud llegaría al despacho clasificada por área. En esta demo no se envía nada.</div>
+  </form>
+</div></section>
+
+<footer><div class="wrap">Propuesta conceptual de rediseño preparada por Hoijtink Digital. Diseño y textos propios; datos de contacto, áreas y horarios tomados de la web pública actual del despacho, a validar antes de publicar. No es la web oficial del Despacho Jurídico Liliana Miguel.</div></footer>
+
+<script>
+window.BOT_CONFIG={
+ brand:'Despacho Jurídico Liliana Miguel',botName:'Asistente del despacho',avatar:'LM',subtitle:'Orienta tu consulta, 24 h',
+ accent:'#13233d',quickText:'#13233d',headBg:'linear-gradient(135deg,#13233d,#1c3254)',font:"'Source Sans 3',system-ui,sans-serif",launchLabel:'Cuéntanos tu caso',
+ greeting:['Buenas. Soy el asistente virtual del despacho.','Puedo orientarte sobre qué área lleva tu asunto, qué documentación preparar y ayudarte a solicitar una primera consulta. <b>No sustituyo el asesoramiento de un abogado.</b>'],
+ quick:['Tengo una consulta','Herencias','Divorcio o familia','Comunidad de propietarios','Horario y dirección'],
+ quickMap:{'Tengo una consulta':'consulta','Herencias':'herencia','Divorcio o familia':'familia','Comunidad de propietarios':'fincas','Horario y dirección':'horario','Hablar con el despacho':'humano','Documentos para herencia':'docs'},
+ intents:[
+  {id:'herencia',k:['herencia','heredero','testamento','sucesion','fallecido','ha muerto','fallecio'],a:['Lo siento por tu pérdida. Las herencias son una de las especialidades del despacho.','Como orientación general: el impuesto de sucesiones debe liquidarse en un plazo de <b>6 meses</b> desde el fallecimiento (prorrogable si se solicita a tiempo). Por eso conviene empezar cuanto antes.'],quick:['Documentos para herencia','Tengo una consulta']},
+  {id:'docs',k:['documento','documentacion','que necesito','papeles','traer'],a:['Para una primera consulta de herencia suele ayudar traer:','<ul><li>Certificado de defunción</li><li>Certificado de últimas voluntades</li><li>Copia del testamento (si lo hay)</li><li>Escrituras o recibos de IBI de inmuebles</li><li>Extractos de cuentas a la fecha del fallecimiento</li></ul>','El despacho te confirmará lo necesario en tu caso concreto.'],quick:['Tengo una consulta']},
+  {id:'familia',k:['divorcio','separacion','custodia','pension','familia','hijos','convenio'],a:['El despacho lleva divorcios, custodias, pensiones y modificaciones de medidas.','Para orientarte bien, lo ideal es una primera consulta. ¿Te ayudo a solicitarla?'],quick:['Tengo una consulta','Hablar con el despacho']},
+  {id:'fincas',k:['comunidad','vecino','propietarios','administrador','fincas','junta','derrama','moroso'],a:['Además de abogacía, el despacho administra comunidades de propietarios: secretaría, contabilidad, juntas y asesoría legal.','¿Es para un conflicto concreto o buscas administrador para tu comunidad?'],quick:['Tengo una consulta','Hablar con el despacho']},
+  {id:'banco',k:['banco','bancario','hipoteca','clausula','tarjeta','prestamo','gastos'],a:'El despacho trabaja reclamaciones frente a entidades bancarias. Si me cuentas tu caso, preparo la ficha para la primera consulta.',quick:['Tengo una consulta']},
+  {id:'cert',k:['certificado digital','certificado','firma digital','fnmt'],a:'El despacho es <b>Operador de Registro</b>: puedes acreditar tu identidad allí para obtener tu certificado digital. Recuerda llevar tu DNI en vigor. Te recomiendo llamar antes al 983 18 92 70.'},
+  {id:'seguro',k:['seguro','poliza','correduria','siniestro'],a:'El despacho también es correduría de seguros: compara y gestiona pólizas (comunidad, hogar y otras). ¿Quieres que te llamen?',quick:['Hablar con el despacho']},
+  {id:'precio',k:['precio','cuanto cuesta','honorarios','gratis','tarifa'],a:'Los honorarios dependen del asunto. El despacho te dará un presupuesto claro antes de empezar. ¿Te ayudo a pedir la primera consulta?',quick:['Tengo una consulta']},
+  {id:'consulta',k:['consulta','cita','abogado','caso','problema','ayuda','laboral','despido','penal'],flow:'consulta'},
+  {id:'horario',k:['horario','donde','direccion','telefono','abierto'],a:['🕘 Lunes a viernes de 9:00 a 15:00. Tardes con cita previa.','⚖️ Servicios jurídicos: C/ Atrio de Santiago 1, 4º C','🏢 Fincas y seguros: C/ San Lorenzo 3, entreplanta','📞 983 18 92 70']},
+  {id:'humano',k:['persona','hablar','llamar','abogada'],a:['Por supuesto. En la versión real, aquí se avisaría al despacho para que te llame con el resumen de tu caso.','Ahora mismo: 📞 983 18 92 70 · ✉️ administracion@lilianamiguel.es']},
+  {id:'gracias',k:['gracias','perfecto'],a:'A ti. Aquí estaré si surge cualquier otra duda.'}],
+ flows:{consulta:{intro:'Te ayudo a preparar la primera consulta. Tus respuestas serían confidenciales.',steps:[
+   {field:'area',q:'¿Sobre qué área es?',options:['Herencias','Familia','Bancario','Penal','Comunidad de propietarios','Laboral','Otro']},
+   {field:'resumen',q:'Cuéntame en una o dos frases qué ha pasado.'},
+   {field:'urg',q:'¿Hay algún plazo o fecha próxima (juicio, notificación, vencimiento)?',options:['Sí, en menos de 15 días','Sí, más adelante','No que yo sepa']},
+   {field:'nombre',q:'¿Cómo te llamas?'},
+   {field:'tel',q:'¿Teléfono de contacto?',validate:(t)=>t.replace(/\D/g,'').length<9?'Necesito un teléfono de 9 dígitos.':null},
+   {field:'modo',q:'¿Cómo prefieres la consulta?',options:['Presencial','Por teléfono','Videollamada']}],
+   done:(d)=>({msgs:[`Gracias, ${d.nombre.split(' ')[0]}. Esta sería la ficha que recibiría el despacho:`],card:{title:'Ficha de primera consulta',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Área',d.area],['Resumen',d.resumen],['Plazos',d.urg],['Modalidad',d.modo],['Prioridad',/menos de 15/.test(d.urg)?'🔴 Alta':'Normal']],note:'Demostración: no se ha enviado nada. En producción llegaría al abogado responsable del área.'},after:['El despacho te contactaría para fijar día y hora.']})}},
+ fallback:['Disculpa, no estoy seguro de haberte entendido.','Puedo orientarte sobre herencias, familia, bancario, comunidades de propietarios, seguros o certificado digital, y ayudarte a pedir consulta.'],
+ fallbackQuick:['Tengo una consulta','Herencias','Hablar con el despacho']};
+</script>
+<script src="../assets/chatbot.js"></script>
+</body>
+</html>
