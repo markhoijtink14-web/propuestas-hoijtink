@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta de rediseño · Hierros y Suministros Martínez (demo)</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--fh:'Archivo',system-ui,sans-serif;--fb:'IBM Plex Sans',system-ui,sans-serif;--ink:#1d2125;--bg:#f3f3f1;--card:#fff;--line:#dcdcd8;--mut:#5d636a;--ac:#f5b400;--ac2:#b07f00;--acT:#1d2125;--acSoft:rgba(245,180,0,.14);--hd:#1d2125;--hdT:#fff;--hb:#1d2125;--hbT:#fff;--tb:#262b30;--tbT:#fff;--tbox:#1d2125;--tline:#3a4047;--ctb:#f5b400;--ctT:#1d2125;--ft:#1d2125;--ftT:#9aa0a6;--r:0px}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.6 var(--fb);color:var(--ink);background:var(--bg)}
+a{color:inherit;text-decoration:none}
+.concept{background:var(--ac);color:var(--acT);font:600 12.5px/1.4 var(--fb);text-align:center;padding:7px 12px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 26px}
+header{background:var(--hd);color:var(--hdT);position:sticky;top:0;z-index:40;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;height:74px;gap:28px}
+.logo{font:700 22px/1.05 var(--fh);display:flex;align-items:center;gap:10px}
+.logo i{width:38px;height:38px;background:var(--ac);color:var(--acT);display:grid;place-items:center;font:700 14px var(--fb);font-style:normal;border-radius:var(--r)}
+.logo small{display:block;font:600 10.5px var(--fb);letter-spacing:.18em;text-transform:uppercase;opacity:.65;margin-top:3px}
+nav{margin-left:auto;display:flex;gap:26px;font-weight:600;font-size:15px}nav a{opacity:.8}nav a:hover{opacity:1;color:var(--ac)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;padding:15px 24px;font:700 15px var(--fb);cursor:pointer;border-radius:var(--r);transition:.2s}
+.btn-a{background:var(--ac);color:var(--acT)}.btn-a:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-g{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+section{padding:92px 0}
+.lab{font:700 12.5px var(--fb);letter-spacing:.2em;text-transform:uppercase;color:var(--ac2)}
+h1,h2,h3{font-family:var(--fh);margin:0}
+h2{font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-.02em;margin-top:12px}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}.sh p{max-width:440px;margin:0;color:var(--mut)}
+.hero{background:var(--hb);color:var(--hbT);padding:84px 0 70px;position:relative;overflow:hidden}
+.hero .g{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,82px);line-height:.98;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;color:var(--ac)}
+.hero p.lead{font-size:19px;opacity:.85;max-width:580px;margin:24px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:grid;gap:14px}
+.fact{background:var(--card);color:var(--ink);padding:22px 24px;border-radius:var(--r);border-left:5px solid var(--ac)}
+.fact b{font:700 34px/1 var(--fh);display:block;color:var(--ac2)}.fact span{font-size:14.5px;color:var(--mut)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.s{background:var(--card);padding:30px;border-radius:var(--r);border:1px solid var(--line);transition:.25s;min-height:210px}
+.s:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(0,0,0,.35)}
+.s .n{font:700 14px var(--fb);color:var(--ac2);letter-spacing:.12em}
+.s h3{font-size:23px;margin:14px 0 8px}.s p{margin:0;color:var(--mut);font-size:15.5px}
+.tool{background:var(--tb);color:var(--tbT)}
+.tool .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.tool .intro{opacity:.85;font-size:18px;margin:20px 0}
+.tbox{background:var(--tbox);border:1px solid var(--tline);padding:30px;border-radius:var(--r)}
+.tbox label{display:block;font:700 12px var(--fb);letter-spacing:.14em;text-transform:uppercase;opacity:.7;margin-top:6px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 20px}
+.opts button{background:transparent;border:1.5px solid var(--tline);color:inherit;padding:13px;font:600 15px var(--fb);cursor:pointer;text-align:left;border-radius:calc(var(--r)/1.5)}
+.opts button.on{border-color:var(--ac);background:var(--acSoft);color:var(--ac)}
+input[type=range]{width:100%;accent-color:var(--ac);margin:10px 0 20px}
+.val{float:right;font-weight:700;letter-spacing:0;text-transform:none;opacity:1}
+.res{border-top:1px solid var(--tline);padding-top:20px}
+.res b{font:700 40px/1.05 var(--fh);color:var(--ac);display:block}
+.res small{display:block;opacity:.7;font-size:13px;margin-top:10px}
+.zones{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.zones span{border:1.5px solid var(--ink);padding:9px 15px;font:600 14px var(--fb);border-radius:var(--r)}
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:2px solid var(--ink)}
+.p{padding-top:26px}.p b{font:700 15px var(--fb);color:var(--ac2)}.p h3{font-size:21px;margin:8px 0}.p p{margin:0;color:var(--mut);font-size:15.5px}
+.ct{background:var(--ctb);color:var(--ctT)}
+.ct .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+.ct h2{font-size:clamp(36px,5vw,66px)}
+.ct .d{font:600 17px/1.9 var(--fb)}
+footer{background:var(--ft);color:var(--ftT);font-size:13.5px;padding:32px 0 100px}
+@media (max-width:980px){nav{display:none}.hero .g,.tool .wrap,.ct .wrap{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.proc{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.svc,.proc{grid-template-columns:1fr}header .btn{display:none}section{padding:62px 0}.opts{grid-template-columns:1fr}}
+
+.hero h1{font-weight:900;text-transform:uppercase;letter-spacing:-.04em}.hero{background:repeating-linear-gradient(135deg,#1d2125 0 22px,#20252a 22px 44px)}h2{font-weight:900;text-transform:uppercase}.s h3{font-weight:800;text-transform:uppercase;font-size:20px}.fact{background:#262b30;color:#fff}.fact span{color:#aab0b6}.fact b{color:#f5b400}.ct .btn-a{background:#1d2125;color:#fff}.tbox input[type=text],.tbox select{width:100%;background:#262b30;border:1.5px solid #3a4047;color:#fff;padding:12px;font:500 15px var(--fb);margin:8px 0 16px}
+</style>
+</head>
+<body>
+<div class="concept">🔎 Propuesta conceptual de rediseño preparada por Hoijtink Digital para Hierros y Suministros Martínez. No es la web oficial de la empresa.</div>
+<header><div class="wrap">
+  <a class="logo" href="#"><i>HM</i><span>Hierros Martínez<small>Molina de Segura · Desde 1951</small></span></a>
+  <nav><a href="#servicios">Material y servicios</a><a href="#pedido">Presupuesto B2B</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn btn-a" href="#pedido">Pedir precio</a>
+</div></header>
+<section class="hero"><div class="wrap g">
+  <div><span class="lab">Almacén de hierros · Molina de Segura</span><h1>Hierro, acero y aluminio <em>cortado a tu medida.</em></h1><p class="lead">Suministro para talleres, metalisterías y constructoras: corte por láser, oxicorte, plegado y corte de sierra. Envía la pieza y la cantidad, y te preparamos el precio.</p>
+    <div class="cta"><a class="btn btn-a" href="#pedido">Pedir presupuesto B2B →</a><a class="btn btn-g" href="#" data-open-bot="Quiero un presupuesto">Hablar con el asistente</a></div></div>
+  <div class="facts"><div class="fact"><b>1951</b><span>Almacén de hierros con más de 70 años de trayectoria</span></div><div class="fact"><b>4 procesos</b><span>Corte láser, oxicorte, plegado y corte de sierra</span></div><div class="fact"><b>B2B</b><span>Talleres, metalisterías y obra</span></div></div>
+</div></section>
+<section id="servicios"><div class="wrap">
+  <div class="sh"><div><span class="lab">Qué hacemos</span><h2>Material y<br>transformación</h2></div><p>Stock de perfiles, chapas y tubos, y transformación en nuestras instalaciones para que la pieza llegue lista.</p></div>
+  <div class="svc"><div class="s"><div class="n">01</div><h3>Hierro y acero</h3><p>Perfiles, vigas, chapas, tubos y siderúrgicos para obra y taller.</p></div><div class="s"><div class="n">02</div><h3>Aluminio</h3><p>Perfiles y chapa de aluminio para carpintería y cerramientos.</p></div><div class="s"><div class="n">03</div><h3>Corte por láser</h3><p>Piezas precisas en chapa según plano.</p></div><div class="s"><div class="n">04</div><h3>Oxicorte</h3><p>Corte de grandes espesores.</p></div><div class="s"><div class="n">05</div><h3>Plegado</h3><p>Chapa plegada a medida.</p></div><div class="s"><div class="n">06</div><h3>Corte de sierra</h3><p>Perfiles y barras a la longitud que necesitas.</p></div></div>
+</div></section>
+<section class="tool" id="pedido"><div class="wrap">
+  <div><span class="lab">Presupuesto B2B</span><h2>Pide precio en 1 minuto</h2><p class="intro">Elige material y proceso, indica espesor y cantidad, y el asistente prepara la solicitud con todos los datos que necesita el almacén.</p><p style="opacity:.6;font-size:14px">Hoy el pedido llega por teléfono o WhatsApp en imagen. Con este formulario el comercial recibe material, proceso, medidas y cantidad de una vez.</p></div>
+  <div class="tbox"><label>Material</label><div class="opts" id="mat"><button class="on">Hierro / acero</button><button>Acero inoxidable</button><button>Aluminio</button><button>Galvanizado</button></div><label>Proceso</label><div class="opts" id="pro"><button class="on">Corte láser</button><button>Oxicorte</button><button>Plegado</button><button>Corte de sierra</button></div><label>Espesor <span class="val" id="ev">6 mm</span></label><input type="range" id="esp" min="1" max="40" value="6"><label>Cantidad de piezas <span class="val" id="qv">20</span></label><input type="range" id="qty" min="1" max="500" value="20"><div class="res"><span class="lab">Tu solicitud</span><b id="out" style="font-size:24px;line-height:1.3">—</b><small>Sin precios inventados: el almacén confirma precio y plazo según stock. Se puede adjuntar plano (DXF/PDF) en la versión real.</small><a class="btn btn-a" style="margin-top:16px;width:100%" href="#" id="toBot">Enviar al asistente</a></div></div>
+</div></section>
+<section><div class="wrap">
+  <div class="sh"><div><span class="lab">Proceso</span><h2>Así trabajamos</h2></div><p>Del pedido a la recogida o entrega, con un único comercial.</p></div>
+  <div class="proc"><div class="p"><b>01</b><h3>Solicitud</h3><p>Material, proceso, medidas y cantidad (o plano).</p></div><div class="p"><b>02</b><h3>Precio</h3><p>El comercial confirma precio y plazo.</p></div><div class="p"><b>03</b><h3>Transformación</h3><p>Corte, plegado o láser en nuestras instalaciones.</p></div><div class="p"><b>04</b><h3>Entrega</h3><p>Recogida en almacén o envío a obra/taller.</p></div></div>
+  <div style="margin-top:56px"><span class="lab">Dónde trabajamos</span><div class="zones"><span>Molina de Segura</span><span>Murcia</span><span>Alcantarilla</span><span>Las Torres de Cotillas</span><span>Vega del Segura</span></div></div>
+</div></section>
+<section class="ct" id="contacto"><div class="wrap">
+  <div><span class="lab" style="color:inherit;opacity:.75">Contacto</span><h2>¿Qué pieza necesitas?</h2></div>
+  <div><div class="d">📍 Molina de Segura (Murcia)<br>📞 968 25 20 68<br>✉️ comercial@hierrosmartinez.com</div><a class="btn btn-a" style="margin-top:22px" href="#" data-open-bot="Quiero un presupuesto">Pedir precio ahora</a></div>
+</div></section>
+<footer><div class="wrap">Propuesta conceptual de rediseño preparada por Hoijtink Digital. Diseño, textos e ilustraciones propios; servicios, zonas y datos de contacto tomados de la web pública actual de Hierros y Suministros Martínez, a validar antes de publicar. No es la web oficial de la empresa.</div></footer>
+<script>
+function grp(id,cb){const g=document.getElementById(id);g.onclick=e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cb(b)}}
+const fmt=n=>(Math.round(n/100)*100).toLocaleString('es-ES');
+let M='Hierro / acero',P='Corte láser';
+function upd(){ev.textContent=esp.value+' mm';qv.textContent=qty.value;out.textContent=P+' · '+M+' · '+esp.value+' mm · '+qty.value+' uds'}
+grp('mat',b=>{M=b.textContent;upd()});grp('pro',b=>{P=b.textContent;upd()});esp.oninput=upd;qty.oninput=upd;upd();
+toBot.onclick=e=>{e.preventDefault();HDBot.open();setTimeout(()=>HDBot.send('Quiero un presupuesto'),700)};
+window.BOT_CONFIG={brand:'Hierros Martínez',botName:'Asistente comercial',avatar:'HM',subtitle:'Presupuestos B2B · respuesta en horario de almacén',accent:'#f5b400',accentText:'#1d2125',headBg:'#1d2125',headText:'#fff',quickText:'#8a6400',font:"'IBM Plex Sans',system-ui,sans-serif",launchLabel:'Pedir precio',
+ greeting:['¡Hola! Soy el asistente comercial de Hierros Martínez. 🔩','Preparo tu solicitud de material o de corte con todos los datos para que el almacén te dé precio sin llamadas de ida y vuelta.'],
+ quick:['Quiero un presupuesto','¿Qué espesores cortáis?','¿Tenéis stock?','Hablar con un comercial'],
+ quickMap:{'Quiero un presupuesto':'presu','¿Qué espesores cortáis?':'esp','¿Tenéis stock?':'stock','Hablar con un comercial':'humano'},
+ intents:[{id:'presu',k:['presupuesto','precio','pedido','cortar','corte','laser','oxicorte','plegado','chapa','viga','perfil','tubo'],flow:'presu'},
+  {id:'esp',k:['espesor','grosor','mm','milimetro'],a:['Depende del proceso y del material: el láser es para piezas precisas en chapa y el oxicorte para grandes espesores.','Indícame material, espesor y medidas y el comercial te confirma si se puede y en qué plazo.'],quick:['Quiero un presupuesto']},
+  {id:'stock',k:['stock','disponible','hay','teneis'],a:'El almacén trabaja con stock de hierro, acero y aluminio. En la versión real el asistente consultaría disponibilidad con el comercial; ahora te preparo la solicitud.',quick:['Quiero un presupuesto']},
+  {id:'plano',k:['plano','dxf','dwg','pdf','dibujo'],a:'Sí: en la versión real podrás adjuntar el plano (DXF, DWG o PDF) y llegará al comercial junto a la solicitud.'},
+  {id:'contacto',k:['telefono','email','direccion','donde','horario','contacto'],a:['📍 Molina de Segura (Murcia)','📞 968 25 20 68','✉️ comercial@hierrosmartinez.com']},
+  {id:'humano',k:['persona','comercial','hablar','llamar'],a:['Claro. En la versión real, el asistente pasaría tu solicitud al comercial para que te llame.','Ahora mismo: 📞 968 25 20 68']},
+  {id:'gracias',k:['gracias','perfecto'],a:'¡A ti! Aquí estoy para el próximo pedido.'}],
+ flows:{presu:{intro:'Perfecto, preparo tu solicitud.',steps:[
+  {field:'mat',q:'¿Qué material?',options:['Hierro / acero','Acero inoxidable','Aluminio','Galvanizado']},
+  {field:'pro',q:'¿Qué necesitas?',options:['Solo material','Corte láser','Oxicorte','Plegado','Corte de sierra']},
+  {field:'med',q:'Medidas, espesor y cantidad (ej. chapa 6 mm, 40 piezas de 200×150, o "tengo plano")'},
+  {field:'cuando',q:'¿Para cuándo lo necesitas?',options:['Urgente (esta semana)','Próximas 2 semanas','Sin prisa']},
+  {field:'emp',q:'¿Nombre del taller o empresa?'},
+  {field:'tel',q:'¿Teléfono de contacto?',validate:(t)=>t.replace(/\D/g,'').length<9?'Necesito 9 dígitos para que te llamen.':null}],
+  done:(d)=>{const hot=/Urgente/.test(d.cuando);return{msgs:['Gracias. Esta es la ficha que recibiría el comercial:'],card:{title:hot?'🔥 Pedido urgente':'Nueva solicitud B2B',rows:[['Empresa',d.emp],['Teléfono',d.tel],['Material',d.mat],['Servicio',d.pro],['Detalle',d.med],['Plazo',d.cuando]],note:'Demostración: no se ha enviado nada. En producción llegaría al móvil del responsable comercial, con el plano adjunto si lo hay.'},after:[/plano/i.test(d.med)?'En la versión real te pediría ahora el archivo del plano.':'Con estos datos el almacén puede darte precio y plazo.']}}}},
+ fallback:['No te he entendido del todo.','Puedo preparar una solicitud de material o de corte, o pasarte con un comercial.'],fallbackQuick:['Quiero un presupuesto','Hablar con un comercial']};
+</script>
+<script src="../assets/chatbot.js"></script>
+</body>
+</html>

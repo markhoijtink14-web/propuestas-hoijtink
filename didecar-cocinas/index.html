@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta de rediseño · Didecar Cocinas (demo)</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,700&family=Manrope:wght@400;500;700&display=swap">
+<style>
+:root{--fh:'Playfair Display',Georgia,serif;--fb:'Manrope',system-ui,sans-serif;--ink:#2b2a24;--bg:#faf7f0;--card:#fff;--line:#e8e1d2;--mut:#6b6658;--ac:#5f6b3a;--ac2:#5f6b3a;--acT:#fff;--acSoft:rgba(95,107,58,.12);--hd:#faf7f0;--hdT:#2b2a24;--hb:linear-gradient(120deg,#ede4d3,#faf7f0);--hbT:#2b2a24;--tb:#2f3326;--tbT:#f4efe3;--tbox:#383d2e;--tline:#4c5340;--ctb:#c8a46e;--ctT:#2b2a24;--ft:#2b2a24;--ftT:#b8b09d;--r:14px}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.6 var(--fb);color:var(--ink);background:var(--bg)}
+a{color:inherit;text-decoration:none}
+.concept{background:var(--ac);color:var(--acT);font:600 12.5px/1.4 var(--fb);text-align:center;padding:7px 12px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 26px}
+header{background:var(--hd);color:var(--hdT);position:sticky;top:0;z-index:40;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;height:74px;gap:28px}
+.logo{font:700 22px/1.05 var(--fh);display:flex;align-items:center;gap:10px}
+.logo i{width:38px;height:38px;background:var(--ac);color:var(--acT);display:grid;place-items:center;font:700 14px var(--fb);font-style:normal;border-radius:var(--r)}
+.logo small{display:block;font:600 10.5px var(--fb);letter-spacing:.18em;text-transform:uppercase;opacity:.65;margin-top:3px}
+nav{margin-left:auto;display:flex;gap:26px;font-weight:600;font-size:15px}nav a{opacity:.8}nav a:hover{opacity:1;color:var(--ac)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;padding:15px 24px;font:700 15px var(--fb);cursor:pointer;border-radius:var(--r);transition:.2s}
+.btn-a{background:var(--ac);color:var(--acT)}.btn-a:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-g{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+section{padding:92px 0}
+.lab{font:700 12.5px var(--fb);letter-spacing:.2em;text-transform:uppercase;color:var(--ac2)}
+h1,h2,h3{font-family:var(--fh);margin:0}
+h2{font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-.02em;margin-top:12px}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}.sh p{max-width:440px;margin:0;color:var(--mut)}
+.hero{background:var(--hb);color:var(--hbT);padding:84px 0 70px;position:relative;overflow:hidden}
+.hero .g{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,82px);line-height:.98;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;color:var(--ac)}
+.hero p.lead{font-size:19px;opacity:.85;max-width:580px;margin:24px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:grid;gap:14px}
+.fact{background:var(--card);color:var(--ink);padding:22px 24px;border-radius:var(--r);border-left:5px solid var(--ac)}
+.fact b{font:700 34px/1 var(--fh);display:block;color:var(--ac2)}.fact span{font-size:14.5px;color:var(--mut)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.s{background:var(--card);padding:30px;border-radius:var(--r);border:1px solid var(--line);transition:.25s;min-height:210px}
+.s:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(0,0,0,.35)}
+.s .n{font:700 14px var(--fb);color:var(--ac2);letter-spacing:.12em}
+.s h3{font-size:23px;margin:14px 0 8px}.s p{margin:0;color:var(--mut);font-size:15.5px}
+.tool{background:var(--tb);color:var(--tbT)}
+.tool .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.tool .intro{opacity:.85;font-size:18px;margin:20px 0}
+.tbox{background:var(--tbox);border:1px solid var(--tline);padding:30px;border-radius:var(--r)}
+.tbox label{display:block;font:700 12px var(--fb);letter-spacing:.14em;text-transform:uppercase;opacity:.7;margin-top:6px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 20px}
+.opts button{background:transparent;border:1.5px solid var(--tline);color:inherit;padding:13px;font:600 15px var(--fb);cursor:pointer;text-align:left;border-radius:calc(var(--r)/1.5)}
+.opts button.on{border-color:var(--ac);background:var(--acSoft);color:var(--ac)}
+input[type=range]{width:100%;accent-color:var(--ac);margin:10px 0 20px}
+.val{float:right;font-weight:700;letter-spacing:0;text-transform:none;opacity:1}
+.res{border-top:1px solid var(--tline);padding-top:20px}
+.res b{font:700 40px/1.05 var(--fh);color:var(--ac);display:block}
+.res small{display:block;opacity:.7;font-size:13px;margin-top:10px}
+.zones{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.zones span{border:1.5px solid var(--ink);padding:9px 15px;font:600 14px var(--fb);border-radius:var(--r)}
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:2px solid var(--ink)}
+.p{padding-top:26px}.p b{font:700 15px var(--fb);color:var(--ac2)}.p h3{font-size:21px;margin:8px 0}.p p{margin:0;color:var(--mut);font-size:15.5px}
+.ct{background:var(--ctb);color:var(--ctT)}
+.ct .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+.ct h2{font-size:clamp(36px,5vw,66px)}
+.ct .d{font:600 17px/1.9 var(--fb)}
+footer{background:var(--ft);color:var(--ftT);font-size:13.5px;padding:32px 0 100px}
+@media (max-width:980px){nav{display:none}.hero .g,.tool .wrap,.ct .wrap{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.proc{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.svc,.proc{grid-template-columns:1fr}header .btn{display:none}section{padding:62px 0}.opts{grid-template-columns:1fr}}
+
+.hero h1{font-weight:700}.hero h1 em{font-style:italic;color:#5f6b3a}h2{font-weight:700}.s h3{font-weight:700}.fact{border-left-color:#c8a46e}.fact b{color:#5f6b3a}.ct .btn-a{background:#2b2a24}.tool .opts button.on{color:#d7e3a8;border-color:#d7e3a8;background:rgba(215,227,168,.1)}.tool .res b{color:#d7e3a8}
+</style>
+</head>
+<body>
+<div class="concept">🔎 Propuesta conceptual de rediseño preparada por Hoijtink Digital para Didecar Cocinas. No es la web oficial de la empresa.</div>
+<header><div class="wrap">
+  <a class="logo" href="#"><i>D</i><span>Didecar<small>Cocinas a medida · Cartagena</small></span></a>
+  <nav><a href="#servicios">Cocinas</a><a href="#disena">Diseña tu cocina</a><a href="#contacto">Visítanos</a></nav>
+  <a class="btn btn-a" href="#disena">Pedir cita</a>
+</div></header>
+<section class="hero"><div class="wrap g">
+  <div><span class="lab">Diseño, fabricación e instalación</span><h1>Tu cocina, <em>diseñada y hecha a medida</em> en Cartagena.</h1><p class="lead">Cocinas y muebles de madera a medida: medimos, diseñamos, fabricamos e instalamos. Configura tu cocina, mira una horquilla orientativa y reserva cita.</p>
+    <div class="cta"><a class="btn btn-a" href="#disena">Diseñar mi cocina →</a><a class="btn btn-g" href="#" data-open-bot="Quiero diseñar mi cocina">Hablar con el asistente</a></div></div>
+  <div class="facts"><div class="fact"><b>A medida</b><span>Diseño, fabricación e instalación de cocinas</span></div><div class="fact"><b>Madera</b><span>Muebles de madera a medida para toda la casa</span></div><div class="fact"><b>Cartagena</b><span>Av. Nueva Cartagena 34, San Antonio Abad</span></div></div>
+</div></section>
+<section id="servicios"><div class="wrap">
+  <div class="sh"><div><span class="lab">Qué hacemos</span><h2>Cocinas que se<br>adaptan a ti</h2></div><p>Cada cocina se diseña para su espacio y su forma de cocinar, con instalación incluida.</p></div>
+  <div class="svc"><div class="s"><div class="n">01</div><h3>Cocinas a medida</h3><p>Diseño adaptado a tu espacio, con distribución pensada para el uso diario.</p></div><div class="s"><div class="n">02</div><h3>Islas y penínsulas</h3><p>Zonas de trabajo y comedor integradas.</p></div><div class="s"><div class="n">03</div><h3>Muebles de madera</h3><p>Armarios, vestidores y mobiliario a medida.</p></div><div class="s"><div class="n">04</div><h3>Encimeras</h3><p>Selección y colocación de encimeras.</p></div><div class="s"><div class="n">05</div><h3>Electrodomésticos</h3><p>Integración de electrodomésticos en el diseño.</p></div><div class="s"><div class="n">06</div><h3>Instalación</h3><p>Montaje completo por nuestro equipo.</p></div></div>
+</div></section>
+<section class="tool" id="disena"><div class="wrap">
+  <div><span class="lab">Configurador</span><h2>Diseña tu cocina en 30 segundos</h2><p class="intro">Elige la forma, los metros lineales y la gama. Verás una horquilla orientativa y podrás reservar cita para el diseño en 3D.</p><p style="opacity:.6;font-size:14px">Filtra por presupuesto antes de la primera cita: el cliente llega sabiendo en qué rango se mueve y el equipo recibe forma, metros y gama.</p></div>
+  <div class="tbox"><label>Forma</label><div class="opts" id="forma"><button class="on" data-f="1">Lineal</button><button data-f="1.15">En L</button><button data-f="1.3">En U</button><button data-f="1.45">Con isla</button></div><label>Metros lineales <span class="val" id="mlv">4 m</span></label><input type="range" id="ml" min="2" max="12" value="4" step="0.5"><label>Gama</label><div class="opts" id="gama"><button data-g="0.8">Esencial</button><button class="on" data-g="1">Media</button><button data-g="1.5">Alta</button></div><div class="res"><span class="lab" style="color:#d7e3a8">Horquilla orientativa</span><b id="out">—</b><small>Rangos de ejemplo para esta demo (mobiliario e instalación, sin electrodomésticos), configurables con los precios reales de Didecar. No es un presupuesto.</small><a class="btn btn-a" style="margin-top:16px;width:100%;background:#d7e3a8;color:#2b2a24" href="#" id="toBot">Reservar cita de diseño</a></div></div>
+</div></section>
+<section><div class="wrap">
+  <div class="sh"><div><span class="lab">Proceso</span><h2>Así trabajamos</h2></div><p>De la primera idea a la cocina instalada, con el mismo equipo.</p></div>
+  <div class="proc"><div class="p"><b>01</b><h3>Cita</h3><p>Nos cuentas cómo cocinas y qué necesitas.</p></div><div class="p"><b>02</b><h3>Medición</h3><p>Medimos el espacio en tu casa.</p></div><div class="p"><b>03</b><h3>Diseño</h3><p>Propuesta con distribución, materiales y precio.</p></div><div class="p"><b>04</b><h3>Instalación</h3><p>Fabricamos y montamos tu cocina.</p></div></div>
+  <div style="margin-top:56px"><span class="lab">Dónde trabajamos</span><div class="zones"><span>Cartagena</span><span>San Antonio Abad</span><span>Campo de Cartagena</span><span>La Unión</span><span>Mar Menor</span></div></div>
+</div></section>
+<section class="ct" id="contacto"><div class="wrap">
+  <div><span class="lab" style="color:inherit;opacity:.75">Contacto</span><h2>Ven a diseñar tu cocina</h2></div>
+  <div><div class="d">📍 Av. Nueva Cartagena, 34 · 30310 San Antonio Abad (Cartagena)<br>📞 968 923 526<br>✉️ info@didecar.com</div><a class="btn btn-a" style="margin-top:22px" href="#" data-open-bot="Quiero diseñar mi cocina">Reservar cita</a></div>
+</div></section>
+<footer><div class="wrap">Propuesta conceptual de rediseño preparada por Hoijtink Digital. Diseño, textos e ilustraciones propios; servicios, zonas y datos de contacto tomados de la web pública actual de Didecar Cocinas, a validar antes de publicar. No es la web oficial de la empresa.</div></footer>
+<script>
+function grp(id,cb){const g=document.getElementById(id);g.onclick=e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cb(b)}}
+const fmt=n=>(Math.round(n/100)*100).toLocaleString('es-ES');
+let F=1,G=1;const BASE=[900,1600];
+function calc(){const m=+ml.value;mlv.textContent=m.toString().replace('.',',')+' m';out.textContent=fmt(BASE[0]*m*F*G)+' – '+fmt(BASE[1]*m*F*G)+' €'}
+grp('forma',b=>{F=+b.dataset.f;calc()});grp('gama',b=>{G=+b.dataset.g;calc()});ml.oninput=calc;calc();
+toBot.onclick=e=>{e.preventDefault();HDBot.open();setTimeout(()=>HDBot.send('Quiero diseñar mi cocina'),700)};
+function est(f,m){const k={'Lineal':1,'En L':1.15,'En U':1.3,'Con isla':1.45}[f]||1;m=parseFloat(String(m).replace(',','.'))||4;return fmt(BASE[0]*m*k)+' – '+fmt(BASE[1]*m*k)+' €'}
+window.BOT_CONFIG={brand:'Didecar Cocinas',botName:'Asistente Didecar',avatar:'D',subtitle:'Diseño de cocinas a medida',accent:'#5f6b3a',accentText:'#fff',headBg:'#2f3326',headText:'#fff',quickText:'#4a542c',font:"'Manrope',system-ui,sans-serif",launchLabel:'Diseña tu cocina',
+ greeting:['¡Hola! Soy el asistente de Didecar. 🍳','Te ayudo a dar forma a tu cocina, te doy una horquilla orientativa y te reservo cita con el diseñador.'],
+ quick:['Quiero diseñar mi cocina','¿Cuánto tardáis?','¿Hacéis muebles a medida?','Hablar con el diseñador'],
+ quickMap:{'Quiero diseñar mi cocina':'presu','¿Cuánto tardáis?':'plazo','¿Hacéis muebles a medida?':'muebles','Hablar con el diseñador':'humano'},
+ intents:[{id:'presu',k:['diseñar','disenar','cocina','presupuesto','precio','cuanto cuesta','isla','cita'],flow:'presu'},
+  {id:'plazo',k:['cuanto tarda','plazo','tiempo','semanas','cuando'],a:'Depende del diseño y de los materiales elegidos. Tras la medición recibes el plazo de fabricación e instalación junto al presupuesto.',quick:['Quiero diseñar mi cocina']},
+  {id:'muebles',k:['mueble','armario','vestidor','madera','salon'],a:'Sí: además de cocinas, Didecar fabrica muebles de madera a medida (armarios, vestidores y más).'},
+  {id:'contacto',k:['donde','direccion','telefono','email','exposicion','horario'],a:['📍 Av. Nueva Cartagena 34 · San Antonio Abad (Cartagena)','📞 968 923 526','✉️ info@didecar.com']},
+  {id:'humano',k:['persona','hablar','llamar','diseñador','disenador'],a:['Claro. En la versión real, el asistente pasaría tu resumen al diseñador para que te llame.','Ahora mismo: 📞 968 923 526']},
+  {id:'gracias',k:['gracias','perfecto'],a:'¡A ti! Nos vemos para diseñar tu cocina.'}],
+ flows:{presu:{intro:'¡Genial! 6 preguntas rápidas.',steps:[
+  {field:'forma',q:'¿Qué forma tendría tu cocina?',options:['Lineal','En L','En U','Con isla']},
+  {field:'ml',q:'¿Cuántos metros lineales de muebles, más o menos? (ej. 4)'},
+  {field:'estilo',q:'¿Qué estilo te gusta?',options:['Moderno','Nórdico / madera','Clásico','Aún no lo sé']},
+  {field:'cuando',q:'¿Cuándo te gustaría tenerla?',options:['Lo antes posible','En 1-3 meses','Solo estoy mirando']},
+  {field:'nombre',q:'¿Cómo te llamas?'},
+  {field:'tel',q:'¿Teléfono para reservar la cita?',validate:(t)=>t.replace(/\D/g,'').length<9?'Necesito 9 dígitos para que te llamen.':null}],
+  done:(d)=>{const e=est(d.forma,d.ml);const hot=/antes posible/.test(d.cuando);return{msgs:[`Gracias, ${d.nombre.split(' ')[0]}. Para una cocina ${d.forma.toLowerCase()} de unos ${d.ml} m lineales, la horquilla orientativa es <b>${e}</b> (gama media, sin electrodomésticos).`,'El precio final se cierra tras medir y diseñar contigo.'],card:{title:hot?'🔥 Lead caliente: cita de diseño':'Nueva cita de diseño',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Forma',d.forma],['Metros lineales',d.ml],['Estilo',d.estilo],['Plazo',d.cuando],['Horquilla vista',e]],note:'Demostración: no se ha enviado nada. En producción llegaría al móvil del responsable de la tienda.'}}}}},
+ fallback:['No te he entendido del todo.','Puedo ayudarte a configurar tu cocina, darte una horquilla o reservarte cita.'],fallbackQuick:['Quiero diseñar mi cocina','Hablar con el diseñador']};
+</script>
+<script src="../assets/chatbot.js"></script>
+</body>
+</html>
