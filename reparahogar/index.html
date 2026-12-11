@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta de rediseño · Reparahogar (Servi 2004 Reparahogar S.L.) (demo)</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{--fh:'Archivo',system-ui,sans-serif;--fb:'Source Sans 3',system-ui,sans-serif;--ink:#14213d;--bg:#f5f7fb;--card:#fff;--line:#dbe2ee;--mut:#5a6782;--ac:#e63946;--ac2:#c42b37;--acT:#fff;--acSoft:rgba(230,57,70,.10);--hd:#fff;--hdT:#14213d;--hb:#14213d;--hbT:#fff;--tb:#fff;--tbT:#14213d;--tbox:#f5f7fb;--tline:#dbe2ee;--ctb:#14213d;--ctT:#fff;--ft:#0d1730;--ftT:#93a0bb;--r:10px}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.6 var(--fb);color:var(--ink);background:var(--bg)}
+a{color:inherit;text-decoration:none}
+.concept{background:var(--ac);color:var(--acT);font:600 12.5px/1.4 var(--fb);text-align:center;padding:7px 12px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 26px}
+header{background:var(--hd);color:var(--hdT);position:sticky;top:0;z-index:40;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;height:74px;gap:28px}
+.logo{font:700 22px/1.05 var(--fh);display:flex;align-items:center;gap:10px}
+.logo i{width:38px;height:38px;background:var(--ac);color:var(--acT);display:grid;place-items:center;font:700 14px var(--fb);font-style:normal;border-radius:var(--r)}
+.logo small{display:block;font:600 10.5px var(--fb);letter-spacing:.18em;text-transform:uppercase;opacity:.65;margin-top:3px}
+nav{margin-left:auto;display:flex;gap:26px;font-weight:600;font-size:15px}nav a{opacity:.8}nav a:hover{opacity:1;color:var(--ac)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;padding:15px 24px;font:700 15px var(--fb);cursor:pointer;border-radius:var(--r);transition:.2s}
+.btn-a{background:var(--ac);color:var(--acT)}.btn-a:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-g{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+section{padding:92px 0}
+.lab{font:700 12.5px var(--fb);letter-spacing:.2em;text-transform:uppercase;color:var(--ac2)}
+h1,h2,h3{font-family:var(--fh);margin:0}
+h2{font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-.02em;margin-top:12px}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}.sh p{max-width:440px;margin:0;color:var(--mut)}
+.hero{background:var(--hb);color:var(--hbT);padding:84px 0 70px;position:relative;overflow:hidden}
+.hero .g{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,82px);line-height:.98;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;color:var(--ac)}
+.hero p.lead{font-size:19px;opacity:.85;max-width:580px;margin:24px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:grid;gap:14px}
+.fact{background:var(--card);color:var(--ink);padding:22px 24px;border-radius:var(--r);border-left:5px solid var(--ac)}
+.fact b{font:700 34px/1 var(--fh);display:block;color:var(--ac2)}.fact span{font-size:14.5px;color:var(--mut)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.s{background:var(--card);padding:30px;border-radius:var(--r);border:1px solid var(--line);transition:.25s;min-height:210px}
+.s:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(0,0,0,.35)}
+.s .n{font:700 14px var(--fb);color:var(--ac2);letter-spacing:.12em}
+.s h3{font-size:23px;margin:14px 0 8px}.s p{margin:0;color:var(--mut);font-size:15.5px}
+.tool{background:var(--tb);color:var(--tbT)}
+.tool .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.tool .intro{opacity:.85;font-size:18px;margin:20px 0}
+.tbox{background:var(--tbox);border:1px solid var(--tline);padding:30px;border-radius:var(--r)}
+.tbox label{display:block;font:700 12px var(--fb);letter-spacing:.14em;text-transform:uppercase;opacity:.7;margin-top:6px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 20px}
+.opts button{background:transparent;border:1.5px solid var(--tline);color:inherit;padding:13px;font:600 15px var(--fb);cursor:pointer;text-align:left;border-radius:calc(var(--r)/1.5)}
+.opts button.on{border-color:var(--ac);background:var(--acSoft);color:var(--ac)}
+input[type=range]{width:100%;accent-color:var(--ac);margin:10px 0 20px}
+.val{float:right;font-weight:700;letter-spacing:0;text-transform:none;opacity:1}
+.res{border-top:1px solid var(--tline);padding-top:20px}
+.res b{font:700 40px/1.05 var(--fh);color:var(--ac);display:block}
+.res small{display:block;opacity:.7;font-size:13px;margin-top:10px}
+.zones{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.zones span{border:1.5px solid var(--ink);padding:9px 15px;font:600 14px var(--fb);border-radius:var(--r)}
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:2px solid var(--ink)}
+.p{padding-top:26px}.p b{font:700 15px var(--fb);color:var(--ac2)}.p h3{font-size:21px;margin:8px 0}.p p{margin:0;color:var(--mut);font-size:15.5px}
+.ct{background:var(--ctb);color:var(--ctT)}
+.ct .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+.ct h2{font-size:clamp(36px,5vw,66px)}
+.ct .d{font:600 17px/1.9 var(--fb)}
+footer{background:var(--ft);color:var(--ftT);font-size:13.5px;padding:32px 0 100px}
+@media (max-width:980px){nav{display:none}.hero .g,.tool .wrap,.ct .wrap{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.proc{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.svc,.proc{grid-template-columns:1fr}header .btn{display:none}section{padding:62px 0}.opts{grid-template-columns:1fr}}
+
+.hero h1{font-weight:800}h2{font-weight:800}.s h3{font-weight:800;font-size:21px}.fact{border-left-color:#e63946}.chan{display:grid;gap:10px;margin-top:6px}.chan div{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid #dbe2ee;border-radius:10px;padding:14px 16px;font-weight:600}.chan div.on{border-color:#e63946;box-shadow:0 0 0 3px rgba(230,57,70,.12)}.chan small{color:#5a6782;font-weight:400}
+</style>
+</head>
+<body>
+<div class="concept">🔎 Propuesta conceptual de rediseño preparada por Hoijtink Digital para Reparahogar (Servi 2004 Reparahogar S.L.). No es la web oficial de la empresa.</div>
+<header><div class="wrap">
+  <a class="logo" href="#"><i>RH</i><span>Reparahogar<small>Lorca · Siniestros y reformas</small></span></a>
+  <nav><a href="#servicios">Servicios</a><a href="#triaje">¿Qué te ha pasado?</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn btn-a" href="#triaje">Tengo un siniestro</a>
+</div></header>
+<section class="hero"><div class="wrap g">
+  <div><span class="lab">Lorca y valle del Guadalentín</span><h1>Incendio, agua o reforma: <em>te atendemos por el canal correcto.</em></h1><p class="lead">Más de 19 años reparando y reformando viviendas y negocios, especializados en incendios y siniestros. Dinos qué ha pasado y te pasamos directamente con quien lo resuelve.</p>
+    <div class="cta"><a class="btn btn-a" href="#triaje">Decirnos qué ha pasado →</a><a class="btn btn-g" href="#" data-open-bot="Tengo un siniestro">Hablar con el asistente</a></div></div>
+  <div class="facts"><div class="fact"><b>+19 años</b><span>De experiencia en construcción, reformas y siniestros</span></div><div class="fact"><b>Siniestros</b><span>Especialistas en incendios y daños por agua</span></div><div class="fact"><b>5 zonas</b><span>Lorca, Totana, Alhama, Águilas y Mazarrón</span></div></div>
+</div></section>
+<section id="servicios"><div class="wrap">
+  <div class="sh"><div><span class="lab">Qué hacemos</span><h2>Reparamos, rehabilitamos<br>y reformamos</h2></div><p>Desde la urgencia de un siniestro hasta la reforma completa, con una sola empresa.</p></div>
+  <div class="svc"><div class="s"><div class="n">01</div><h3>Incendios</h3><p>Limpieza, saneamiento y reconstrucción tras un incendio.</p></div><div class="s"><div class="n">02</div><h3>Daños por agua</h3><p>Localización, secado y reparación de filtraciones y fugas.</p></div><div class="s"><div class="n">03</div><h3>Siniestros con seguro</h3><p>Trabajamos con tu aseguradora y con los peritos.</p></div><div class="s"><div class="n">04</div><h3>Reformas</h3><p>Baños, cocinas y reformas integrales.</p></div><div class="s"><div class="n">05</div><h3>Albañilería y pintura</h3><p>Trabajos de mantenimiento y acabados.</p></div><div class="s"><div class="n">06</div><h3>Empresas y comunidades</h3><p>Mantenimiento y reparaciones para negocios y comunidades.</p></div></div>
+</div></section>
+<section class="tool" id="triaje"><div class="wrap">
+  <div><span class="lab">Triaje</span><h2>¿Qué te ha pasado?</h2><p class="intro">Elige tu caso y te mostramos el canal adecuado. Así ninguna consulta acaba en el número equivocado.</p><p style="opacity:.6;font-size:14px">Hoy el botón de WhatsApp de la web y el número que se anuncia para reformas no coinciden. El triaje reparte cada consulta al canal correcto.</p></div>
+  <div class="tbox"><label>Mi caso</label><div class="opts" id="caso"><button class="on" data-c="0">Incendio o humo</button><button data-c="1">Agua / filtración</button><button data-c="2">Quiero una reforma</button><button data-c="3">Soy aseguradora / perito</button></div><label>Canal recomendado</label><div class="chan" id="chan"></div><div class="res" style="margin-top:18px"><small>Los números son los que publica la empresa hoy; en la versión real se ajustan a su organización interna.</small><a class="btn btn-a" style="margin-top:14px;width:100%" href="#" id="toBot">Dejar mis datos al asistente</a></div></div>
+</div></section>
+<section><div class="wrap">
+  <div class="sh"><div><span class="lab">Proceso</span><h2>Así trabajamos</h2></div><p>En un siniestro, la rapidez importa: valoramos, coordinamos con el seguro y reparamos.</p></div>
+  <div class="proc"><div class="p"><b>01</b><h3>Aviso</h3><p>Nos cuentas qué ha pasado por el canal correcto.</p></div><div class="p"><b>02</b><h3>Valoración</h3><p>Visitamos y valoramos los daños.</p></div><div class="p"><b>03</b><h3>Seguro</h3><p>Coordinamos con la aseguradora y el perito.</p></div><div class="p"><b>04</b><h3>Reparación</h3><p>Reconstruimos y dejamos todo limpio.</p></div></div>
+  <div style="margin-top:56px"><span class="lab">Dónde trabajamos</span><div class="zones"><span>Lorca</span><span>Totana</span><span>Alhama de Murcia</span><span>Águilas</span><span>Mazarrón</span></div></div>
+</div></section>
+<section class="ct" id="contacto"><div class="wrap">
+  <div><span class="lab" style="color:inherit;opacity:.75">Contacto</span><h2>¿Necesitas ayuda ahora?</h2></div>
+  <div><div class="d">📞 Particulares: 604 426 000<br>📞 Oficina: 868 189 100<br>💬 WhatsApp reformas: 632 634 509<br>✉️ info@reparahogarmurcia.es</div><a class="btn btn-a" style="margin-top:22px" href="#" data-open-bot="Tengo un siniestro">Hablar con el asistente</a></div>
+</div></section>
+<footer><div class="wrap">Propuesta conceptual de rediseño preparada por Hoijtink Digital. Diseño, textos e ilustraciones propios; servicios, zonas y datos de contacto tomados de la web pública actual de Reparahogar (Servi 2004 Reparahogar S.L.), a validar antes de publicar. No es la web oficial de la empresa.</div></footer>
+<script>
+function grp(id,cb){const g=document.getElementById(id);g.onclick=e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cb(b)}}
+const fmt=n=>(Math.round(n/100)*100).toLocaleString('es-ES');
+const CH=[['Urgencias particulares','604 426 000'],['Oficina','868 189 100'],['WhatsApp reformas','632 634 509'],['Email','info@reparahogarmurcia.es']];const MAP=[[0,1],[0,1],[2,3],[1,3]];let K=0;
+function draw(){chan.innerHTML=CH.map((c,i)=>`<div class="${MAP[K].includes(i)?'on':''}"><span>${c[0]}<br><small>${c[1]}</small></span><span>${MAP[K][0]===i?'Recomendado':''}</span></div>`).join('')}
+grp('caso',b=>{K=+b.dataset.c;draw()});draw();
+toBot.onclick=e=>{e.preventDefault();HDBot.open();setTimeout(()=>HDBot.send(K<2?'Tengo un siniestro':'Quiero un presupuesto de reforma'),700)};
+window.BOT_CONFIG={brand:'Reparahogar',botName:'Asistente Reparahogar',avatar:'RH',subtitle:'Siniestros y reformas · Lorca',accent:'#e63946',accentText:'#fff',headBg:'#14213d',headText:'#fff',quickText:'#c42b37',font:"'Source Sans 3',system-ui,sans-serif",launchLabel:'¿Qué te ha pasado?',
+ greeting:['¡Hola! Soy el asistente de Reparahogar. 🏠','Dime qué ha pasado y te paso con quien lo resuelve: siniestros, reformas o reparaciones.'],
+ quick:['Tengo un siniestro','Quiero un presupuesto de reforma','¿Trabajáis con mi seguro?','¿En qué zonas estáis?'],
+ quickMap:{'Tengo un siniestro':'sin','Quiero un presupuesto de reforma':'ref','¿Trabajáis con mi seguro?':'seguro','¿En qué zonas estáis?':'zona'},
+ intents:[{id:'sin',k:['siniestro','incendio','fuego','humo','agua','inundacion','fuga','filtracion','urgente','urgencia'],flow:'sin'},
+  {id:'ref',k:['reforma','presupuesto','baño','bano','cocina','obra'],flow:'ref'},
+  {id:'seguro',k:['seguro','aseguradora','perito','poliza'],a:['Sí: Reparahogar está especializada en siniestros y trabaja con aseguradoras y peritos.','Si tienes el número de póliza o de siniestro a mano, apúntalo: agiliza mucho.'],quick:['Tengo un siniestro']},
+  {id:'zona',k:['zona','donde','lorca','totana','aguilas','alhama','mazarron'],a:'Trabajamos en el valle del Guadalentín: Lorca, Totana, Alhama de Murcia, Águilas y Mazarrón.'},
+  {id:'contacto',k:['telefono','whatsapp','email','oficina','contacto'],a:['📞 Particulares: 604 426 000','📞 Oficina: 868 189 100','💬 WhatsApp reformas: 632 634 509','✉️ info@reparahogarmurcia.es']},
+  {id:'gracias',k:['gracias','perfecto'],a:'¡A ti! Mucho ánimo, lo dejamos en buenas manos.'}],
+ flows:{sin:{intro:'Vamos rápido. 5 preguntas.',steps:[
+   {field:'tipo',q:'¿Qué ha pasado?',options:['Incendio o humo','Agua / inundación','Otro daño']},
+   {field:'seg',q:'¿Tienes seguro que lo cubra?',options:['Sí, ya he dado parte','Sí, aún no he dado parte','No / no lo sé']},
+   {field:'loc',q:'¿En qué localidad?'},
+   {field:'nombre',q:'¿Cómo te llamas?'},
+   {field:'tel',q:'¿Teléfono para llamarte?',validate:(t)=>t.replace(/\D/g,'').length<9?'Necesito 9 dígitos para que te llamen.':null}],
+   done:(d)=>({msgs:[`Gracias, ${d.nombre.split(' ')[0]}. Tu aviso iría directo al equipo de siniestros.`],card:{title:'🔥 Siniestro: llamar hoy',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Daño',d.tipo],['Seguro',d.seg],['Localidad',d.loc],['Canal','Urgencias · 604 426 000']],note:'Demostración: no se ha enviado nada. En producción llegaría al móvil del responsable de guardia.'}})},
+  ref:{intro:'¡Perfecto! 4 preguntas.',steps:[
+   {field:'tipo',q:'¿Qué quieres reformar?',options:['Baño','Cocina','Vivienda completa','Local / otro']},
+   {field:'loc',q:'¿En qué localidad?'},
+   {field:'nombre',q:'¿Cómo te llamas?'},
+   {field:'tel',q:'¿Teléfono de contacto?',validate:(t)=>t.replace(/\D/g,'').length<9?'Necesito 9 dígitos para que te llamen.':null}],
+   done:(d)=>({msgs:[`Gracias, ${d.nombre.split(' ')[0]}. Te contactaría el equipo de reformas para concertar la visita.`],card:{title:'Nueva solicitud de reforma',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Obra',d.tipo],['Localidad',d.loc],['Canal','WhatsApp reformas · 632 634 509']],note:'Demostración: no se ha enviado nada. En producción llegaría al móvil del responsable de reformas.'}})}},
+ fallback:['No te he entendido del todo.','¿Es un siniestro (incendio, agua) o una reforma?'],fallbackQuick:['Tengo un siniestro','Quiero un presupuesto de reforma']};
+</script>
+<script src="../assets/chatbot.js"></script>
+</body>
+</html>
