@@ -4,102 +4,111 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Propuesta de rediseño · Quiñonero Martínez Arquitectos (QuiM) (demo)</title>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap">
+<title>Propuesta de nueva web · Quiñonero Martínez Arquitectos (demo)</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{--fh:'Space Grotesk',system-ui,sans-serif;--fb:'Space Grotesk',system-ui,sans-serif;--ink:#111;--bg:#fff;--card:#fff;--line:#e6e6e6;--mut:#666;--ac:#2346ff;--ac2:#2346ff;--acT:#fff;--acSoft:rgba(35,70,255,.08);--hd:#fff;--hdT:#111;--hb:#fff;--hbT:#111;--tb:#f4f4f2;--tbT:#111;--tbox:#fff;--tline:#dcdcdc;--ctb:#111;--ctT:#fff;--ft:#111;--ftT:#8c8c8c;--r:0px}
+:root{--fh:'Josefin Sans',sans-serif;--fb:'Inter',sans-serif;--ink:#1e1e1e;--bg:#fff;--card:#fff;--line:#e8e2d8;--mut:#5a5a5a;--ac:#8b6a45;--acT:#fff;--acSoft:rgba(139,106,69,.1);--hd:#fff;--hdT:#1e1e1e;--strip:#1e1e1e;--stripT:#fff;--tb:#f6f2eb;--tbT:#1e1e1e;--tbox:#fff;--tline:#e0d6c6;--ctb:#8b6a45;--ctT:#fff;--ft:#1e1e1e;--ftT:#9b9b9b;--h1w:300;--h2w:400;--h1ls:-.02em;--logoH:50px}
 
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font:400 16px/1.6 var(--fb);color:var(--ink);background:var(--bg)}
-a{color:inherit;text-decoration:none}
-.concept{background:var(--ac);color:var(--acT);font:600 12.5px/1.4 var(--fb);text-align:center;padding:7px 12px}
-.wrap{max-width:1200px;margin:0 auto;padding:0 26px}
-header{background:var(--hd);color:var(--hdT);position:sticky;top:0;z-index:40;border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;height:74px;gap:28px}
-.logo{font:700 22px/1.05 var(--fh);display:flex;align-items:center;gap:10px}
-.logo i{width:38px;height:38px;background:var(--ac);color:var(--acT);display:grid;place-items:center;font:700 14px var(--fb);font-style:normal;border-radius:var(--r)}
-.logo small{display:block;font:600 10.5px var(--fb);letter-spacing:.18em;text-transform:uppercase;opacity:.65;margin-top:3px}
-nav{margin-left:auto;display:flex;gap:26px;font-weight:600;font-size:15px}nav a{opacity:.8}nav a:hover{opacity:1;color:var(--ac)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;padding:15px 24px;font:700 15px var(--fb);cursor:pointer;border-radius:var(--r);transition:.2s}
-.btn-a{background:var(--ac);color:var(--acT)}.btn-a:hover{filter:brightness(1.08);transform:translateY(-1px)}
-.btn-g{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
-section{padding:92px 0}
-.lab{font:700 12.5px var(--fb);letter-spacing:.2em;text-transform:uppercase;color:var(--ac2)}
-h1,h2,h3{font-family:var(--fh);margin:0}
-h2{font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-.02em;margin-top:12px}
-.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}.sh p{max-width:440px;margin:0;color:var(--mut)}
-.hero{background:var(--hb);color:var(--hbT);padding:84px 0 70px;position:relative;overflow:hidden}
-.hero .g{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(40px,6vw,82px);line-height:.98;letter-spacing:-.03em}
-.hero h1 em{font-style:normal;color:var(--ac)}
-.hero p.lead{font-size:19px;opacity:.85;max-width:580px;margin:24px 0 30px}
+body{margin:0;font:400 17px/1.65 var(--fb);color:var(--ink);background:var(--bg)}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.concept{background:#111;color:#eee;font:500 12px/1.4 system-ui,sans-serif;text-align:center;padding:6px 12px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header{background:var(--hd);color:var(--hdT);position:sticky;top:0;z-index:40;box-shadow:0 1px 0 var(--line)}
+header .wrap{display:flex;align-items:center;gap:26px;height:84px}
+header .logo img{height:var(--logoH,54px);width:auto}
+nav{margin-left:auto;display:flex;gap:24px;font:600 15px var(--fb)}nav a:hover{color:var(--ac)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;padding:14px 24px;font:700 15px var(--fb);cursor:pointer;border-radius:var(--btnR,0);transition:.2s;letter-spacing:.01em}
+.btn-a{background:var(--ac);color:var(--acT)}.btn-a:hover{filter:brightness(1.1)}
+.btn-l{background:#fff;color:#111}.btn-o{box-shadow:inset 0 0 0 2px currentColor;color:inherit;background:transparent}
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:#222 center/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:var(--heroShade,linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.72) 100%))}
+.hero .wrap{position:relative;padding-bottom:70px;padding-top:120px;width:100%}
+.hero .k{font:600 13px var(--fb);letter-spacing:.22em;text-transform:uppercase;opacity:.9}
+.hero h1{font:var(--h1w,700) clamp(38px,5.6vw,74px)/1.02 var(--fh);margin:14px 0 18px;max-width:900px;letter-spacing:var(--h1ls,-.01em);text-transform:var(--h1tt,none)}
+.hero p{font-size:19px;max-width:640px;opacity:.92;margin:0 0 28px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.facts{display:grid;gap:14px}
-.fact{background:var(--card);color:var(--ink);padding:22px 24px;border-radius:var(--r);border-left:5px solid var(--ac)}
-.fact b{font:700 34px/1 var(--fh);display:block;color:var(--ac2)}.fact span{font-size:14.5px;color:var(--mut)}
-.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.s{background:var(--card);padding:30px;border-radius:var(--r);border:1px solid var(--line);transition:.25s;min-height:210px}
-.s:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(0,0,0,.35)}
-.s .n{font:700 14px var(--fb);color:var(--ac2);letter-spacing:.12em}
-.s h3{font-size:23px;margin:14px 0 8px}.s p{margin:0;color:var(--mut);font-size:15.5px}
+.strip{background:var(--strip);color:var(--stripT)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.strip div{padding:26px 22px 24px 0;border-right:1px solid rgba(255,255,255,.18);margin-right:22px}.strip div:last-child{border:0}
+.strip b{display:block;font:700 22px/1.15 var(--fh);margin-bottom:4px}.strip span{font-size:14.5px;opacity:.85}
+section{padding:90px 0}
+.lab{font:700 12.5px var(--fb);letter-spacing:.2em;text-transform:uppercase;color:var(--ac)}
+h2{font:var(--h2w,700) clamp(30px,3.8vw,50px)/1.08 var(--fh);margin:10px 0 0;text-transform:var(--h1tt,none)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.two p{color:var(--mut)}.two img{width:100%;height:440px;object-fit:cover}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.s{background:var(--card);border:1px solid var(--line)}.s img{width:100%;height:200px;object-fit:cover}
+.s .t{padding:22px 22px 24px}.s h3{font:700 21px/1.2 var(--fh);margin:0 0 6px;text-transform:var(--h3tt,none)}.s p{margin:0;color:var(--mut);font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.chips span{border:1px solid var(--line);padding:8px 14px;font-size:14.5px;background:var(--card)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:8px;margin-top:36px}
+.gal img{width:100%;height:100%;object-fit:cover}.gal img:first-child{grid-column:span 2;grid-row:span 2}
 .tool{background:var(--tb);color:var(--tbT)}
 .tool .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-.tool .intro{opacity:.85;font-size:18px;margin:20px 0}
-.tbox{background:var(--tbox);border:1px solid var(--tline);padding:30px;border-radius:var(--r)}
-.tbox label{display:block;font:700 12px var(--fb);letter-spacing:.14em;text-transform:uppercase;opacity:.7;margin-top:6px}
+.tool .intro{opacity:.85;font-size:18px;margin:18px 0}
+.tbox{background:var(--tbox);border:1px solid var(--tline);padding:30px;color:var(--tbT)}
+.tbox label{display:block;font:700 12px var(--fb);letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-top:6px}
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 20px}
-.opts button{background:transparent;border:1.5px solid var(--tline);color:inherit;padding:13px;font:600 15px var(--fb);cursor:pointer;text-align:left;border-radius:calc(var(--r)/1.5)}
-.opts button.on{border-color:var(--ac);background:var(--acSoft);color:var(--ac)}
+.opts button{background:transparent;border:1.5px solid var(--tline);color:inherit;padding:12px;font:600 15px var(--fb);cursor:pointer;text-align:left}
+.opts button.on{border-color:var(--ac2,var(--ac));background:var(--acSoft);color:var(--ac2,var(--ac))}
 input[type=range]{width:100%;accent-color:var(--ac);margin:10px 0 20px}
-.val{float:right;font-weight:700;letter-spacing:0;text-transform:none;opacity:1}
+.val{float:right;font-weight:700;text-transform:none;letter-spacing:0;opacity:1}
 .res{border-top:1px solid var(--tline);padding-top:20px}
-.res b{font:700 40px/1.05 var(--fh);color:var(--ac);display:block}
+.res b{font:700 34px/1.15 var(--fh);color:var(--ac2,var(--ac));display:block}
 .res small{display:block;opacity:.7;font-size:13px;margin-top:10px}
-.zones{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.zones span{border:1.5px solid var(--ink);padding:9px 15px;font:600 14px var(--fb);border-radius:var(--r)}
-.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:2px solid var(--ink)}
-.p{padding-top:26px}.p b{font:700 15px var(--fb);color:var(--ac2)}.p h3{font-size:21px;margin:8px 0}.p p{margin:0;color:var(--mut);font-size:15.5px}
+.chan{display:grid;gap:10px;margin-top:6px}.chan div{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);padding:14px 16px;font-weight:600;color:var(--ink)}
+.chan div.on{border-color:var(--ac);box-shadow:0 0 0 3px var(--acSoft)}.chan small{color:var(--mut);font-weight:400}
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:40px}
+.p{border-top:3px solid var(--ac);padding-top:18px}.p b{font:700 14px var(--fb);color:var(--ac)}.p h3{font:700 20px/1.25 var(--fh);margin:6px 0}.p p{margin:0;color:var(--mut);font-size:15.5px}
 .ct{background:var(--ctb);color:var(--ctT)}
-.ct .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
-.ct h2{font-size:clamp(36px,5vw,66px)}
-.ct .d{font:600 17px/1.9 var(--fb)}
-footer{background:var(--ft);color:var(--ftT);font-size:13.5px;padding:32px 0 100px}
-@media (max-width:980px){nav{display:none}.hero .g,.tool .wrap,.ct .wrap{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.proc{grid-template-columns:1fr 1fr}}
-@media (max-width:600px){.svc,.proc{grid-template-columns:1fr}header .btn{display:none}section{padding:62px 0}.opts{grid-template-columns:1fr}}
+.ct .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.ct .d{font-size:17px;line-height:1.9}
+footer{background:var(--ft);color:var(--ftT);font-size:13px;padding:30px 0 100px}
+footer .wrap{display:flex;gap:24px;align-items:center;flex-wrap:wrap}footer img{height:38px;width:auto;opacity:.9}
+@media(max-width:980px){nav{display:none}.two,.tool .wrap,.ct .wrap{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.strip .wrap,.proc{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.svc,.proc{grid-template-columns:1fr}.strip .wrap{grid-template-columns:1fr}.strip div{border:0}header .btn{display:none}section{padding:60px 0}.opts{grid-template-columns:1fr}.hero{min-height:88vh}.two img{height:280px}header .logo img{height:42px}}
 
-.logo i{font-size:11px;width:46px}.hero{border-bottom:1px solid #e6e6e6}.hero h1{font-weight:500;letter-spacing:-.045em}.hero h1 em{color:#2346ff}h2{font-weight:500;letter-spacing:-.04em}.s{border:0;border-top:2px solid #111;padding:26px 0 0;background:none}.s:hover{transform:none;box-shadow:none}.s h3{font-weight:500;font-size:26px}.fact{background:#f4f4f2;border-left:0;border-top:3px solid #2346ff}.fact b{font-weight:500;color:#111}.ct .btn-a{background:#fff;color:#111}.grid-art{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px}
+.hero h1{font-weight:300}.strip b{font-weight:400}.s h3{font-weight:600}footer img{background:#fff;padding:4px 8px}
 </style>
 </head>
 <body>
-<div class="concept">🔎 Propuesta conceptual de rediseño preparada por Hoijtink Digital para Quiñonero Martínez Arquitectos (QuiM). No es la web oficial de la empresa.</div>
+<div class="concept">Propuesta de nueva web preparada por Hoijtink Digital para Quiñonero Martínez Arquitectos con su logo, fotos y textos actuales. Demostración privada: no es la web oficial.</div>
 <header><div class="wrap">
-  <a class="logo" href="#"><i>QuiM</i><span>QuiM Arquitectos<small>Lorca · Desde 2016</small></span></a>
-  <nav><a href="#servicios">Estudio</a><a href="#consulta">Primera consulta</a><a href="#contacto">Contacto</a></nav>
-  <a class="btn btn-a" href="#consulta">Primera consulta</a>
+  <a class="logo" href="#"><img src="https://le-de.cdn-website.com/b3fedbd3e1024cf09ef2cb22e2abeaa9/dms3rep/multi/opt/logo-quinon-arquitectos-315w.webp" alt="Quiñonero Martínez Arquitectos"></a>
+  <nav><a href="#empresa">El estudio</a><a href="#servicios">Servicios</a><a href="#trabajos">Proyectos</a><a href="#consulta">Primera consulta</a></nav>
+  <a class="btn btn-a" href="https://wa.me/34601470337">Solicitar presupuesto</a>
 </div></header>
-<section class="hero"><div class="wrap g">
-  <div><span class="lab">Estudio de arquitectura · Lorca</span><h1>Arquitectura para vivir, trabajar <em>y construir ciudad.</em></h1><p class="lead">Vivienda, reformas, proyectos comerciales y terciarios, y urbanismo. Prepara tu primera consulta en dos minutos y llega a la reunión con lo esencial resuelto.</p>
-    <div class="cta"><a class="btn btn-a" href="#consulta">Preparar mi consulta →</a><a class="btn btn-g" href="#" data-open-bot="Quiero una primera consulta">Hablar con el asistente</a></div></div>
-  <div class="facts"><div class="fact"><b>2016</b><span>Estudio fundado en Lorca</span></div><div class="fact"><b>4 áreas</b><span>Vivienda, reformas, comercial y terciario, urbanismo</span></div><div class="fact"><b>L–V</b><span>Atención en horario de oficina; el asistente, 24 h</span></div></div>
+<section class="hero" style="background-image:url('https://le-de.cdn-website.com/b3fedbd3e1024cf09ef2cb22e2abeaa9/dms3rep/multi/opt/230445827-2-u860P3Md7e1783503514931-1920w.webp')"><div class="wrap">
+  <span class="k">Estudio de arquitectura en Lorca</span>
+  <h1>Arquitectura para crear espacios con identidad.</h1>
+  <p>Proyectos funcionales, eficientes y adaptados a cada cliente, desde la idea inicial hasta la ejecución.</p>
+  <div class="cta"><a class="btn btn-a" href="#consulta">Preparar mi primera consulta</a><a class="btn btn-o" href="#" data-open-bot="Quiero una primera consulta">Escribir al estudio</a></div>
 </div></section>
-<section id="servicios"><div class="wrap">
-  <div class="sh"><div><span class="lab">Qué hacemos</span><h2>Qué proyectamos</h2></div><p>Del encargo a la dirección de obra, con el mismo equipo y un calendario claro.</p></div>
-  <div class="svc"><div class="s"><div class="n">01</div><h3>Vivienda</h3><p>Vivienda unifamiliar de obra nueva, adaptada a la parcela y al cliente.</p></div><div class="s"><div class="n">02</div><h3>Reformas</h3><p>Rehabilitación y reforma de viviendas y edificios.</p></div><div class="s"><div class="n">03</div><h3>Comercial y terciario</h3><p>Locales, oficinas y espacios de negocio.</p></div><div class="s"><div class="n">04</div><h3>Urbanismo</h3><p>Planeamiento y gestión urbanística.</p></div><div class="s"><div class="n">05</div><h3>Licencias</h3><p>Tramitación de licencias y documentación técnica.</p></div><div class="s"><div class="n">06</div><h3>Dirección de obra</h3><p>Seguimiento técnico hasta la entrega.</p></div></div>
+<div class="strip"><div class="wrap"><div><b>Diseño personalizado</b><span>cada proyecto parte de tu idea</span></div><div><b>Gestión integral</b><span>proyecto, licencias y obra</span></div><div><b>Acompañamiento</b><span>en todas las fases</span></div><div><b>Lorca, desde 2016</b><span>Avda. Juan Carlos I, 5</span></div></div></div>
+<section id="empresa"><div class="wrap two">
+  <div><span class="lab">Quiñonero Martínez Arquitectos</span><h2>Arquitectura pensada para las personas</h2><p>Entendemos cada proyecto como una oportunidad para crear espacios funcionales, equilibrados y capaces de mejorar la vida cotidiana.</p><p>El estudio nació en Lorca en 2016 tras una amplia trayectoria en arquitectura y construcción: diseño, técnica, control y atención al detalle.</p></div>
+  <img src="https://le-de.cdn-website.com/b3fedbd3e1024cf09ef2cb22e2abeaa9/dms3rep/multi/opt/estudio-qm-602h.webp" alt="Estudio Quiñonero Martínez Arquitectos" loading="lazy">
 </div></section>
+<section id="servicios" style="padding-top:0"><div class="wrap">
+  <span class="lab">Servicios de arquitectura</span><h2>Soluciones completas para cada proyecto</h2>
+  <div class="svc"><div class="s"><img src="https://le-de.cdn-website.com/b3fedbd3e1024cf09ef2cb22e2abeaa9/dms3rep/multi/opt/230445827-2-u860P3Md7e1783502624294-640w.webp" alt="Arquitectura" loading=lazy><div class="t"><h3>Arquitectura</h3><p>Proyectos residenciales, comerciales, terciarios e industriales con una visión global del diseño y el entorno.</p></div></div><div class="s"><img src="https://le-de.cdn-website.com/b3fedbd3e1024cf09ef2cb22e2abeaa9/dms3rep/multi/opt/230445827-2-u860P3Md7e1783502672113-640w.webp" alt="Reformas" loading=lazy><div class="t"><h3>Reformas</h3><p>Viviendas y espacios existentes con mejor distribución, funcionalidad y eficiencia.</p></div></div><div class="s"><img src="https://le-de.cdn-website.com/b3fedbd3e1024cf09ef2cb22e2abeaa9/dms3rep/multi/opt/230445827-2-u860P3Md7e1783503225523-640w.webp" alt="Comercial y terciario" loading=lazy><div class="t"><h3>Comercial y terciario</h3><p>Locales, oficinas y espacios profesionales adaptados a la identidad de cada negocio.</p></div></div></div>
+  <div class="chips"><span>Urbanismo y planeamiento</span><span>Licencias</span><span>Dirección de obra</span><span>Arquitectura industrial</span></div>
+</div></section>
+<section id="trabajos" style="padding-top:0"><div class="wrap"><span class="lab">Proyectos</span><h2>Algunos proyectos realizados</h2><div class="gal"><img src="https://le-de.cdn-website.com/b3fedbd3e1024cf09ef2cb22e2abeaa9/dms3rep/multi/opt/230445827-2-u860P3Md7e1783503034806-fa63ae65-1920w.webp" alt="Vivienda unifamiliar" loading="lazy"><img src="https://le-de.cdn-website.com/b3fedbd3e1024cf09ef2cb22e2abeaa9/dms3rep/multi/opt/230445827-2-u860P3Md7e1783502569365-640w.webp" alt="Oficina" loading="lazy"><img src="https://le-de.cdn-website.com/b3fedbd3e1024cf09ef2cb22e2abeaa9/dms3rep/multi/opt/230445827-2-u860P3Md7e1783503268741-640w.webp" alt="Local comercial" loading="lazy"><img src="https://le-de.cdn-website.com/b3fedbd3e1024cf09ef2cb22e2abeaa9/dms3rep/multi/opt/230445827-2-u860P3Md7e1783502604202-640w.webp" alt="Sala de reuniones" loading="lazy"><img src="https://le-de.cdn-website.com/b3fedbd3e1024cf09ef2cb22e2abeaa9/dms3rep/multi/opt/230445827-2-u860P3Md7e1783503248598-640w.webp" alt="Local comercial" loading="lazy"></div></div></section>
 <section class="tool" id="consulta"><div class="wrap">
-  <div><span class="lab">Primera consulta</span><h2>Prepara tu primera reunión</h2><p class="intro">Responde lo básico y el estudio recibe una ficha con tipo de proyecto, situación y plazos. La primera reunión empieza donde importa.</p><p style="opacity:.6;font-size:14px">Sin precios: los honorarios dependen de cada encargo. El valor está en que cada contacto llega cualificado y con los datos que el estudio necesita.</p></div>
-  <div class="tbox"><label>Tipo de proyecto</label><div class="opts" id="tp"><button class="on">Vivienda nueva</button><button>Reforma</button><button>Local / oficina</button><button>Urbanismo</button></div><label>Situación</label><div class="opts" id="sit"><button class="on">Tengo parcela / inmueble</button><button>Estoy buscando</button><button>Tengo proyecto previo</button><button>Solo una idea</button></div><label>Superficie aproximada <span class="val" id="sv">150 m²</span></label><input type="range" id="sup" min="20" max="1000" step="10" value="150"><div class="res"><span class="lab">Tu ficha</span><b id="out" style="font-size:22px;line-height:1.35;color:#111">—</b><a class="btn btn-a" style="margin-top:16px;width:100%" href="#" id="toBot">Completar con el asistente</a></div></div>
+  <div><span class="lab" style="color:inherit;opacity:.8">Primera consulta</span><h2>Cuéntanos tu proyecto</h2><p class="intro">Responde lo básico y el estudio recibe una ficha con tipo de proyecto, situación y superficie. La primera reunión empieza donde importa.</p></div>
+  <div class="tbox"><label>Tipo de proyecto</label><div class="opts" id="tp"><button class="on">Vivienda nueva</button><button>Reforma</button><button>Local / oficina</button><button>Urbanismo</button></div><label>Situación</label><div class="opts" id="sit"><button class="on">Tengo parcela / inmueble</button><button>Estoy buscando</button><button>Tengo proyecto previo</button><button>Solo una idea</button></div><label>Superficie aproximada <span class="val" id="sv">150 m²</span></label><input type="range" id="sup" min="20" max="1000" step="10" value="150"><div class="res"><span class="lab">Tu ficha</span><b id="out" style="font-size:22px;line-height:1.35;color:#8b6a45">—</b><a class="btn btn-a" style="margin-top:16px;width:100%" href="#" id="toBot">Completar con el asistente</a></div></div>
 </div></section>
 <section><div class="wrap">
-  <div class="sh"><div><span class="lab">Proceso</span><h2>Así trabajamos</h2></div><p>Cuatro fases, con entregables claros en cada una.</p></div>
-  <div class="proc"><div class="p"><b>01</b><h3>Consulta</h3><p>Entendemos el encargo, la parcela o el inmueble.</p></div><div class="p"><b>02</b><h3>Anteproyecto</h3><p>Primeras propuestas y estimación de costes.</p></div><div class="p"><b>03</b><h3>Proyecto y licencia</h3><p>Documentación técnica y tramitación.</p></div><div class="p"><b>04</b><h3>Obra</h3><p>Dirección de obra hasta la entrega.</p></div></div>
-  <div style="margin-top:56px"><span class="lab">Dónde trabajamos</span><div class="zones"><span>Lorca</span><span>Puerto Lumbreras</span><span>Águilas</span><span>Totana</span><span>Región de Murcia</span></div></div>
+  <span class="lab">Método de trabajo</span><h2>Te acompañamos durante todo el proceso</h2>
+  <div class="proc"><div class="p"><b>01</b><h3>Escuchamos tu idea</h3><p>Necesidades, preferencias, presupuesto y objetivos.</p></div><div class="p"><b>02</b><h3>Diseñamos el proyecto</h3><p>Una solución que aprovecha la vivienda o la parcela.</p></div><div class="p"><b>03</b><h3>Gestionamos los trámites</h3><p>Documentación técnica, licencias y gestiones.</p></div><div class="p"><b>04</b><h3>Dirigimos la obra</h3><p>Para que el resultado se ajuste al proyecto aprobado.</p></div></div>
 </div></section>
 <section class="ct" id="contacto"><div class="wrap">
-  <div><span class="lab" style="color:inherit;opacity:.75">Contacto</span><h2>Hablemos de tu proyecto</h2></div>
-  <div><div class="d">📍 Lorca (Murcia)<br>📞 / WhatsApp 601 470 337<br>Lunes a viernes, horario de oficina</div><a class="btn btn-a" style="margin-top:22px" href="#" data-open-bot="Quiero una primera consulta">Preparar mi consulta</a></div>
+  <div><span class="lab" style="color:inherit;opacity:.8">Contacto</span><h2>¿Tienes un proyecto de arquitectura?</h2></div>
+  <div><div class="d">📍 Avda. Juan Carlos I, 5 · Entresuelo, oficina 5 · 30800 Lorca (Murcia)<br>📞 / WhatsApp 601 470 337<br>🕘 Lunes a viernes, 09:00-14:00 y 16:00-20:00</div><a class="btn btn-l" style="margin-top:20px" href="#" data-open-bot="Quiero una primera consulta">Preparar mi consulta</a></div>
 </div></section>
-<footer><div class="wrap">Propuesta conceptual de rediseño preparada por Hoijtink Digital. Diseño, textos e ilustraciones propios; servicios, zonas y datos de contacto tomados de la web pública actual de Quiñonero Martínez Arquitectos (QuiM), a validar antes de publicar. No es la web oficial de la empresa.</div></footer>
+<footer><div class="wrap"><img src="https://le-de.cdn-website.com/b3fedbd3e1024cf09ef2cb22e2abeaa9/dms3rep/multi/opt/logo-quinon-arquitectos-315w.webp" alt=""><div>Propuesta de rediseño preparada por Hoijtink Digital. Logo, fotografías y textos tomados de la web pública actual de Quiñonero Martínez Arquitectos y usados solo para esta propuesta privada. No es la web oficial de la empresa.</div></div></footer>
 <script>
 function grp(id,cb){const g=document.getElementById(id);g.onclick=e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cb(b)}}
 const fmt=n=>(Math.round(n/100)*100).toLocaleString('es-ES');
@@ -107,7 +116,7 @@ let T='Vivienda nueva',S='Tengo parcela / inmueble';
 function upd(){sv.textContent=sup.value+' m²';out.textContent=T+' · '+sup.value+' m² · '+S.toLowerCase()}
 grp('tp',b=>{T=b.textContent;upd()});grp('sit',b=>{S=b.textContent;upd()});sup.oninput=upd;upd();
 toBot.onclick=e=>{e.preventDefault();HDBot.open();setTimeout(()=>HDBot.send('Quiero una primera consulta'),700)};
-window.BOT_CONFIG={brand:'QuiM Arquitectos',botName:'Asistente QuiM',avatar:'Q',subtitle:'Primera consulta · 24 h',accent:'#2346ff',accentText:'#fff',headBg:'#111',headText:'#fff',quickText:'#2346ff',font:"'Space Grotesk',system-ui,sans-serif",launchLabel:'Primera consulta',
+window.BOT_CONFIG={brand:'QuiM Arquitectos',botName:'Asistente QuiM',avatar:'Q',subtitle:'Primera consulta · 24 h',accent:'#8b6a45',accentText:'#fff',headBg:'#1e1e1e',headText:'#fff',quickText:'#8b6a45',font:"'Inter',sans-serif",launchLabel:'Primera consulta',
  greeting:['Hola, soy el asistente de QuiM Arquitectos. 📐','Te ayudo a preparar la primera consulta y resuelvo dudas sobre cómo trabaja el estudio.'],
  quick:['Quiero una primera consulta','¿Cuánto cuesta un proyecto?','¿Tramitáis la licencia?','Hablar con el estudio'],
  quickMap:{'Quiero una primera consulta':'presu','¿Cuánto cuesta un proyecto?':'hon','¿Tramitáis la licencia?':'lic','Hablar con el estudio':'humano'},

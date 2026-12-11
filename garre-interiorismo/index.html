@@ -4,102 +4,111 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Propuesta de rediseño · G. Garre Interiorismo (demo)</title>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;700&display=swap">
+<title>Propuesta de nueva web · Garre Interiorismo (demo)</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap">
 <style>
-:root{--fh:'Cormorant Garamond',Georgia,serif;--fb:'DM Sans',system-ui,sans-serif;--ink:#2a2421;--bg:#f6f1ea;--card:#fffdf9;--line:#e4d9cb;--mut:#6f645c;--ac:#b5562f;--ac2:#b5562f;--acT:#fff;--acSoft:rgba(181,86,47,.12);--hd:#f6f1ea;--hdT:#2a2421;--hb:#2a2421;--hbT:#f6f1ea;--tb:#efe6da;--tbT:#2a2421;--tbox:#fffdf9;--tline:#dccfbe;--ctb:#b5562f;--ctT:#fff;--ft:#2a2421;--ftT:#bfb3a6;--r:2px}
+:root{--fh:'Helvetica Neue',Helvetica,Arial,sans-serif;--fb:'Inter',Helvetica,Arial,sans-serif;--ink:#1f1f1f;--bg:#fff;--card:#fff;--line:#e5e5e5;--mut:#555;--ac:#9f0c14;--acT:#fff;--acSoft:rgba(159,12,20,.08);--hd:#1f1f1f;--hdT:#eee;--strip:#9f0c14;--stripT:#fff;--tb:#1f1f1f;--tbT:#eee;--tbox:#2a2a2a;--tline:#444;--ac2:#ff5a62;--ctb:#9f0c14;--ctT:#fff;--ft:#1f1f1f;--ftT:#8a8a8a;--h1w:300;--h2w:300;--h1ls:-.02em;--logoH:62px}
 
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font:400 16px/1.6 var(--fb);color:var(--ink);background:var(--bg)}
-a{color:inherit;text-decoration:none}
-.concept{background:var(--ac);color:var(--acT);font:600 12.5px/1.4 var(--fb);text-align:center;padding:7px 12px}
-.wrap{max-width:1200px;margin:0 auto;padding:0 26px}
-header{background:var(--hd);color:var(--hdT);position:sticky;top:0;z-index:40;border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;height:74px;gap:28px}
-.logo{font:700 22px/1.05 var(--fh);display:flex;align-items:center;gap:10px}
-.logo i{width:38px;height:38px;background:var(--ac);color:var(--acT);display:grid;place-items:center;font:700 14px var(--fb);font-style:normal;border-radius:var(--r)}
-.logo small{display:block;font:600 10.5px var(--fb);letter-spacing:.18em;text-transform:uppercase;opacity:.65;margin-top:3px}
-nav{margin-left:auto;display:flex;gap:26px;font-weight:600;font-size:15px}nav a{opacity:.8}nav a:hover{opacity:1;color:var(--ac)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;padding:15px 24px;font:700 15px var(--fb);cursor:pointer;border-radius:var(--r);transition:.2s}
-.btn-a{background:var(--ac);color:var(--acT)}.btn-a:hover{filter:brightness(1.08);transform:translateY(-1px)}
-.btn-g{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
-section{padding:92px 0}
-.lab{font:700 12.5px var(--fb);letter-spacing:.2em;text-transform:uppercase;color:var(--ac2)}
-h1,h2,h3{font-family:var(--fh);margin:0}
-h2{font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-.02em;margin-top:12px}
-.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}.sh p{max-width:440px;margin:0;color:var(--mut)}
-.hero{background:var(--hb);color:var(--hbT);padding:84px 0 70px;position:relative;overflow:hidden}
-.hero .g{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(40px,6vw,82px);line-height:.98;letter-spacing:-.03em}
-.hero h1 em{font-style:normal;color:var(--ac)}
-.hero p.lead{font-size:19px;opacity:.85;max-width:580px;margin:24px 0 30px}
+body{margin:0;font:400 17px/1.65 var(--fb);color:var(--ink);background:var(--bg)}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.concept{background:#111;color:#eee;font:500 12px/1.4 system-ui,sans-serif;text-align:center;padding:6px 12px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header{background:var(--hd);color:var(--hdT);position:sticky;top:0;z-index:40;box-shadow:0 1px 0 var(--line)}
+header .wrap{display:flex;align-items:center;gap:26px;height:84px}
+header .logo img{height:var(--logoH,54px);width:auto}
+nav{margin-left:auto;display:flex;gap:24px;font:600 15px var(--fb)}nav a:hover{color:var(--ac)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;padding:14px 24px;font:700 15px var(--fb);cursor:pointer;border-radius:var(--btnR,0);transition:.2s;letter-spacing:.01em}
+.btn-a{background:var(--ac);color:var(--acT)}.btn-a:hover{filter:brightness(1.1)}
+.btn-l{background:#fff;color:#111}.btn-o{box-shadow:inset 0 0 0 2px currentColor;color:inherit;background:transparent}
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:#222 center/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:var(--heroShade,linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.72) 100%))}
+.hero .wrap{position:relative;padding-bottom:70px;padding-top:120px;width:100%}
+.hero .k{font:600 13px var(--fb);letter-spacing:.22em;text-transform:uppercase;opacity:.9}
+.hero h1{font:var(--h1w,700) clamp(38px,5.6vw,74px)/1.02 var(--fh);margin:14px 0 18px;max-width:900px;letter-spacing:var(--h1ls,-.01em);text-transform:var(--h1tt,none)}
+.hero p{font-size:19px;max-width:640px;opacity:.92;margin:0 0 28px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.facts{display:grid;gap:14px}
-.fact{background:var(--card);color:var(--ink);padding:22px 24px;border-radius:var(--r);border-left:5px solid var(--ac)}
-.fact b{font:700 34px/1 var(--fh);display:block;color:var(--ac2)}.fact span{font-size:14.5px;color:var(--mut)}
-.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.s{background:var(--card);padding:30px;border-radius:var(--r);border:1px solid var(--line);transition:.25s;min-height:210px}
-.s:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(0,0,0,.35)}
-.s .n{font:700 14px var(--fb);color:var(--ac2);letter-spacing:.12em}
-.s h3{font-size:23px;margin:14px 0 8px}.s p{margin:0;color:var(--mut);font-size:15.5px}
+.strip{background:var(--strip);color:var(--stripT)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.strip div{padding:26px 22px 24px 0;border-right:1px solid rgba(255,255,255,.18);margin-right:22px}.strip div:last-child{border:0}
+.strip b{display:block;font:700 22px/1.15 var(--fh);margin-bottom:4px}.strip span{font-size:14.5px;opacity:.85}
+section{padding:90px 0}
+.lab{font:700 12.5px var(--fb);letter-spacing:.2em;text-transform:uppercase;color:var(--ac)}
+h2{font:var(--h2w,700) clamp(30px,3.8vw,50px)/1.08 var(--fh);margin:10px 0 0;text-transform:var(--h1tt,none)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.two p{color:var(--mut)}.two img{width:100%;height:440px;object-fit:cover}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.s{background:var(--card);border:1px solid var(--line)}.s img{width:100%;height:200px;object-fit:cover}
+.s .t{padding:22px 22px 24px}.s h3{font:700 21px/1.2 var(--fh);margin:0 0 6px;text-transform:var(--h3tt,none)}.s p{margin:0;color:var(--mut);font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.chips span{border:1px solid var(--line);padding:8px 14px;font-size:14.5px;background:var(--card)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:8px;margin-top:36px}
+.gal img{width:100%;height:100%;object-fit:cover}.gal img:first-child{grid-column:span 2;grid-row:span 2}
 .tool{background:var(--tb);color:var(--tbT)}
 .tool .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-.tool .intro{opacity:.85;font-size:18px;margin:20px 0}
-.tbox{background:var(--tbox);border:1px solid var(--tline);padding:30px;border-radius:var(--r)}
-.tbox label{display:block;font:700 12px var(--fb);letter-spacing:.14em;text-transform:uppercase;opacity:.7;margin-top:6px}
+.tool .intro{opacity:.85;font-size:18px;margin:18px 0}
+.tbox{background:var(--tbox);border:1px solid var(--tline);padding:30px;color:var(--tbT)}
+.tbox label{display:block;font:700 12px var(--fb);letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-top:6px}
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 20px}
-.opts button{background:transparent;border:1.5px solid var(--tline);color:inherit;padding:13px;font:600 15px var(--fb);cursor:pointer;text-align:left;border-radius:calc(var(--r)/1.5)}
-.opts button.on{border-color:var(--ac);background:var(--acSoft);color:var(--ac)}
+.opts button{background:transparent;border:1.5px solid var(--tline);color:inherit;padding:12px;font:600 15px var(--fb);cursor:pointer;text-align:left}
+.opts button.on{border-color:var(--ac2,var(--ac));background:var(--acSoft);color:var(--ac2,var(--ac))}
 input[type=range]{width:100%;accent-color:var(--ac);margin:10px 0 20px}
-.val{float:right;font-weight:700;letter-spacing:0;text-transform:none;opacity:1}
+.val{float:right;font-weight:700;text-transform:none;letter-spacing:0;opacity:1}
 .res{border-top:1px solid var(--tline);padding-top:20px}
-.res b{font:700 40px/1.05 var(--fh);color:var(--ac);display:block}
+.res b{font:700 34px/1.15 var(--fh);color:var(--ac2,var(--ac));display:block}
 .res small{display:block;opacity:.7;font-size:13px;margin-top:10px}
-.zones{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.zones span{border:1.5px solid var(--ink);padding:9px 15px;font:600 14px var(--fb);border-radius:var(--r)}
-.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:2px solid var(--ink)}
-.p{padding-top:26px}.p b{font:700 15px var(--fb);color:var(--ac2)}.p h3{font-size:21px;margin:8px 0}.p p{margin:0;color:var(--mut);font-size:15.5px}
+.chan{display:grid;gap:10px;margin-top:6px}.chan div{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);padding:14px 16px;font-weight:600;color:var(--ink)}
+.chan div.on{border-color:var(--ac);box-shadow:0 0 0 3px var(--acSoft)}.chan small{color:var(--mut);font-weight:400}
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:40px}
+.p{border-top:3px solid var(--ac);padding-top:18px}.p b{font:700 14px var(--fb);color:var(--ac)}.p h3{font:700 20px/1.25 var(--fh);margin:6px 0}.p p{margin:0;color:var(--mut);font-size:15.5px}
 .ct{background:var(--ctb);color:var(--ctT)}
-.ct .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
-.ct h2{font-size:clamp(36px,5vw,66px)}
-.ct .d{font:600 17px/1.9 var(--fb)}
-footer{background:var(--ft);color:var(--ftT);font-size:13.5px;padding:32px 0 100px}
-@media (max-width:980px){nav{display:none}.hero .g,.tool .wrap,.ct .wrap{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.proc{grid-template-columns:1fr 1fr}}
-@media (max-width:600px){.svc,.proc{grid-template-columns:1fr}header .btn{display:none}section{padding:62px 0}.opts{grid-template-columns:1fr}}
+.ct .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.ct .d{font-size:17px;line-height:1.9}
+footer{background:var(--ft);color:var(--ftT);font-size:13px;padding:30px 0 100px}
+footer .wrap{display:flex;gap:24px;align-items:center;flex-wrap:wrap}footer img{height:38px;width:auto;opacity:.9}
+@media(max-width:980px){nav{display:none}.two,.tool .wrap,.ct .wrap{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.strip .wrap,.proc{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.svc,.proc{grid-template-columns:1fr}.strip .wrap{grid-template-columns:1fr}.strip div{border:0}header .btn{display:none}section{padding:60px 0}.opts{grid-template-columns:1fr}.hero{min-height:88vh}.two img{height:280px}header .logo img{height:42px}}
 
-.hero h1{font-weight:600;font-size:clamp(46px,6.6vw,92px)}.hero h1 em{font-style:italic;color:#e3a37f}.s h3,.p h3{font-weight:600;font-size:27px}h2{font-weight:600}.fact b{font-weight:600;color:#b5562f}.ct .btn-a{background:#2a2421}
+.hero h1 b{font-weight:700}h2 b{font-weight:700}.strip b{font-weight:600}.madera{height:160px;background:url(img/madera.jpg) center/cover}
 </style>
 </head>
 <body>
-<div class="concept">🔎 Propuesta conceptual de rediseño preparada por Hoijtink Digital para G. Garre Interiorismo. No es la web oficial de la empresa.</div>
+<div class="concept">Propuesta de nueva web preparada por Hoijtink Digital para Garre Interiorismo con su logo, fotos y textos actuales. Demostración privada: no es la web oficial.</div>
 <header><div class="wrap">
-  <a class="logo" href="#"><i>GG</i><span>Garre Interiorismo<small>Murcia · Interiorismo y reformas</small></span></a>
-  <nav><a href="#servicios">Servicios</a><a href="#estimador">Calcula tu proyecto</a><a href="#contacto">Contacto</a></nav>
-  <a class="btn btn-a" href="#estimador">Pedir presupuesto</a>
+  <a class="logo" href="#"><img src="img/logo.png" alt="Garre Interiorismo"></a>
+  <nav><a href="#empresa">La empresa</a><a href="#servicios">Trabajos</a><a href="#estimador">Presupuesto</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn btn-a" href="tel:+34968296076">968 296 076</a>
 </div></header>
-<section class="hero"><div class="wrap g">
-  <div><span class="lab">Estudio de interiorismo en Murcia</span><h1>Espacios hechos <em>a medida</em>, de la idea a la llave.</h1><p class="lead">Carpintería, pavimentos, baños, iluminación y reforma de oficinas, garajes y gimnasios. Un solo equipo para diseñar y ejecutar, con presupuesto claro desde el principio.</p>
-    <div class="cta"><a class="btn btn-a" href="#estimador">Calcular mi proyecto →</a><a class="btn btn-g" href="#" data-open-bot="Quiero un presupuesto">Hablar con el asistente</a></div></div>
-  <div class="facts"><div class="fact"><b>S.L.L.</b><span>Sociedad laboral con sede en C/ Pintor Sobejano 5, Murcia</span></div><div class="fact"><b>7 áreas</b><span>Carpintería, pavimentos, baños, iluminación, oficinas, garajes y gimnasios</span></div><div class="fact"><b>Calidad</b><span>Política de gestión y desempeño ambiental publicados</span></div></div>
+<section class="hero" style="background-image:url('img/showroom.jpg')"><div class="wrap">
+  <span class="k">Construcción · Decoración · Rehabilitación</span>
+  <h1>Interiorismo en Murcia, <b>de la idea a la obra terminada.</b></h1>
+  <p>Ven a vernos a nuestra exposición de la calle Pintor Sobejano: materiales, acabados y un equipo que diseña y ejecuta tu reforma con un único presupuesto.</p>
+  <div class="cta"><a class="btn btn-a" href="#estimador">Calcular mi proyecto</a><a class="btn btn-o" href="#" data-open-bot="Quiero un presupuesto">Hablar con el estudio</a></div>
 </div></section>
-<section id="servicios"><div class="wrap">
-  <div class="sh"><div><span class="lab">Qué hacemos</span><h2>Interiorismo que<br>se construye</h2></div><p>Diseñamos el espacio y lo ejecutamos con nuestros propios oficios: un único interlocutor de principio a fin.</p></div>
-  <div class="svc"><div class="s"><div class="n">01</div><h3>Carpintería a medida</h3><p>Armarios, puertas, revestimientos y mobiliario fabricados para cada espacio.</p></div><div class="s"><div class="n">02</div><h3>Pavimentos</h3><p>Madera, laminados y vinílicos, con nivelación y acabados.</p></div><div class="s"><div class="n">03</div><h3>Baños</h3><p>Reforma completa: distribución, alicatado, sanitarios e iluminación.</p></div><div class="s"><div class="n">04</div><h3>Iluminación</h3><p>Proyecto lumínico para vivienda y negocio.</p></div><div class="s"><div class="n">05</div><h3>Oficinas y locales</h3><p>Espacios de trabajo funcionales y con imagen de marca.</p></div><div class="s"><div class="n">06</div><h3>Garajes y gimnasios</h3><p>Pavimentos técnicos y acondicionamiento de espacios de uso intensivo.</p></div></div>
+<div class="strip"><div class="wrap"><div><b>Exposición</b><span>C/ Pintor Sobejano, 5 · Murcia</span></div><div><b>Obra y diseño</b><span>construcción, decoración y rehabilitación</span></div><div><b>17 áreas</b><span>de la carpintería a los toldos</span></div><div><b>Calidad</b><span>sistema de gestión y desempeño ambiental</span></div></div></div>
+<section id="empresa"><div class="wrap two">
+  <div><span class="lab">La empresa</span><h2>Un solo equipo para <b>diseñar y construir</b></h2><p>En Garre Interiorismo unimos construcción, decoración y rehabilitación. En nuestra exposición puedes ver y tocar maderas, vidrios, pavimentos y revestimientos antes de decidir.</p><p>Trabajamos con un sistema de gestión de calidad y medioambiental publicado, y coordinamos la obra de principio a fin.</p></div>
+  <img src="img/showroom-full.jpg" alt="Exposición de Garre Interiorismo en Murcia" loading="lazy">
 </div></section>
+<section id="servicios" style="padding-top:0"><div class="wrap">
+  <span class="lab">Trabajos</span><h2>Todo lo que hacemos <b>dentro de un espacio</b></h2>
+  <div class="svc"><div class="s"><div class="t"><h3>Carpintería de madera</h3><p>Puertas, armarios, revestimientos y mobiliario a medida.</p></div></div><div class="s"><div class="t"><h3>Baños</h3><p>Mueble de baño, sanitarios, griferías y mamparas.</p></div></div><div class="s"><div class="t"><h3>Pavimentos</h3><p>Pavimentos de madera y pavimentos continuos.</p></div></div><div class="s"><div class="t"><h3>Oficinas</h3><p>Espacios de trabajo completos, del techo al suelo.</p></div></div><div class="s"><div class="t"><h3>Garajes y gimnasios</h3><p>Pavimentos técnicos y acondicionamiento de espacios de uso intensivo.</p></div></div><div class="s"><div class="t"><h3>Iluminación y techos</h3><p>Proyecto lumínico, falsos techos y revestimientos de pared.</p></div></div></div>
+  <div class="chips"><span>Carpintería madera</span><span>Garaje - Parking</span><span>Gimnasio</span><span>Griferías</span><span>Iluminación</span><span>Mamparas</span><span>Metalistería</span><span>Mueble baño</span><span>Oficinas</span><span>Pavimentos continuos</span><span>Pavimentos madera</span><span>Pintura</span><span>Puertas</span><span>Revestimientos pared</span><span>Sanitarios</span><span>Techos</span><span>Toldos</span></div>
+</div></section>
+
 <section class="tool" id="estimador"><div class="wrap">
-  <div><span class="lab">Estimador</span><h2>¿Cuánto cuesta tu proyecto?</h2><p class="intro">Elige el tipo de espacio, los metros y el nivel de acabado: verás una horquilla orientativa al momento y podrás pedir una visita.</p><p style="opacity:.6;font-size:14px">El estimador convierte visitas curiosas en solicitudes cualificadas: el estudio recibe tipo, metros y la horquilla que ya ha visto el cliente.</p></div>
+  <div><span class="lab" style="color:inherit;opacity:.8">Estimador</span><h2>¿Cuánto cuesta tu proyecto?</h2><p class="intro">Elige el tipo de espacio, los metros y el acabado. Verás una horquilla orientativa y podrás pedir visita a la exposición o a tu casa.</p></div>
   <div class="tbox"><label>Tipo de proyecto</label><div class="opts" id="tipos"><button class="on" data-k="viv">Vivienda completa</button><button data-k="bano">Baño</button><button data-k="carp">Carpintería / armarios</button><button data-k="ofi">Oficina / local</button></div><label>Superficie <span class="val" id="m2v">90 m²</span></label><input type="range" id="m2" min="4" max="300" value="90"><label>Acabados</label><div class="opts" id="cal"><button data-c="0.9">Esenciales</button><button class="on" data-c="1">Medios</button><button data-c="1.35">Premium</button></div><div class="res"><span class="lab">Horquilla orientativa</span><b id="out">—</b><small>Rangos de ejemplo para esta demo, configurables con los precios reales del estudio. No es un presupuesto.</small><a class="btn btn-a" style="margin-top:16px;width:100%" href="#" data-open-bot="Quiero un presupuesto">Pedir visita sin compromiso</a></div></div>
 </div></section>
 <section><div class="wrap">
-  <div class="sh"><div><span class="lab">Proceso</span><h2>Así trabajamos</h2></div><p>Una visita, un proyecto con planos y un presupuesto por partidas antes de empezar.</p></div>
-  <div class="proc"><div class="p"><b>01</b><h3>Visita</h3><p>Escuchamos y medimos el espacio.</p></div><div class="p"><b>02</b><h3>Diseño</h3><p>Propuesta con distribución, materiales e iluminación.</p></div><div class="p"><b>03</b><h3>Presupuesto</h3><p>Por partidas y sin compromiso.</p></div><div class="p"><b>04</b><h3>Ejecución</h3><p>Oficios propios y entrega llave en mano.</p></div></div>
-  <div style="margin-top:56px"><span class="lab">Dónde trabajamos</span><div class="zones"><span>Murcia ciudad</span><span>Pedanías de Murcia</span><span>Molina de Segura</span><span>Alcantarilla</span><span>Región de Murcia</span></div></div>
+  <span class="lab">Cómo trabajamos</span><h2>Cuatro pasos, <b>un único interlocutor</b></h2>
+  <div class="proc"><div class="p"><b>01</b><h3>Visita</h3><p>En la exposición o en tu casa: escuchamos y medimos.</p></div><div class="p"><b>02</b><h3>Diseño</h3><p>Distribución, materiales e iluminación.</p></div><div class="p"><b>03</b><h3>Presupuesto</h3><p>Por partidas y sin compromiso.</p></div><div class="p"><b>04</b><h3>Obra</h3><p>Coordinamos cada oficio hasta la entrega.</p></div></div>
 </div></section>
 <section class="ct" id="contacto"><div class="wrap">
-  <div><span class="lab" style="color:inherit;opacity:.75">Contacto</span><h2>¿Hablamos de tu espacio?</h2></div>
-  <div><div class="d">📍 C/ Pintor Sobejano, 5 · 30004 Murcia<br>📞 968 296 076 · 968 847 134</div><a class="btn btn-a" style="margin-top:22px" href="#" data-open-bot="Quiero un presupuesto">Pedir presupuesto ahora</a></div>
+  <div><span class="lab" style="color:inherit;opacity:.8">Contacto</span><h2>¿Hablamos de tu espacio?</h2></div>
+  <div><div class="d">📍 Calle Pintor Sobejano, 5 · 30004 Murcia<br>📞 968 296 076 · 968 847 134</div><a class="btn btn-l" style="margin-top:20px" href="#" data-open-bot="Quiero un presupuesto">Pedir presupuesto</a></div>
 </div></section>
-<footer><div class="wrap">Propuesta conceptual de rediseño preparada por Hoijtink Digital. Diseño, textos e ilustraciones propios; servicios, zonas y datos de contacto tomados de la web pública actual de G. Garre Interiorismo, a validar antes de publicar. No es la web oficial de la empresa.</div></footer>
+<footer><div class="wrap"><img src="img/logo.png" alt=""><div>Propuesta de rediseño preparada por Hoijtink Digital. Logo, fotografías y textos tomados de la web pública actual de Garre Interiorismo y usados solo para esta propuesta privada. No es la web oficial de la empresa.</div></div></footer>
 <script>
 function grp(id,cb){const g=document.getElementById(id);g.onclick=e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cb(b)}}
 const fmt=n=>(Math.round(n/100)*100).toLocaleString('es-ES');
@@ -107,7 +116,7 @@ const R={viv:[450,900,'m2'],bano:[5000,11000,'f',5],carp:[1500,6000,'f',8],ofi:[
 function calc(){const m=+m2.value;m2v.textContent=m+' m²';const r=R[K];let lo,hi;if(r[2]==='m2'){lo=r[0]*m;hi=r[1]*m}else{const f=Math.max(.8,Math.min(1.8,m/r[3]));lo=r[0]*f;hi=r[1]*f}out.textContent=fmt(lo*Q)+' – '+fmt(hi*Q)+' €'}
 grp('tipos',b=>{K=b.dataset.k;m2.value={viv:90,bano:5,carp:8,ofi:120}[K];calc()});grp('cal',b=>{Q=+b.dataset.c;calc()});m2.oninput=calc;calc();
 function est(t,m){const k={'Vivienda completa':'viv','Baño':'bano','Carpintería / armarios':'carp','Oficina / local':'ofi'}[t]||'viv';const r=R[k];m=parseInt(m)||({viv:90,bano:5,carp:8,ofi:120}[k]);if(r[2]==='m2')return fmt(r[0]*m)+' – '+fmt(r[1]*m)+' €';const f=Math.max(.8,Math.min(1.8,m/r[3]));return fmt(r[0]*f)+' – '+fmt(r[1]*f)+' €'}
-window.BOT_CONFIG={brand:'Garre Interiorismo',botName:'Asistente Garre',avatar:'GG',subtitle:'Presupuestos orientativos al momento',accent:'#b5562f',accentText:'#fff',headBg:'#2a2421',headText:'#fff',quickText:'#8f3f1f',font:"'DM Sans',system-ui,sans-serif",launchLabel:'Presupuesto rápido',
+window.BOT_CONFIG={brand:'Garre Interiorismo',botName:'Asistente Garre',avatar:'GG',subtitle:'Presupuestos orientativos al momento',accent:'#9f0c14',accentText:'#fff',headBg:'#1f1f1f',headText:'#fff',quickText:'#9f0c14',font:"'Inter',sans-serif",launchLabel:'Presupuesto rápido',
  greeting:['¡Hola! Soy el asistente de Garre Interiorismo. ✨','Te doy una horquilla orientativa en 1 minuto y te reservo una visita. ¿Qué espacio quieres transformar?'],
  quick:['Quiero un presupuesto','¿Hacéis solo diseño o también obra?','¿Dónde trabajáis?','Hablar con el estudio'],
  quickMap:{'Quiero un presupuesto':'presu','¿Hacéis solo diseño o también obra?':'obra','¿Dónde trabajáis?':'zona','Hablar con el estudio':'humano'},
