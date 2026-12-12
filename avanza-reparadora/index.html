@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta de nueva web · Avanza Reparadora (demo)</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap">
+<style>
+:root{--fh:'Roboto',sans-serif;--fb:'Roboto',sans-serif;--ink:#0b1f45;--bg:#fff;--card:#fff;--line:#dfe5f0;--mut:#4a5876;--ac:#003591;--acT:#fff;--acSoft:rgba(0,53,145,.08);--hd:#fff;--hdT:#003591;--strip:#003591;--stripT:#fff;--tb:#f2f5fb;--tbT:#0b1f45;--tbox:#fff;--tline:#d5dcea;--ctb:#003591;--ctT:#fff;--ft:#001d52;--ftT:#9fb0d0;--btnR:5px;--h1w:900;--logoH:56px}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.65 var(--fb);color:var(--ink);background:var(--bg)}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.concept{background:#111;color:#eee;font:500 12px/1.4 system-ui,sans-serif;text-align:center;padding:6px 12px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header{background:var(--hd);color:var(--hdT);position:sticky;top:0;z-index:40;box-shadow:0 1px 0 var(--line)}
+header .wrap{display:flex;align-items:center;gap:26px;height:84px}
+header .logo img{height:var(--logoH,54px);width:auto}
+nav{margin-left:auto;display:flex;gap:24px;font:600 15px var(--fb)}nav a:hover{color:var(--ac)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;padding:14px 24px;font:700 15px var(--fb);cursor:pointer;border-radius:var(--btnR,0);transition:.2s;letter-spacing:.01em}
+.btn-a{background:var(--ac);color:var(--acT)}.btn-a:hover{filter:brightness(1.1)}
+.btn-l{background:#fff;color:#111}.btn-o{box-shadow:inset 0 0 0 2px currentColor;color:inherit;background:transparent}
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:#222 center/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:var(--heroShade,linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.72) 100%))}
+.hero .wrap{position:relative;padding-bottom:70px;padding-top:120px;width:100%}
+.hero .k{font:600 13px var(--fb);letter-spacing:.22em;text-transform:uppercase;opacity:.9}
+.hero h1{font:var(--h1w,700) clamp(38px,5.6vw,74px)/1.02 var(--fh);margin:14px 0 18px;max-width:900px;letter-spacing:var(--h1ls,-.01em);text-transform:var(--h1tt,none)}
+.hero p{font-size:19px;max-width:640px;opacity:.92;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.strip{background:var(--strip);color:var(--stripT)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.strip div{padding:26px 22px 24px 0;border-right:1px solid rgba(255,255,255,.18);margin-right:22px}.strip div:last-child{border:0}
+.strip b{display:block;font:700 22px/1.15 var(--fh);margin-bottom:4px}.strip span{font-size:14.5px;opacity:.85}
+section{padding:90px 0}
+.lab{font:700 12.5px var(--fb);letter-spacing:.2em;text-transform:uppercase;color:var(--ac)}
+h2{font:var(--h2w,700) clamp(30px,3.8vw,50px)/1.08 var(--fh);margin:10px 0 0;text-transform:var(--h1tt,none)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.two p{color:var(--mut)}.two img{width:100%;height:440px;object-fit:cover}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.s{background:var(--card);border:1px solid var(--line)}.s img{width:100%;height:200px;object-fit:cover}
+.s .t{padding:22px 22px 24px}.s h3{font:700 21px/1.2 var(--fh);margin:0 0 6px;text-transform:var(--h3tt,none)}.s p{margin:0;color:var(--mut);font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.chips span{border:1px solid var(--line);padding:8px 14px;font-size:14.5px;background:var(--card)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:8px;margin-top:36px}
+.gal img{width:100%;height:100%;object-fit:cover}.gal img:first-child{grid-column:span 2;grid-row:span 2}
+.tool{background:var(--tb);color:var(--tbT)}
+.tool .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.tool .intro{opacity:.85;font-size:18px;margin:18px 0}
+.tbox{background:var(--tbox);border:1px solid var(--tline);padding:30px;color:var(--tbT)}
+.tbox label{display:block;font:700 12px var(--fb);letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-top:6px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 20px}
+.opts button{background:transparent;border:1.5px solid var(--tline);color:inherit;padding:12px;font:600 15px var(--fb);cursor:pointer;text-align:left}
+.opts button.on{border-color:var(--ac2,var(--ac));background:var(--acSoft);color:var(--ac2,var(--ac))}
+input[type=range]{width:100%;accent-color:var(--ac);margin:10px 0 20px}
+.val{float:right;font-weight:700;text-transform:none;letter-spacing:0;opacity:1}
+.res{border-top:1px solid var(--tline);padding-top:20px}
+.res b{font:700 34px/1.15 var(--fh);color:var(--ac2,var(--ac));display:block}
+.res small{display:block;opacity:.7;font-size:13px;margin-top:10px}
+.chan{display:grid;gap:10px;margin-top:6px}.chan div{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);padding:14px 16px;font-weight:600;color:var(--ink)}
+.chan div.on{border-color:var(--ac);box-shadow:0 0 0 3px var(--acSoft)}.chan small{color:var(--mut);font-weight:400}
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:40px}
+.p{border-top:3px solid var(--ac);padding-top:18px}.p b{font:700 14px var(--fb);color:var(--ac)}.p h3{font:700 20px/1.25 var(--fh);margin:6px 0}.p p{margin:0;color:var(--mut);font-size:15.5px}
+.ct{background:var(--ctb);color:var(--ctT)}
+.ct .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.ct .d{font-size:17px;line-height:1.9}
+footer{background:var(--ft);color:var(--ftT);font-size:13px;padding:30px 0 100px}
+footer .wrap{display:flex;gap:24px;align-items:center;flex-wrap:wrap}footer img{height:38px;width:auto;opacity:.9}
+@media(max-width:980px){nav{display:none}.two,.tool .wrap,.ct .wrap{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.strip .wrap,.proc{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.svc,.proc{grid-template-columns:1fr}.strip .wrap{grid-template-columns:1fr}.strip div{border:0}header .btn{display:none}section{padding:60px 0}.opts{grid-template-columns:1fr}.hero{min-height:88vh}.two img{height:280px}header .logo img{height:42px}}
+
+.hero{min-height:60vh;background:linear-gradient(120deg,#003591 0%,#00266b 100%)!important}.hero:before{display:none}#empresa .two img{height:auto;max-height:260px;object-fit:contain;background:#f2f5fb;padding:40px}.s{text-align:left}.s .ic{height:64px;margin:22px 22px 0}.ins{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin-top:26px}.ins img{height:48px;width:auto;filter:grayscale(1);opacity:.8}.tool .lab{color:#003591!important}footer img{background:#fff;padding:4px 8px;border-radius:4px}
+</style>
+</head>
+<body>
+<div class="concept">Propuesta de nueva web preparada por Hoijtink Digital para Avanza Reparadora con su logo, fotos y textos actuales. Demostración privada: no es la web oficial.</div>
+<header><div class="wrap">
+  <a class="logo" href="#"><img src="https://grupoavanzaservicios.com/wp-content/uploads/elementor/thumbs/logo-avanza-q4y252jct1ptbo7ux6qqcm3y2edpghvu81oqy2639c.png" alt="Avanza Reparadora"></a>
+  <nav><a href="#empresa">Empresa</a><a href="#servicios">Gremios</a><a href="#urgencias">¿Qué te ha pasado?</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn btn-a" href="tel:+34627113448">Urgencias 24 h</a>
+</div></header>
+<section class="hero" ><div class="wrap">
+  <span class="k">Reparaciones, siniestros y reformas · Región de Murcia</span>
+  <h1>Nos encargamos de todo.</h1>
+  <p>Más de 30 años reparando hogares y comunidades en el Campo de Cartagena, Mazarrón, la Huerta de Murcia y la capital. Gestionamos tu siniestro con la aseguradora.</p>
+  <div class="cta"><a class="btn btn-a" href="#urgencias">¿Qué te ha pasado?</a><a class="btn btn-o" href="#" data-open-bot="Tengo una avería">Hablar con el asistente</a></div>
+</div></section>
+<div class="strip"><div class="wrap"><div><b>+30 años</b><span>de experiencia</span></div><div><b>Urgencias 24 h</b><span>627 11 34 48</span></div><div><b>Aseguradoras</b><span>Mapfre, Caser, Ocaso, HomeServe…</span></div><div><b>2 sedes</b><span>La Unión y Espinardo</span></div></div></div>
+<section id="empresa"><div class="wrap two">
+  <div><span class="lab">Empresa</span><h2>Una empresa líder en reparaciones</h2><p>En Avanza llevamos más de 30 años al servicio del hogar: fontaneros, electricistas, cerrajeros, albañiles, pintores, carpinteros y trabajos verticales con equipo propio y talleres en el P.I. Lo Bolarín.</p><p>Reparamos y gestionamos siniestros para las principales aseguradoras, y hacemos reformas cimentando cada obra en la confianza de nuestros clientes.</p><div class="ins"><img src="https://grupoavanzaservicios.com/wp-content/uploads/2023/04/mapfre.jpg" alt=""><img src="https://grupoavanzaservicios.com/wp-content/uploads/2024/11/caser.jpg" alt=""><img src="https://grupoavanzaservicios.com/wp-content/uploads/2023/04/ocaso.jpg" alt=""><img src="https://grupoavanzaservicios.com/wp-content/uploads/2023/04/homeserve.jpg" alt=""><img src="https://grupoavanzaservicios.com/wp-content/uploads/2023/04/union-alcoyana.jpg" alt=""><img src="https://grupoavanzaservicios.com/wp-content/uploads/2023/04/otis.jpg" alt=""></div></div>
+  <img src="https://grupoavanzaservicios.com/wp-content/uploads/2023/04/minilogo-avanza.png" alt="Avanza" loading="lazy">
+</div></section>
+<section id="servicios" style="padding-top:0"><div class="wrap">
+  <span class="lab">Gremios</span><h2>Un solo teléfono para toda la casa</h2>
+  <div class="svc"><div class="s"><div class="t"><h3>Fontaneros</h3><p>Fugas, atascos, calentadores y detección de fugas.</p></div></div><div class="s"><div class="t"><h3>Electricistas</h3><p>Averías, cuadros y boletines.</p></div></div><div class="s"><div class="t"><h3>Cerrajeros</h3><p>Aperturas urgentes y cambio de cerraduras.</p></div></div><div class="s"><div class="t"><h3>Albañiles</h3><p>Reparaciones y reformas de baño, cocina y terraza.</p></div></div><div class="s"><div class="t"><h3>Pintores</h3><p>Pintura de viviendas, locales y comunidades.</p></div></div><div class="s"><div class="t"><h3>Carpinteros y verticales</h3><p>Carpintería y trabajos en altura.</p></div></div></div>
+  <div class="chips"><span>Campo de Cartagena</span><span>La Unión</span><span>Cartagena</span><span>Mazarrón</span><span>Huerta de Murcia</span><span>Murcia capital</span></div>
+</div></section>
+
+<section class="tool" id="urgencias"><div class="wrap">
+  <div><span class="lab" style="color:inherit;opacity:.8">Triaje</span><h2>¿Qué te ha pasado?</h2><p class="intro">Elige tu caso y te mostramos el teléfono correcto. Así ninguna urgencia acaba en el número equivocado.</p></div>
+  <div class="tbox"><label>Mi caso</label><div class="opts" id="caso"><button class="on" data-c="0">Urgencia (agua, cerrajería…)</button><button data-c="1">Siniestro con mi seguro</button><button data-c="2">Reparación o reforma</button><button data-c="3">Soy aseguradora / administrador</button></div><label>Canal recomendado</label><div class="chan" id="chan"></div><div class="res" style="margin-top:18px"><small>Teléfonos publicados hoy en la web de Avanza. En la web actual, el texto de «urgencias 24 h» y el de «horario de oficina» llevan a números distintos de los que muestran; aquí cada botón marca el número que se ve.</small><a class="btn btn-a" style="margin-top:14px;width:100%" href="#" id="toBot">Dejar mis datos al asistente</a></div></div>
+</div></section>
+<section><div class="wrap">
+  <span class="lab">Cómo trabajamos</span><h2>Así lo resolvemos</h2>
+  <div class="proc"><div class="p"><b>01</b><h3>Nos avisas</h3><p>Por teléfono, WhatsApp o el asistente.</p></div><div class="p"><b>02</b><h3>Enviamos al gremio</h3><p>El profesional adecuado, con equipo propio.</p></div><div class="p"><b>03</b><h3>Tramitamos</h3><p>Si hay seguro, gestionamos el siniestro con la compañía.</p></div><div class="p"><b>04</b><h3>Reparamos</h3><p>Y te dejamos la casa como estaba.</p></div></div>
+</div></section>
+<section class="ct" id="contacto"><div class="wrap">
+  <div><span class="lab" style="color:inherit;opacity:.8">Contacto</span><h2>¿Podemos ayudarte?</h2></div>
+  <div><div class="d">🚨 Urgencias 24 h: 627 11 34 48<br>📞 Oficina y talleres: 968 07 00 06<br>💬 WhatsApp: 615 16 41 73<br>🕘 L-V 8:00-13:30 y 16:00-19:00<br>📍 C. Júbilo 12, P.I. Lo Bolarín, La Unión · Av. Dr. Pedro Guillén 5, Espinardo</div><a class="btn btn-l" style="margin-top:20px" href="#" data-open-bot="Tengo una avería">Hablar con el asistente</a></div>
+</div></section>
+<footer><div class="wrap"><img src="https://grupoavanzaservicios.com/wp-content/uploads/elementor/thumbs/logo-avanza-q4y252jct1ptbo7ux6qqcm3y2edpghvu81oqy2639c.png" alt=""><div>Propuesta de rediseño preparada por Hoijtink Digital. Logo, fotografías y textos tomados de la web pública actual de Avanza Reparadora y usados solo para esta propuesta privada. No es la web oficial de la empresa.</div></div></footer>
+<script>
+function grp(id,cb){const g=document.getElementById(id);g.onclick=e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cb(b)}}
+const fmt=n=>(Math.round(n/10)*10).toLocaleString('es-ES');
+const CH=[['Urgencias 24 h','627 11 34 48'],['Oficina y talleres','968 07 00 06'],['WhatsApp','615 16 41 73'],['Presupuesto online','formulario']];const MAP=[[0,2],[1,2],[2,3],[1,3]];let K=0;
+function draw(){chan.innerHTML=CH.map((c,i)=>`<div class="${MAP[K].includes(i)?'on':''}"><span>${c[0]}<br><small>${c[1]}</small></span><span>${MAP[K][0]===i?'Recomendado':''}</span></div>`).join('')}
+grp('caso',b=>{K=+b.dataset.c;draw()});draw();
+toBot.onclick=e=>{e.preventDefault();HDBot.open();setTimeout(()=>HDBot.send(K<2?'Tengo una avería':'Quiero un presupuesto'),700)};
+
+window.BOT_CONFIG={brand:'Avanza Reparadora',botName:'Asistente Avanza',avatar:'AV',subtitle:'Reparaciones y siniestros · Murcia',accent:'#003591',accentText:'#fff',headBg:'#003591',headText:'#fff',quickText:'#003591',font:"'Roboto',sans-serif",launchLabel:'¿Qué necesitas reparar?',
+ greeting:['¡Hola! Soy el asistente de Avanza. 🔧','Cuéntame qué ha pasado y te paso con el gremio adecuado: fontanería, electricidad, cerrajería, albañilería, pintura o carpintería.'],
+ quick:['Tengo una avería','Quiero un presupuesto','¿Trabajáis con mi seguro?','¿En qué zonas estáis?'],
+ quickMap:{'Tengo una avería':'av','Quiero un presupuesto':'ref','¿Trabajáis con mi seguro?':'seguro','¿En qué zonas estáis?':'zona'},
+ intents:[{id:'av',k:['averia','urgente','urgencia','fuga','agua','cerradura','cerrajero','luz','electricidad','atasco','siniestro'],flow:'av'},
+  {id:'ref',k:['presupuesto','reforma','pintar','pintura','baño','bano','cocina','obra'],flow:'ref'},
+  {id:'seguro',k:['seguro','aseguradora','mapfre','caser','ocaso','homeserve','poliza','perito'],a:['Sí: trabajamos con aseguradoras como Mapfre, Caser, Ocaso, HomeServe o Unión Alcoyana, y gestionamos el siniestro por ti.','Ten a mano tu número de póliza o de siniestro.'],quick:['Tengo una avería']},
+  {id:'zona',k:['zona','donde','cartagena','mazarron','murcia','union'],a:'Actuamos en toda la Comarca del Campo de Cartagena y Mazarrón, la Huerta de Murcia y la capital.'},
+  {id:'contacto',k:['telefono','whatsapp','oficina','horario','direccion','contacto'],a:['🚨 Urgencias 24 h: 627 11 34 48','📞 Oficina y talleres: 968 07 00 06 (L-V 8:00-13:30 y 16:00-19:00)','💬 WhatsApp: 615 16 41 73','📍 C. Júbilo 12, P.I. Lo Bolarín, La Unión · Av. Dr. Pedro Guillén 5, Espinardo']},
+  {id:'gracias',k:['gracias','perfecto'],a:'¡A ti! Nos encargamos de todo.'}],
+ flows:{av:{intro:'Vamos rápido. 5 preguntas.',steps:[
+  {field:'gremio',q:'¿Qué necesitas?',options:['Fontanería / agua','Electricidad','Cerrajería','Otro']},
+  {field:'seg',q:'¿Lo cubre tu seguro?',options:['Sí, ya he dado parte','Sí, aún no','No / no lo sé']},
+  {field:'loc',q:'¿En qué localidad?'},
+  {field:'nombre',q:'¿Cómo te llamas?'},
+  {field:'tel',q:'¿Teléfono para llamarte?',validate:(t)=>t.replace(/\D/g,'').length<9?'Necesito 9 dígitos para que te llamen.':null}],
+  done:(d)=>({msgs:[`Gracias, ${d.nombre.split(' ')[0]}. Tu aviso iría directo al técnico de guardia.`],card:{title:'🚨 Avería: llamar ahora',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Gremio',d.gremio],['Seguro',d.seg],['Localidad',d.loc],['Canal','Urgencias · 627 11 34 48']],note:'Demostración: no se ha enviado nada. En producción llegaría al móvil del técnico de guardia.'}})},
+  ref:{intro:'¡Perfecto! 4 preguntas.',steps:[
+  {field:'tipo',q:'¿Qué quieres hacer?',options:['Reforma de baño o cocina','Pintura','Reforma completa','Comunidad / local']},
+  {field:'loc',q:'¿En qué localidad?'},
+  {field:'nombre',q:'¿Cómo te llamas?'},
+  {field:'tel',q:'¿Teléfono de contacto?',validate:(t)=>t.replace(/\D/g,'').length<9?'Necesito 9 dígitos para que te llamen.':null}],
+  done:(d)=>({msgs:[`Gracias, ${d.nombre.split(' ')[0]}. Te llamaríamos para concertar la visita.`],card:{title:/Comunidad|completa/.test(d.tipo)?'🔥 Lead caliente: visita de presupuesto':'Nueva solicitud de presupuesto',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Trabajo',d.tipo],['Localidad',d.loc],['Canal','Oficina · 968 07 00 06']],note:'Demostración: no se ha enviado nada.'}})}},
+ fallback:['No te he entendido del todo.','¿Es una avería o un presupuesto de reforma?'],fallbackQuick:['Tengo una avería','Quiero un presupuesto']};
+</script>
+<script src="../assets/chatbot.js"></script>
+</body>
+</html>

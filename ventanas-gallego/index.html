@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta de nueva web · Ventanas Gallego (demo)</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap">
+<style>
+:root{--fh:'Open Sans',sans-serif;--fb:'Open Sans',sans-serif;--ink:#2b2a2b;--bg:#fff;--card:#fff;--line:#e3e8e8;--mut:#737172;--ac:#169C9F;--acT:#fff;--acSoft:rgba(22,156,159,.1);--hd:#fff;--hdT:#2b2a2b;--strip:#169C9F;--stripT:#fff;--tb:#1f2e2f;--tbT:#fff;--tbox:#283b3c;--tline:#3d5556;--ac2:#8fe0e2;--ctb:#169C9F;--ctT:#fff;--ft:#1f2e2f;--ftT:#9fb3b4;--h1w:800;--logoH:56px}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.65 var(--fb);color:var(--ink);background:var(--bg)}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.concept{background:#111;color:#eee;font:500 12px/1.4 system-ui,sans-serif;text-align:center;padding:6px 12px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header{background:var(--hd);color:var(--hdT);position:sticky;top:0;z-index:40;box-shadow:0 1px 0 var(--line)}
+header .wrap{display:flex;align-items:center;gap:26px;height:84px}
+header .logo img{height:var(--logoH,54px);width:auto}
+nav{margin-left:auto;display:flex;gap:24px;font:600 15px var(--fb)}nav a:hover{color:var(--ac)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;padding:14px 24px;font:700 15px var(--fb);cursor:pointer;border-radius:var(--btnR,0);transition:.2s;letter-spacing:.01em}
+.btn-a{background:var(--ac);color:var(--acT)}.btn-a:hover{filter:brightness(1.1)}
+.btn-l{background:#fff;color:#111}.btn-o{box-shadow:inset 0 0 0 2px currentColor;color:inherit;background:transparent}
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:#222 center/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:var(--heroShade,linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.72) 100%))}
+.hero .wrap{position:relative;padding-bottom:70px;padding-top:120px;width:100%}
+.hero .k{font:600 13px var(--fb);letter-spacing:.22em;text-transform:uppercase;opacity:.9}
+.hero h1{font:var(--h1w,700) clamp(38px,5.6vw,74px)/1.02 var(--fh);margin:14px 0 18px;max-width:900px;letter-spacing:var(--h1ls,-.01em);text-transform:var(--h1tt,none)}
+.hero p{font-size:19px;max-width:640px;opacity:.92;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.strip{background:var(--strip);color:var(--stripT)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.strip div{padding:26px 22px 24px 0;border-right:1px solid rgba(255,255,255,.18);margin-right:22px}.strip div:last-child{border:0}
+.strip b{display:block;font:700 22px/1.15 var(--fh);margin-bottom:4px}.strip span{font-size:14.5px;opacity:.85}
+section{padding:90px 0}
+.lab{font:700 12.5px var(--fb);letter-spacing:.2em;text-transform:uppercase;color:var(--ac)}
+h2{font:var(--h2w,700) clamp(30px,3.8vw,50px)/1.08 var(--fh);margin:10px 0 0;text-transform:var(--h1tt,none)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.two p{color:var(--mut)}.two img{width:100%;height:440px;object-fit:cover}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.s{background:var(--card);border:1px solid var(--line)}.s img{width:100%;height:200px;object-fit:cover}
+.s .t{padding:22px 22px 24px}.s h3{font:700 21px/1.2 var(--fh);margin:0 0 6px;text-transform:var(--h3tt,none)}.s p{margin:0;color:var(--mut);font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.chips span{border:1px solid var(--line);padding:8px 14px;font-size:14.5px;background:var(--card)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:8px;margin-top:36px}
+.gal img{width:100%;height:100%;object-fit:cover}.gal img:first-child{grid-column:span 2;grid-row:span 2}
+.tool{background:var(--tb);color:var(--tbT)}
+.tool .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.tool .intro{opacity:.85;font-size:18px;margin:18px 0}
+.tbox{background:var(--tbox);border:1px solid var(--tline);padding:30px;color:var(--tbT)}
+.tbox label{display:block;font:700 12px var(--fb);letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-top:6px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 20px}
+.opts button{background:transparent;border:1.5px solid var(--tline);color:inherit;padding:12px;font:600 15px var(--fb);cursor:pointer;text-align:left}
+.opts button.on{border-color:var(--ac2,var(--ac));background:var(--acSoft);color:var(--ac2,var(--ac))}
+input[type=range]{width:100%;accent-color:var(--ac);margin:10px 0 20px}
+.val{float:right;font-weight:700;text-transform:none;letter-spacing:0;opacity:1}
+.res{border-top:1px solid var(--tline);padding-top:20px}
+.res b{font:700 34px/1.15 var(--fh);color:var(--ac2,var(--ac));display:block}
+.res small{display:block;opacity:.7;font-size:13px;margin-top:10px}
+.chan{display:grid;gap:10px;margin-top:6px}.chan div{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);padding:14px 16px;font-weight:600;color:var(--ink)}
+.chan div.on{border-color:var(--ac);box-shadow:0 0 0 3px var(--acSoft)}.chan small{color:var(--mut);font-weight:400}
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:40px}
+.p{border-top:3px solid var(--ac);padding-top:18px}.p b{font:700 14px var(--fb);color:var(--ac)}.p h3{font:700 20px/1.25 var(--fh);margin:6px 0}.p p{margin:0;color:var(--mut);font-size:15.5px}
+.ct{background:var(--ctb);color:var(--ctT)}
+.ct .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.ct .d{font-size:17px;line-height:1.9}
+footer{background:var(--ft);color:var(--ftT);font-size:13px;padding:30px 0 100px}
+footer .wrap{display:flex;gap:24px;align-items:center;flex-wrap:wrap}footer img{height:38px;width:auto;opacity:.9}
+@media(max-width:980px){nav{display:none}.two,.tool .wrap,.ct .wrap{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.strip .wrap,.proc{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.svc,.proc{grid-template-columns:1fr}.strip .wrap{grid-template-columns:1fr}.strip div{border:0}header .btn{display:none}section{padding:60px 0}.opts{grid-template-columns:1fr}.hero{min-height:88vh}.two img{height:280px}header .logo img{height:42px}}
+
+footer img{background:#fff;padding:4px 8px}
+</style>
+</head>
+<body>
+<div class="concept">Propuesta de nueva web preparada por Hoijtink Digital para Ventanas Gallego con su logo, fotos y textos actuales. Demostración privada: no es la web oficial.</div>
+<header><div class="wrap">
+  <a class="logo" href="#"><img src="https://ventanasgallego.com/img/store/ventanasgallego.jpg" alt="Ventanas Gallego"></a>
+  <nav><a href="#empresa">Empresa</a><a href="#servicios">Productos</a><a href="#presupuesto">Presupuesto</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn btn-a" href="tel:+34657950367">Llámanos</a>
+</div></header>
+<section class="hero" style="background-image:url('https://ventanasgallego.com/img/slider/1_header-05.jpg')"><div class="wrap">
+  <span class="k">Fabricación propia en Molina de Segura</span>
+  <h1>Ventanas y techos móviles a medida.</h1>
+  <p>Más de 20 años fabricando ventanas de PVC con perfil 100 % alemán y de aluminio con rotura de puente térmico para toda la Región de Murcia.</p>
+  <div class="cta"><a class="btn btn-a" href="#presupuesto">Calcular presupuesto</a><a class="btn btn-o" href="#" data-open-bot="Quiero presupuesto">Hablar con el asistente</a></div>
+</div></section>
+<div class="strip"><div class="wrap"><div><b>+20 años</b><span>de experiencia en el sector</span></div><div><b>Fabricación propia</b><span>en nuestro taller de Molina</span></div><div><b>Perfil 100 % alemán</b><span>en ventanas de PVC</span></div><div><b>Especialistas</b><span>en ventanas y techos móviles</span></div></div></div>
+<section id="empresa"><div class="wrap two">
+  <div><span class="lab">Empresa</span><h2>Lo fabricamos nosotros</h2><p>En Ventanas Gallego fabricamos nosotros cada ventana: PVC con perfil exclusivo 100 % alemán y aluminio con rotura de puente térmico, a medida de cada hueco.</p><p>Nuestra especialidad son las ventanas y los techos móviles, para ganar luz y espacio en terrazas, patios y porches durante todo el año.</p></div>
+  <img src="https://ventanasgallego.com/img/home/fabricacion-propia-01.jpg" alt="Taller de fabricación propia de Ventanas Gallego" loading="lazy">
+</div></section>
+<section id="servicios" style="padding-top:0"><div class="wrap">
+  <span class="lab">Productos</span><h2>Nuestros productos</h2>
+  <div class="svc"><div class="s"><img src="https://ventanasgallego.com/img/category/download.jpg" alt="Ventanas de PVC" loading=lazy><div class="t"><h3>Ventanas de PVC</h3><p>A medida, con perfil exclusivo 100 % alemán y alto aislamiento.</p></div></div><div class="s"><img src="https://ventanasgallego.com/img/category/download-1.jpg" alt="Ventanas de aluminio" loading=lazy><div class="t"><h3>Ventanas de aluminio</h3><p>A medida, con rotura de puente térmico.</p></div></div><div class="s"><img src="https://ventanasgallego.com/img/slider/header-22.jpg" alt="Ventanas y techos móviles" loading=lazy><div class="t"><h3>Ventanas y techos móviles</h3><p>Nuestra especialidad: cerramientos que se abren y se cierran según el tiempo.</p></div></div></div>
+  <div class="chips"><span>Molina de Segura</span><span>Murcia</span><span>Alguazas</span><span>Las Torres de Cotillas</span><span>Archena</span><span>Lorquí</span><span>Fortuna</span><span>Santomera</span></div>
+</div></section>
+<section id="trabajos" style="padding-top:0"><div class="wrap"><span class="lab">Fabricación propia</span><h2>Así trabajamos en el taller</h2><div class="gal"><img src="https://ventanasgallego.com/img/home/fabricacion-propia-02.jpg" alt="Fabricación propia" loading="lazy"><img src="https://ventanasgallego.com/img/home/fabricacion-propia-03.jpg" alt="Fabricación propia" loading="lazy"><img src="https://ventanasgallego.com/img/home/fabricacion-propia-04.jpg" alt="Fabricación propia" loading="lazy"><img src="https://ventanasgallego.com/img/home/fabricacion-propia-05.jpg" alt="Fabricación propia" loading="lazy"><img src="https://ventanasgallego.com/img/slider/1_header-23.jpg" alt="Instalación" loading="lazy"></div></div></section>
+<section class="tool" id="presupuesto"><div class="wrap">
+  <div><span class="lab" style="color:inherit;opacity:.8">Presupuesto</span><h2>¿Cuánto costaría?</h2><p class="intro">Elige el producto, la gama y las unidades. Verás una horquilla orientativa y podrás pedir la medición gratuita.</p></div>
+  <div class="tbox"><label>Qué necesitas</label><div class="opts" id="tipo"><button class=on data-k="0">Ventanas de PVC</button><button data-k="1">Ventanas de aluminio RPT</button><button data-k="2">Techo móvil</button><button data-k="3">Ventana móvil / cerramiento</button></div><label>Material</label><div class="opts" id="mat"><button class=on data-m="1">Gama estándar</button><button data-m="1.25">Altas prestaciones</button></div><label>Unidades <span class="val" id="uv">4</span></label><input type="range" id="u" min="1" max="20" value="4"><div class="res"><span class="lab" style="color:#8fe0e2">Horquilla orientativa</span><b id="out">—</b><small>Rangos de ejemplo para esta demo (suministro e instalación), configurables con los precios reales de la empresa. No es un presupuesto.</small><a class="btn btn-a" style="margin-top:16px;width:100%;background:#169C9F;color:#fff" href="#" id="toBot">Pedir medición gratuita</a></div></div>
+</div></section>
+<section><div class="wrap">
+  <span class="lab">Proceso</span><h2>De nuestro taller a tu casa</h2>
+  <div class="proc"><div class="p"><b>01</b><h3>Nos cuentas</h3><p>Por teléfono, email o el asistente.</p></div><div class="p"><b>02</b><h3>Medimos</h3><p>Medición sin compromiso en tu vivienda.</p></div><div class="p"><b>03</b><h3>Fabricamos</h3><p>En nuestro taller de Molina de Segura.</p></div><div class="p"><b>04</b><h3>Instalamos</h3><p>Montaje y ajuste final con nuestro equipo.</p></div></div>
+</div></section>
+<section class="ct" id="contacto"><div class="wrap">
+  <div><span class="lab" style="color:inherit;opacity:.8">Contacto</span><h2>Pide tu presupuesto</h2></div>
+  <div><div class="d">📞 657 950 367 · 684 419 557<br>✉️ info@ventanasgallego.com<br>📍 Calle de la Música 17, esquina Avenida Madrid, 30500 Molina de Segura</div><a class="btn btn-l" style="margin-top:20px" href="#" data-open-bot="Quiero presupuesto">Hablar con el asistente</a></div>
+</div></section>
+<footer><div class="wrap"><img src="https://ventanasgallego.com/img/store/ventanasgallego.jpg" alt=""><div>Propuesta de rediseño preparada por Hoijtink Digital. Logo, fotografías y textos tomados de la web pública actual de Ventanas Gallego y usados solo para esta propuesta privada. No es la web oficial de la empresa.</div></div></footer>
+<script>
+function grp(id,cb){const g=document.getElementById(id);g.onclick=e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cb(b)}}
+const fmt=n=>(Math.round(n/10)*10).toLocaleString('es-ES');
+const T=[[420, 720], [380, 650], [2500, 5500], [1400, 3000]];let K=0,M=1;
+function calc(){const n=+u.value;uv.textContent=n;out.textContent=fmt(T[K][0]*n*M)+' – '+fmt(T[K][1]*n*M)+' €'}
+grp('tipo',b=>{K=+b.dataset.k;calc()});grp('mat',b=>{M=+b.dataset.m;calc()});u.oninput=calc;calc();
+toBot.onclick=e=>{e.preventDefault();HDBot.open();setTimeout(()=>HDBot.send('Quiero presupuesto'),700)};
+const TN=["Ventanas de PVC", "Ventanas de aluminio RPT", "Techo móvil", "Ventana móvil / cerramiento"];function est(tipo,n){const i=Math.max(0,TN.indexOf(tipo));n=parseInt(n)||1;return fmt(T[i][0]*n)+' – '+fmt(T[i][1]*n)+' €'}
+
+window.BOT_CONFIG={brand:"Ventanas Gallego",botName:"Asistente Ventanas Gallego",avatar:"VG",subtitle:"Fabricación propia · Molina de Segura",accent:'#169C9F',accentText:'#fff',headBg:'#1f2e2f',headText:'#fff',quickText:'#11797b',font:"'Open Sans',sans-serif",launchLabel:'Pide tu presupuesto',
+ greeting:["¡Hola! Soy el asistente de Ventanas Gallego. 🪟", "Te doy una horquilla orientativa en un minuto y te reservo la medición sin compromiso."],
+ quick:['Quiero presupuesto','¿Fabricáis vosotros?','¿En qué zonas trabajáis?','Hablar con una persona'],
+ quickMap:{'Quiero presupuesto':'presu','¿Fabricáis vosotros?':'fab','¿En qué zonas trabajáis?':'zona','Hablar con una persona':'humano'},
+ intents:[{id:'presu',k:['presupuesto','precio','cuanto','ventana','cerramiento','medicion','medir','corredera','pvc','aluminio'],flow:'presu'},
+  {id:'fab',k:['fabricais','fabrica','fabricacion','aleman','perfil'],a:'Sí: fabricación propia. PVC con perfil 100 % alemán y aluminio con rotura de puente térmico.',quick:['Quiero presupuesto']},
+  {id:'movil',k:['techo','movil','terraza','porche','patio'],a:'Los techos y las ventanas móviles son nuestra especialidad: cubren la terraza cuando hace falta y se abren cuando hace buen tiempo.',quick:['Quiero presupuesto']},
+  {id:'zona',k:['zona','donde','trabajais','pueblo','murcia'],a:"Estamos en Molina de Segura y trabajamos en toda la Región de Murcia."},
+  {id:'contacto',k:['telefono','email','direccion','horario','contacto','whatsapp'],a:["📞 657 950 367 · 684 419 557", "✉️ info@ventanasgallego.com", "📍 Calle de la Música 17, Molina de Segura"]},
+  {id:'humano',k:['persona','hablar','llamar','comercial'],a:["Claro. En la versión real, el asistente pasaría tu resumen al responsable para que te llame.", "Ahora mismo: 📞 657 950 367 · 684 419 557"]},
+  {id:'gracias',k:['gracias','perfecto'],a:'¡A ti! Encantados de ayudarte.'}],
+ flows:{presu:{intro:'¡Perfecto! 6 preguntas rápidas.',steps:[
+  {field:'tipo',q:'¿Qué necesitas?',options:["Ventanas de PVC", "Ventanas de aluminio RPT", "Techo móvil", "Ventana móvil / cerramiento"]},
+  {field:'n',q:'¿Cuántas unidades, más o menos? (ej. 4)'},
+  {field:'obra',q:'¿Es obra nueva o cambio de ventanas?',options:['Obra nueva','Cambio / reforma','Local o empresa']},
+  {field:'loc',q:'¿En qué localidad?'},
+  {field:'cuando',q:'¿Cuándo lo necesitas?',options:['Lo antes posible','En 1-3 meses','Solo estoy mirando']},
+  {field:'nombre',q:'¿Cómo te llamas?'},
+  {field:'tel',q:'¿Teléfono para la medición?',validate:(t)=>t.replace(/\D/g,'').length<9?'Necesito 9 dígitos para que te llamen.':null}],
+  done:(d)=>{const e=est(d.tipo,d.n);const hot=/antes posible/.test(d.cuando)||/empresa/.test(d.obra);return{msgs:[`Gracias, ${d.nombre.split(' ')[0]}. Para ${d.n} unidad(es) de «${d.tipo.toLowerCase()}», la horquilla orientativa es <b>${e}</b>.`,'El precio final se cierra tras la medición, que es gratuita.'],card:{title:hot?'🔥 Lead caliente: medición':'Nueva solicitud de medición',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Necesita',d.tipo],['Unidades',d.n],['Tipo de obra',d.obra],['Localidad',d.loc],['Plazo',d.cuando],['Horquilla vista',e]],note:"Demostración: no se ha enviado nada. En producción llegaría al móvil de la oficina de Ventanas Gallego."}}}}},
+ fallback:['No te he entendido del todo.','Puedo darte una horquilla, reservarte la medición o pasarte con una persona.'],fallbackQuick:['Quiero presupuesto','Hablar con una persona']};
+</script>
+<script src="../assets/chatbot.js"></script>
+</body>
+</html>
