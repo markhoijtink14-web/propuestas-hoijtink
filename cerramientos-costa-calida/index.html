@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta de rediseño · Cerramientos Costa Cálida S.L. (demo)</title>
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>
+:root{--bx:#8e1b1f;--bx2:#6b1215;--bxl:#b8262c;--sand:#f5efe6;--sand2:#ebe2d4;--ink:#1d1a19;--mut:#6d655e;--sea:#16323f;--line:#dcd2c3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.65 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--sand)}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.concept{background:var(--ink);color:#e9e1d5;font-size:12.5px;text-align:center;padding:7px 12px}
+.concept b{color:#fff}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.topbar{background:var(--bx);color:#fff;font-size:13.5px}
+.topbar .wrap{display:flex;gap:26px;height:38px;align-items:center}
+.topbar span:last-child{margin-left:auto;opacity:.9}
+header{background:#fff;position:sticky;top:0;z-index:40;box-shadow:0 1px 0 var(--line)}
+header .wrap{display:flex;align-items:center;height:82px;gap:30px}
+.logo img{height:46px;width:auto}
+.logo-f{display:none;font:600 22px Fraunces,serif;color:var(--bx);letter-spacing:.02em}
+nav{margin-left:auto;display:flex;gap:26px;font-weight:600;font-size:14.5px}nav a:hover{color:var(--bx)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;padding:15px 24px;border-radius:999px;font:700 15px Manrope;cursor:pointer;transition:.2s}
+.btn-r{background:var(--bx);color:#fff}.btn-r:hover{background:var(--bx2)}
+.btn-w{background:#fff;color:var(--ink)}.btn-w:hover{background:var(--sand2)}
+.btn-g{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}.btn-g:hover{background:rgba(255,255,255,.12)}
+/* HERO */
+.hero{position:relative;min-height:640px;color:#fff;display:flex;align-items:flex-end;background:var(--sea) center/cover no-repeat;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,25,30,.25) 0%,rgba(15,25,30,.55) 45%,rgba(15,20,24,.92) 100%)}
+.hero .wrap{position:relative;width:100%;padding-bottom:64px;padding-top:120px}
+.eyebrow{font:700 12.5px Manrope;letter-spacing:.22em;text-transform:uppercase;color:#f3c9b8}
+.hero h1{font:600 clamp(42px,6.4vw,92px)/.98 Fraunces,serif;letter-spacing:-.02em;margin:14px 0 22px;max-width:980px}
+.hero h1 em{font-style:italic;color:#f3c9b8;font-weight:400}
+.hrow{display:grid;grid-template-columns:1fr 360px;gap:50px;align-items:end}
+.hrow p{font-size:19.5px;color:#e6ddd2;max-width:640px;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.proof{background:rgba(255,255,255,.1);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:22px 24px}
+.proof .k{font:600 13px Manrope;letter-spacing:.16em;text-transform:uppercase;color:#f3c9b8}
+.proof b{display:block;font:600 30px/1.1 Fraunces,serif;margin:8px 0 6px}
+.proof p{font-size:14.5px;color:#ddd3c7;margin:0}
+/* BRANDS STRIP */
+.strip{background:#fff;border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.strip div{padding:26px 22px;border-right:1px solid var(--line)}.strip div:last-child{border-right:0}
+.strip b{display:block;font:600 21px Fraunces,serif;color:var(--bx)}
+.strip span{font-size:14px;color:var(--mut)}
+section{padding:100px 0}
+.lab{font:700 12.5px Manrope;letter-spacing:.22em;text-transform:uppercase;color:var(--bx)}
+h2{font:600 clamp(34px,4.4vw,58px)/1.02 Fraunces,serif;letter-spacing:-.02em;margin:12px 0 0}
+h2 em{font-style:italic;font-weight:400;color:var(--bx)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px;flex-wrap:wrap}.sh p{max-width:440px;margin:0;color:var(--mut)}
+/* PRODUCTS */
+.prod{display:grid;grid-template-columns:1.15fr 1fr;gap:0;background:#fff;border-radius:22px;overflow:hidden;margin-bottom:28px;box-shadow:0 1px 0 var(--line)}
+.prod:nth-child(even){grid-template-columns:1fr 1.15fr}.prod:nth-child(even) .ph{order:2}
+.prod .ph{min-height:420px;background:var(--sand2) center/cover no-repeat;position:relative}
+.prod .ph i{position:absolute;left:18px;top:18px;background:#fff;color:var(--bx);font:700 12px Manrope;letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;border-radius:99px;font-style:normal}
+.prod .tx{padding:46px 48px}
+.prod .n{font:600 15px Fraunces,serif;color:var(--bx)}
+.prod h3{font:600 34px/1.05 Fraunces,serif;margin:8px 0 14px;letter-spacing:-.01em}
+.prod p{color:#4f4842;margin:0 0 18px}
+.spec{list-style:none;padding:0;margin:0 0 24px;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.spec li{font-size:14.5px;padding-left:22px;position:relative;color:#3d3833}
+.spec li:before{content:"";position:absolute;left:0;top:8px;width:11px;height:11px;border:2px solid var(--bx);border-radius:3px}
+.tlink{font-weight:700;color:var(--bx);border-bottom:1.5px solid currentColor;cursor:pointer}
+/* SEGMENTS */
+.seg{background:var(--sea);color:#fff}
+.seg .grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.sg{border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:40px;background:rgba(255,255,255,.03)}
+.sg .k{font:700 12.5px Manrope;letter-spacing:.2em;text-transform:uppercase;color:#f3c9b8}
+.sg h3{font:600 32px/1.05 Fraunces,serif;margin:12px 0 14px}
+.sg p{color:#c9d3d8;margin:0 0 20px}
+.sg ul{margin:0;padding:0;list-style:none}.sg li{padding:11px 0;border-top:1px solid rgba(255,255,255,.12);color:#e7ecee;font-size:15px}
+.seg h2{color:#fff}.seg h2 em{color:#f3c9b8}.seg .sh p{color:#b7c3c9}
+/* SIMULATOR */
+.sim .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:start}
+.sim .intro{color:var(--mut);font-size:17.5px;margin:20px 0}
+.sbox{background:#fff;border-radius:22px;padding:30px;box-shadow:0 1px 0 var(--line)}
+.sbox label{font:700 12px Manrope;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);display:block}
+.opts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:10px 0 22px}
+.opts button{background:var(--sand);border:1.5px solid transparent;border-radius:12px;padding:13px 14px;font:600 14.5px Manrope;cursor:pointer;text-align:left;color:var(--ink)}
+.opts button.on{border-color:var(--bx);background:#fbeeee;color:var(--bx)}
+input[type=range]{width:100%;accent-color:var(--bx);margin:10px 0 22px}
+.val{float:right;color:var(--ink);font-size:14px;letter-spacing:0;text-transform:none}
+.stage{position:relative;height:210px;border-radius:16px;overflow:hidden;margin:4px 0 20px;background:linear-gradient(180deg,#9fc6d8 0%,#cfe3ea 55%,#e9dcc6 56%,#d9c7a8 100%)}
+.stage .sun{position:absolute;right:34px;top:26px;width:46px;height:46px;border-radius:50%;background:#ffe9a8;box-shadow:0 0 40px #ffe2a0}
+.stage .sea{position:absolute;left:0;right:0;top:44%;height:12%;background:linear-gradient(180deg,#5c9db6,#7fb5c7)}
+.rail{position:absolute;left:4%;right:4%;top:14px;height:8px;background:#55504b;border-radius:4px}
+.rail.b{top:auto;bottom:14px}
+.panels{position:absolute;left:4%;right:4%;top:22px;bottom:22px}
+.pn{position:absolute;top:0;bottom:0;background:linear-gradient(115deg,rgba(255,255,255,.55),rgba(210,235,245,.28) 40%,rgba(255,255,255,.45));border-left:1px solid rgba(255,255,255,.9);border-right:1px solid rgba(120,140,150,.45);transition:left .35s ease,width .35s ease,transform .35s ease}
+.stage .cap{position:absolute;left:14px;bottom:30px;background:rgba(29,26,25,.78);color:#fff;font-size:12.5px;padding:5px 10px;border-radius:8px}
+.out{border-top:1px solid var(--line);padding-top:20px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.out div{background:var(--sand);border-radius:12px;padding:12px 14px}
+.out small{display:block;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.out b{font:600 21px Fraunces,serif;color:var(--bx)}
+.note{color:var(--mut);font-size:13px;margin:14px 0 0}
+/* GALLERY */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:12px}
+.gal figure{margin:0;border-radius:16px;overflow:hidden;position:relative;background:var(--sand2) center/cover no-repeat;cursor:zoom-in}
+.gal figure.w{grid-column:span 2}.gal figure.t{grid-row:span 2}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 14px;color:#fff;font-size:14px;font-weight:600;background:linear-gradient(180deg,transparent,rgba(0,0,0,.65))}
+.lb{position:fixed;inset:0;background:rgba(10,10,10,.88);display:none;align-items:center;justify-content:center;z-index:200;padding:30px}
+.lb.on{display:flex}.lb img{max-height:86vh;border-radius:12px}.lb p{position:absolute;bottom:22px;color:#fff;margin:0}
+/* TECH SERVICE */
+.tec{background:#fff}
+.tec .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.tec ol{margin:24px 0 0;padding:0;list-style:none;counter-reset:s}
+.tec li{counter-increment:s;padding:16px 0 16px 56px;border-top:1px solid var(--line);position:relative}
+.tec li:before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:14px;font:600 24px Fraunces,serif;color:var(--bx)}
+.tec li b{display:block}.tec li span{color:var(--mut);font-size:15px}
+.badge{background:var(--sand);border-radius:22px;padding:40px}
+.badge h3{font:600 28px/1.1 Fraunces,serif;margin:0 0 10px}
+.badge .bb{display:flex;gap:12px;margin:22px 0}
+.badge .bb span{flex:1;background:#fff;border-radius:14px;padding:18px;text-align:center;font:600 20px Fraunces,serif}
+.badge .bb span small{display:block;font:600 11.5px Manrope;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+/* SHOWROOM + PROCESS */
+.show{display:grid;grid-template-columns:1.1fr 1fr;gap:0;border-radius:22px;overflow:hidden;background:var(--bx);color:#fff}
+.show .ph{min-height:380px;background:var(--bx2) center/cover no-repeat}
+.show .tx{padding:50px}
+.show h2{color:#fff}.show h2 em{color:#f3c9b8}
+.show p{color:#f1dcdc}
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:70px}
+.p{background:#fff;border-radius:18px;padding:28px}
+.p b{font:600 34px Fraunces,serif;color:var(--bx)}.p h3{font:700 18px Manrope;margin:8px 0 6px}.p p{margin:0;color:var(--mut);font-size:15px}
+.zones{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.zones span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:9px 16px;font-weight:600;font-size:14.5px}
+/* CONTACT */
+.ct{background:var(--ink);color:#fff}
+.ct .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:start}
+.ct h2{color:#fff}.ct h2 em{color:#f3c9b8}
+.ct .d{font-size:17px;line-height:2;color:#e2d9cf}
+.ct .d b{color:#fff}
+.form{background:#2a2624;border-radius:22px;padding:30px}
+.form input,.form select,.form textarea{width:100%;background:#1d1a19;border:1px solid #3a3532;border-radius:10px;color:#fff;padding:13px 14px;font:500 15px Manrope;margin-bottom:10px}
+.form .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form .ok{display:none;background:#203a2a;border-radius:10px;padding:14px;color:#cfeedd;font-size:14.5px;margin-top:10px}
+footer{background:#141211;color:#9a918a;font-size:13px;padding:28px 0}
+footer b{color:#d9d0c6}
+.wa{position:fixed;left:20px;bottom:20px;z-index:60;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:26px}
+@media(max-width:900px){nav{display:none}.hrow,.sim .wrap,.tec .wrap,.ct .wrap,.seg .grid,.show,.prod,.prod:nth-child(even){grid-template-columns:1fr}.prod:nth-child(even) .ph{order:0}.prod .ph{min-height:260px}.prod .tx{padding:30px}.strip .wrap{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}.gal figure.w{grid-column:span 2}.proc{grid-template-columns:1fr 1fr}.spec{grid-template-columns:1fr}.topbar span:nth-child(2){display:none}.out{grid-template-columns:1fr}.hero{min-height:560px}}
+</style>
+</head>
+<body>
+<div class="concept"><b>Propuesta conceptual</b> de rediseño para Cerramientos Costa Cálida S.L. · Demo privada preparada por Hoijtink Digital, no es la web oficial.</div>
+<div class="topbar"><div class="wrap"><span>✉ cerramientoscostacalida@gmail.com</span><span>Gran Vía de La Manga, Km 1 · Urb. Miramar 73</span><span>☎ 968 563 142</span></div></div>
+<header><div class="wrap">
+  <a class="logo" href="#"><img src="https://de.cdn-website.com/b7f449114ec54e108d761b485190a299/DESKTOP/png/cerramientos-costa-calida-s-l-logotipo.png" alt="Cerramientos Costa Cálida S.L." onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="logo-f">Costa Cálida · cerramientos</span></a>
+  <nav><a href="#sistemas">Sistemas</a><a href="#hogar">Hogar y hostelería</a><a href="#simulador">Simulador</a><a href="#trabajos">Trabajos</a><a href="#servicio">Servicio técnico</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn btn-r" href="#contacto">Pedir visita</a>
+</div></header>
+
+<section class="hero" style="padding:0;background-image:url('https://de.cdn-website.com/b7f449114ec54e108d761b485190a299/DESKTOP/jpg/cerramientos-costa-calida-s-l-trabajos-17.jpg')"><div class="wrap">
+  <span class="eyebrow">Cristalería · La Manga del Mar Menor</span>
+  <h1>Tu terraza, abierta al Mar Menor <em>todo el año.</em></h1>
+  <div class="hrow">
+    <div><p>Cortinas de cristal, correderas y techos móviles para viviendas, áticos y terrazas de hostelería. Instalamos con equipo propio y somos Servicio Técnico Oficial de D’Glass y Solarlux.</p>
+      <div class="cta"><a class="btn btn-w" href="#simulador">Diseña tu cerramiento</a><a class="btn btn-g" href="#trabajos">Ver trabajos reales</a></div></div>
+    <div class="proof"><span class="k">Más de 15 años</span><b>Exposición propia en la Gran Vía</b><p>Ven a ver y tocar los sistemas, los perfiles y los acabados antes de decidir.</p></div>
+  </div>
+</div></section>
+
+<div class="strip"><div class="wrap">
+  <div><b>D’Glass · Solarlux</b><span>Servicio Técnico Oficial</span></div>
+  <div><b>Equipo propio</b><span>Técnicos formados y en continua actualización</span></div>
+  <div><b>Exposición</b><span>Gran Vía de La Manga, Km 1</span></div>
+  <div><b>Toda la Región</b><span>De La Manga a Murcia capital</span></div>
+</div></div>
+
+<section id="sistemas"><div class="wrap">
+  <div class="sh"><div><span class="lab">Nuestros sistemas</span><h2>Cristal que se abre<br><em>cuando tú quieres.</em></h2></div><p>Los tres sistemas que más instalamos en La Manga, explicados con claridad: qué son, para qué espacio encajan y qué los diferencia.</p></div>
+
+  <div class="prod">
+    <div class="ph" style="background-image:url('https://de.cdn-website.com/b7f449114ec54e108d761b485190a299/DESKTOP/jpg/cerramientos-costa-calida-s-l-trabajos-7.jpg')"><i>El más pedido</i></div>
+    <div class="tx"><span class="n">01</span><h3>Cortinas de cristal</h3>
+      <p>Sistema corredero-giratorio de alta gama, sin perfiles verticales entre hojas: cuando está cerrado parece una sola lámina de vidrio y, abierto, las hojas se recogen en un lateral y la terraza queda libre.</p>
+      <ul class="spec"><li>Hojas de 31 mm, resistentes y precisas</li><li>Apertura interior o exterior, a derechas o izquierdas</li><li>Herrajes ocultos y guía inferior sin obstáculos</li><li>Microventilación y compensador superior</li><li>Cerradura antirrobo</li><li>Figuras en ángulo de 90º a 180º</li></ul>
+      <a class="tlink" data-sys="cortina" href="#simulador">Probar en el simulador →</a></div>
+  </div>
+
+  <div class="prod">
+    <div class="ph" style="background-image:url('https://de.cdn-website.com/b7f449114ec54e108d761b485190a299/DESKTOP/jpg/cerramientos-costa-calida-s-l-trabajos-4.jpg')"><i>Máxima luz</i></div>
+    <div class="tx"><span class="n">02</span><h3>Correderas de cristal</h3>
+      <p>Grandes paños que se deslizan con suavidad sobre carriles de rodadura de precisión. La opción para separar salón y terraza sin perder vistas, y para porches junto a la piscina.</p>
+      <ul class="spec"><li>Rodamientos de bolas de alta precisión</li><li>Uso sencillo y seguro a diario</li><li>Doble acristalamiento contra el ruido</li><li>Protección del viento y del invierno</li></ul>
+      <a class="tlink" data-sys="corredera" href="#simulador">Probar en el simulador →</a></div>
+  </div>
+
+  <div class="prod">
+    <div class="ph" style="background-image:url('https://de.cdn-website.com/b7f449114ec54e108d761b485190a299/DESKTOP/jpg/cerramientos-costa-calida-s-l-trabajos-9.jpg')"><i>Motorizado</i></div>
+    <div class="tx"><span class="n">03</span><h3>Techos móviles y fijos</h3>
+      <p>Techos de cristal que se abren para ventilar y se cierran si llueve o refresca. Adaptan la luz y la temperatura a tu casa o a tu negocio, y convierten una terraza en una estancia más.</p>
+      <ul class="spec"><li>Apertura motorizada</li><li>Control de luz y temperatura</li><li>Combinables con cortina y corredera</li><li>También techos fijos y pérgolas bioclimáticas</li></ul>
+      <a class="tlink" data-sys="techo" href="#simulador">Probar en el simulador →</a></div>
+  </div>
+</div></section>
+
+<section class="seg" id="hogar"><div class="wrap">
+  <div class="sh"><div><span class="lab" style="color:#f3c9b8">Para quién trabajamos</span><h2>Para tu casa<br><em>y para tu negocio.</em></h2></div><p>En La Manga el cristal se pide por dos motivos: disfrutar la terraza todo el año en casa, o no perder mesas en invierno en un restaurante.</p></div>
+  <div class="grid">
+    <div class="sg"><span class="k">Viviendas y áticos</span><h3>Una estancia más, frente al mar</h3><p>Cerramos terrazas, porches y áticos para ganar metros útiles sin renunciar a la luz ni a las vistas.</p>
+      <ul><li>Terrazas de primera y segunda residencia</li><li>Porches y zonas de piscina</li><li>Áticos con techo móvil</li><li>Asesoramiento si tu comunidad pide un sistema concreto</li></ul></div>
+    <div class="sg"><span class="k">Hostelería y comercios</span><h3>Terrazas llenas también en invierno</h3><p>Restaurantes, cafeterías y locales de la Gran Vía y del Mar Menor: protegemos la terraza del viento y del frío para que sigan facturando fuera de temporada.</p>
+      <ul><li>Cortinas de cristal para terrazas de restaurante</li><li>Techos móviles para días de lluvia</li><li>Instalación planificada para no cerrar el negocio</li><li>Servicio técnico rápido en plena temporada</li></ul></div>
+  </div>
+</div></section>
+
+<section class="sim" id="simulador"><div class="wrap">
+  <div><span class="lab">Simulador</span><h2>Diseña tu cerramiento<br><em>en un minuto.</em></h2>
+    <p class="intro">Elige el sistema y los metros de tu terraza, mueve el cristal y mira cómo se abre. Al terminar, envías el diseño y un técnico te llama para medir sin compromiso.</p>
+    <p class="note">Para Costa Cálida: cada simulación llega como una solicitud con sistema, metros, uso y zona, lista para preparar la visita.</p></div>
+  <div class="sbox">
+    <label>Sistema</label>
+    <div class="opts" id="sys"><button class="on" data-s="cortina">Cortina de cristal</button><button data-s="corredera">Corredera</button><button data-s="techo">Techo móvil</button><button data-s="combo">Cortina + techo</button></div>
+    <label>Uso</label>
+    <div class="opts" id="uso"><button class="on" data-u="Terraza de vivienda">Terraza de vivienda</button><button data-u="Ático">Ático</button><button data-u="Porche / piscina">Porche / piscina</button><button data-u="Terraza de restaurante">Restaurante</button></div>
+    <label>Metros lineales de frente <span class="val" id="mlv">6 m</span></label>
+    <input type="range" id="ml" min="2" max="20" step="0.5" value="6">
+    <div class="stage" id="stage"><div class="sun"></div><div class="sea"></div><div class="rail"></div><div class="rail b"></div><div class="panels" id="panels"></div><span class="cap" id="cap">Cerrado</span></div>
+    <label>Abrir el cristal <span class="val" id="opv">0 %</span></label>
+    <input type="range" id="op" min="0" max="100" value="0">
+    <div class="out"><div><small>Hojas aprox.</small><b id="oH">—</b></div><div><small>Superficie aprox.</small><b id="oS">—</b></div><div><small>Plazo típico</small><b id="oP">—</b></div></div>
+    <p class="note">Cálculo orientativo para la demo (hoja de unos 70 cm y 2,3 m de alto). Costa Cálida confirmaría medidas y precio en la visita.</p>
+    <a class="btn btn-r" style="margin-top:16px;width:100%" href="#" id="toBot">Enviar mi diseño y pedir visita</a>
+  </div>
+</div></section>
+
+<section id="trabajos" style="padding-top:20px"><div class="wrap">
+  <div class="sh"><div><span class="lab">Trabajos reales</span><h2>Instalaciones<br><em>en el Mar Menor.</em></h2></div><p>Fotos de obras de Cerramientos Costa Cálida publicadas en su web actual. Pulsa para ampliar.</p></div>
+  <div class="gal" id="gal">
+    <figure class="w t" data-src="https://de.cdn-website.com/b7f449114ec54e108d761b485190a299/DESKTOP/jpg/cerramientos-costa-calida-s-l-trabajos-3.jpg"><figcaption>Fachada de restaurante acristalada</figcaption></figure>
+    <figure data-src="https://de.cdn-website.com/b7f449114ec54e108d761b485190a299/DESKTOP/jpg/cerramientos-costa-calida-s-l-trabajos-5.jpg"><figcaption>Estancia con paredes de cristal</figcaption></figure>
+    <figure data-src="https://de.cdn-website.com/b7f449114ec54e108d761b485190a299/DESKTOP/jpg/cerramientos-costa-calida-s-l-trabajos-11.jpg"><figcaption>Pasillo acristalado</figcaption></figure>
+    <figure data-src="https://de.cdn-website.com/b7f449114ec54e108d761b485190a299/DESKTOP/jpg/cerramientos-costa-calida-s-l-trabajos-13.jpg"><figcaption>Vidrios a medida</figcaption></figure>
+    <figure data-src="https://de.cdn-website.com/b7f449114ec54e108d761b485190a299/DESKTOP/jpg/cerramientos-costa-calida-s-l-trabajos-15.jpg"><figcaption>Cerramiento de terraza</figcaption></figure>
+    <figure class="w" data-src="https://de.cdn-website.com/b7f449114ec54e108d761b485190a299/DESKTOP/jpg/cerramientos-costa-calida-s-l-trabajos-16.jpg"><figcaption>Terraza de restaurante</figcaption></figure>
+    <figure class="w" data-src="https://de.cdn-website.com/b7f449114ec54e108d761b485190a299/DESKTOP/jpg/cerramientos-costa-calida-s-l-trabajos-2.jpg"><figcaption>Restaurante con cortina de cristal</figcaption></figure>
+  </div>
+</div></section>
+<div class="lb" id="lb"><img alt=""><p></p></div>
+
+<section class="tec" id="servicio"><div class="wrap">
+  <div><span class="lab">Servicio técnico oficial</span><h2>¿Ya tienes cristal<br><em>y algo no va bien?</em></h2>
+    <p style="color:var(--mut);font-size:17px;margin-top:20px">Somos Servicio Técnico Oficial de D’Glass y Solarlux. Atendemos cualquier incidencia de tu instalación, aunque no la hiciéramos nosotros.</p>
+    <ol><li><b>Cuéntanos la incidencia</b><span>Marca, tipo de sistema y una foto si puedes.</span></li><li><b>Diagnóstico</b><span>Un técnico revisa rodamientos, guías, juntas o cerraduras.</span></li><li><b>Reparación con piezas originales</b><span>Recambios oficiales de la marca.</span></li></ol></div>
+  <div class="badge"><h3>Mantenimiento antes del verano</h3><p style="color:var(--mut);margin:0">Revisa tus cortinas antes de la temporada alta: limpieza de guías, ajuste de hojas y revisión de cierres.</p>
+    <div class="bb"><span>D’Glass<small>Oficial</small></span><span>Solarlux<small>Oficial</small></span></div>
+    <a class="btn btn-r" href="#" data-open-bot="Servicio técnico">Pedir servicio técnico</a></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="show">
+    <div class="ph" style="background-image:url('https://de.cdn-website.com/b7f449114ec54e108d761b485190a299/DESKTOP/jpg/cerramientos-costa-calida-s-l-trabajos-14.jpg')"></div>
+    <div class="tx"><span class="lab" style="color:#f3c9b8">Exposición</span><h2>Ven a verlo<br><em>antes de decidir.</em></h2>
+      <p>En nuestra exposición de la Gran Vía de La Manga puedes comprobar la calidad de los materiales, probar cómo se deslizan las hojas y comparar acabados.</p>
+      <p>📍 Calle Gran Vía, 73 · Urbanización Miramar · 30380 La Manga del Mar Menor</p>
+      <a class="btn btn-w" target="_blank" rel="noopener" href="https://maps.google.com/?q=Calle%20Gran%20v%C3%ADa%2073%20Urbanizaci%C3%B3n%20Miramar%2030380%20La%20Manga%20del%20Mar%20Menor">Cómo llegar</a></div>
+  </div>
+  <div class="proc">
+    <div class="p"><b>01</b><h3>Visita y medición</h3><p>Medimos el hueco y vemos orientación, viento y uso.</p></div>
+    <div class="p"><b>02</b><h3>Propuesta</h3><p>Sistema, acabado y presupuesto cerrado, sin compromiso.</p></div>
+    <div class="p"><b>03</b><h3>Fabricación</h3><p>Cristal y perfiles a medida de tu terraza.</p></div>
+    <div class="p"><b>04</b><h3>Instalación</h3><p>Montaje con equipo propio y revisión final.</p></div>
+  </div>
+  <div style="margin-top:60px"><span class="lab">Dónde trabajamos</span>
+    <div class="zones"><span>La Manga del Mar Menor</span><span>Cabo de Palos</span><span>San Javier</span><span>Santiago de la Ribera</span><span>San Pedro del Pinatar</span><span>Los Alcázares</span><span>Cartagena</span><span>Toda la Región de Murcia</span></div></div>
+</div></section>
+
+<section class="ct" id="contacto"><div class="wrap">
+  <div><span class="lab" style="color:#f3c9b8">Contacto</span><h2>Hablemos de<br><em>tu terraza.</em></h2>
+    <div class="d" style="margin-top:24px">☎ <b>968 563 142</b> · 608 487 881 · 609 064 596<br>✉ <b>cerramientoscostacalida@gmail.com</b><br>📍 Gran Vía de La Manga, Km 1 · Urb. Miramar 73</div>
+    <a class="btn btn-w" style="margin-top:24px" href="#" data-open-bot="Quiero un presupuesto">Presupuesto con el asistente</a></div>
+  <form class="form" id="form" onsubmit="return false">
+    <div class="row"><input placeholder="Nombre" required><input placeholder="Teléfono" required></div>
+    <select><option>Cortina de cristal</option><option>Corredera de cristal</option><option>Techo móvil</option><option>Servicio técnico</option><option>Otro</option></select>
+    <input placeholder="Localidad (ej. La Manga, Cabo de Palos)">
+    <textarea rows="3" placeholder="Cuéntanos tu terraza o tu incidencia"></textarea>
+    <button class="btn btn-r" style="width:100%" id="send">Pedir visita sin compromiso</button>
+    <div class="ok" id="ok">Demostración: no se ha enviado nada. En la web real, la solicitud llegaría al correo y al móvil de la empresa.</div>
+  </form>
+</div></section>
+<footer><div class="wrap">Propuesta conceptual de rediseño preparada por <b>Hoijtink Digital</b>. Diseño y textos de presentación propios; sistemas, características, fotos de trabajos, logotipo y datos de contacto tomados de las webs públicas de Cerramientos Costa Cálida S.L. (cerramientoscostacalidasl.com y .es) para que la empresa los valide. Página no indexada.</div></footer>
+<a class="wa" href="tel:968563142" aria-label="Llamar">☎</a>
+
+<script>
+const $=id=>document.getElementById(id);
+const SYS={cortina:{n:'Cortina de cristal',fold:true,plazo:'3–5 sem.'},corredera:{n:'Corredera de cristal',fold:false,plazo:'3–4 sem.'},techo:{n:'Techo móvil',fold:false,plazo:'4–6 sem.',roof:true},combo:{n:'Cortina + techo móvil',fold:true,plazo:'5–7 sem.'}};
+let S='cortina',U='Terraza de vivienda';
+function hojas(){return Math.max(2,Math.round(+$('ml').value/0.7))}
+function draw(){
+  const ml=+$('ml').value,o=+$('op').value/100,s=SYS[S],n=Math.min(hojas(),16),P=$('panels');
+  $('mlv').textContent=String(ml).replace('.',',')+' m';$('opv').textContent=Math.round(o*100)+' %';
+  if(P.children.length!==n){P.innerHTML='';for(let i=0;i<n;i++){const d=document.createElement('div');d.className='pn';P.appendChild(d)}}
+  const w=100/n;
+  [...P.children].forEach((d,i)=>{
+    if(s.roof){d.style.width=w+'%';d.style.left=(i*w)+'%';d.style.transform='scaleY('+(1-o*0.85)+')';d.style.transformOrigin='top';return}
+    d.style.transform='none';
+    if(s.fold){const stack=1.4;const closed=i*w,open=i*stack;d.style.left=(closed+(open-closed)*o)+'%';d.style.width=(w+(stack-w)*o)+'%'}
+    else{d.style.width=w+'%';d.style.left=(i*w-(i%2)*o*w*0.95)+'%';d.style.zIndex=i%2?2:1}
+  });
+  $('cap').textContent=s.roof?(o>0?'Techo abierto '+Math.round(o*100)+' %':'Techo cerrado'):(o>.9?'Totalmente abierto':o>0?'Abierto '+Math.round(o*100)+' %':'Cerrado');
+  $('oH').textContent=hojas();$('oS').textContent=(ml*2.3).toFixed(1).replace('.',',')+' m²';$('oP').textContent=s.plazo;
+}
+function pick(box,attr,cb){$(box).onclick=e=>{const b=e.target.closest('button');if(!b)return;$(box).querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cb(b.dataset[attr]);draw()}}
+pick('sys','s',v=>{S=v;$('panels').innerHTML=''});pick('uso','u',v=>U=v);
+$('ml').oninput=draw;$('op').oninput=draw;draw();
+document.querySelectorAll('[data-sys]').forEach(a=>a.addEventListener('click',()=>{const b=document.querySelector('#sys [data-s="'+a.dataset.sys+'"]');b&&b.click()}));
+$('toBot').onclick=e=>{e.preventDefault();window.SIM={sistema:SYS[S].n,uso:U,ml:$('ml').value};HDBot.open();setTimeout(()=>HDBot.send('Quiero un presupuesto'),700)};
+document.querySelectorAll('#gal figure').forEach(f=>{f.style.backgroundImage="url('"+f.dataset.src+"')";f.onclick=()=>{const lb=$('lb');lb.querySelector('img').src=f.dataset.src;lb.querySelector('p').textContent=f.textContent;lb.classList.add('on')}});
+$('lb').onclick=()=>$('lb').classList.remove('on');
+$('send').onclick=()=>{$('ok').style.display='block'};
+</script>
+<script>
+window.BOT_CONFIG={
+ brand:'Cerramientos Costa Cálida',botName:'Asistente Costa Cálida',avatar:'CC',subtitle:'Presupuestos y servicio técnico',
+ accent:'#8e1b1f',accentText:'#fff',headText:'#fff',quickText:'#8e1b1f',headBg:'#1d1a19',font:'Manrope,system-ui,sans-serif',launchLabel:'¿Cerramos tu terraza?',
+ greeting:['¡Hola! Soy el asistente de Cerramientos Costa Cálida.','Te ayudo a pedir una visita para cerrar tu terraza o a gestionar una reparación de tu cristal. ¿Qué necesitas?'],
+ quick:['Quiero un presupuesto','Servicio técnico','¿Dónde está la exposición?','¿Qué sistema me conviene?'],
+ quickMap:{'Quiero un presupuesto':'presu','Servicio técnico':'tec','¿Dónde está la exposición?':'expo','¿Qué sistema me conviene?':'cual'},
+ intents:[
+  {id:'presu',k:['presupuesto','precio','cuanto','cuesta','cerrar','terraza','cortina','corredera','techo','visita'],flow:'presu'},
+  {id:'tec',k:['servicio tecnico','averia','reparar','reparacion','roto','no cierra','rueda','dglass','d glass','solarlux','mantenimiento'],flow:'tec'},
+  {id:'expo',k:['exposicion','donde','direccion','visitar','tienda','gran via'],a:['Nuestra exposición está en la Gran Vía de La Manga, Km 1 (Urb. Miramar 73, 30380).','Llámanos al 968 563 142 antes de venir y te atiende un técnico.']},
+  {id:'cual',k:['que sistema','conviene','diferencia','cual','mejor'],a:['Depende del uso:','• <b>Cortina de cristal</b>: terraza que quieres abrir del todo y recoger las hojas en un lateral.<br>• <b>Corredera</b>: grandes paños, uso diario sencillo, ideal junto a la piscina.<br>• <b>Techo móvil</b>: si quieres cubrir y ventilar.','En la visita te recomendamos el que encaja con tu viento y orientación.'],quick:['Quiero un presupuesto']},
+  {id:'zona',k:['zona','trabajais','cabo de palos','san javier','cartagena','murcia','alcazares'],a:'Trabajamos en La Manga, Cabo de Palos, San Javier, Santiago de la Ribera, Los Alcázares, Cartagena y toda la Región de Murcia.',quick:['Quiero un presupuesto']},
+  {id:'contacto',k:['telefono','email','contacto','llamar'],a:['☎ 968 563 142 · 608 487 881 · 609 064 596','✉ cerramientoscostacalida@gmail.com']},
+  {id:'gracias',k:['gracias','perfecto','genial'],a:'¡A ti! Aquí estamos para lo que necesites.'}],
+ flows:{
+  presu:{intro:'Perfecto. Unas preguntas rápidas y un técnico te llama para medir.',steps:[
+   {field:'sis',q:'¿Qué sistema te interesa?',options:['Cortina de cristal','Corredera de cristal','Techo móvil','Aún no lo sé']},
+   {field:'uso',q:'¿Para qué espacio es?',options:['Terraza de vivienda','Ático','Porche / piscina','Restaurante o local']},
+   {field:'ml',q:'¿Cuántos metros de frente tiene, más o menos? (ej. 6)'},
+   {field:'zona',q:'¿En qué zona está? (ej. La Manga, Km 8)'},
+   {field:'cuando',q:'¿Para cuándo lo quieres?',options:['Lo antes posible','Antes del verano','Solo estoy mirando']},
+   {field:'nombre',q:'¿Cómo te llamas?'},
+   {field:'tel',q:'¿Un teléfono para que el técnico te llame?',validate:t=>t.replace(/\D/g,'').length<9?'Necesito 9 dígitos para que te podamos llamar.':null}],
+   done:d=>{const sim=window.SIM||{};const hot=/antes posible|verano/i.test(d.cuando)||/Restaurante/.test(d.uso);return{msgs:[`Gracias, ${d.nombre.split(' ')[0]}. Un técnico de Costa Cálida te llamará para medir y darte presupuesto cerrado sin compromiso.`,'Si quieres, también puedes pasar por la exposición de la Gran Vía.'],card:{title:hot?'🔥 Lead caliente: visita de medición':'Nueva solicitud de visita',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Sistema',d.sis],['Espacio',d.uso],['Frente',(parseFloat(String(d.ml).replace(',','.'))||'—')+' m'],['Zona',d.zona],['Plazo',d.cuando],['Del simulador',sim.sistema?sim.sistema+' · '+sim.ml+' m':'—']],note:'Demostración: no se ha enviado nada. En producción llegaría al móvil del técnico con prioridad según urgencia.'}}}},
+  tec:{intro:'Vamos a registrar la incidencia.',steps:[
+   {field:'marca',q:'¿De qué marca es tu instalación?',options:['D’Glass','Solarlux','Otra / no lo sé']},
+   {field:'fallo',q:'¿Qué le pasa?',options:['No desliza bien','No cierra / cerradura','Cristal roto','Entra agua o aire','Mantenimiento']},
+   {field:'zona',q:'¿Dónde está la instalación?'},
+   {field:'nombre',q:'¿Tu nombre?'},
+   {field:'tel',q:'¿Teléfono de contacto?',validate:t=>t.replace(/\D/g,'').length<9?'Necesito 9 dígitos.':null}],
+   done:d=>({msgs:[`Anotado, ${d.nombre.split(' ')[0]}. Como Servicio Técnico Oficial, te llamaremos para darte cita.`],card:{title:/roto|agua/i.test(d.fallo)?'🔥 Incidencia urgente':'Incidencia de servicio técnico',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Marca',d.marca],['Problema',d.fallo],['Ubicación',d.zona]],note:'Demostración: no se ha enviado nada.'}})}},
+ fallback:['No te he entendido del todo.','Puedo ayudarte con un presupuesto, con el servicio técnico o indicarte dónde está la exposición.'],
+ fallbackQuick:['Quiero un presupuesto','Servicio técnico']};
+</script>
+<script src="../assets/chatbot.js"></script>
+</body>
+</html>
