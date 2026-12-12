@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta de rediseño · Toldos Frutos (demo)</title>
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>
+:root{--nv:#0b2f7a;--bl:#1c4fc4;--bl2:#2f6bff;--ink:#0d1526;--st:#f2f4f8;--line:#dfe4ee;--mut:#5d6779;--y:#ffc21a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.6 "IBM Plex Sans",system-ui,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}
+.concept{background:var(--ink);color:#c9d2e3;font-size:12.5px;text-align:center;padding:7px 12px}.concept b{color:#fff}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.top{background:var(--nv);color:#dbe4ff;font-size:13.5px}.top .wrap{display:flex;gap:24px;height:38px;align-items:center}.top span:last-child{margin-left:auto}
+header{background:#fff;position:sticky;top:0;z-index:40;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;height:78px;gap:28px}
+.logo img{height:44px}.logo-f{display:none;font:900 24px Archivo;color:var(--nv)}
+nav{margin-left:auto;display:flex;gap:24px;font-weight:600;font-size:14.5px}nav a:hover{color:var(--bl)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;padding:15px 22px;font:800 14.5px Archivo;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;transition:.2s}
+.btn-b{background:var(--bl);color:#fff}.btn-b:hover{background:var(--nv)}
+.btn-y{background:var(--y);color:var(--ink)}.btn-y:hover{background:#fff}
+.btn-o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}.btn-o:hover{background:#fff;color:var(--ink)}
+.hero{position:relative;color:#fff;background:var(--nv) center/cover no-repeat;min-height:660px;display:flex;align-items:flex-end}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,22,60,.95) 0%,rgba(8,22,60,.75) 45%,rgba(8,22,60,.15) 100%)}
+.hero .wrap{position:relative;width:100%;padding:110px 28px 70px}
+.tag{display:inline-block;background:var(--y);color:var(--ink);font:800 12px Archivo;letter-spacing:.18em;text-transform:uppercase;padding:7px 12px}
+.hero h1{font:900 clamp(44px,6.6vw,96px)/.92 Archivo;letter-spacing:-.04em;text-transform:uppercase;margin:20px 0 22px;max-width:900px}
+.hero h1 span{color:var(--y)}
+.hero p{font-size:19.5px;color:#d6def2;max-width:600px;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{background:var(--ink);color:#fff}.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts div{padding:30px 24px;border-right:1px solid #263148}.facts div:last-child{border-right:0}
+.facts b{display:block;font:900 44px/1 Archivo;color:var(--y);letter-spacing:-.02em}.facts span{color:#aab4c8;font-size:14.5px}
+section{padding:96px 0}
+.lab{font:800 12.5px Archivo;letter-spacing:.22em;text-transform:uppercase;color:var(--bl)}
+h2{font:900 clamp(34px,4.6vw,62px)/.95 Archivo;letter-spacing:-.035em;text-transform:uppercase;margin:12px 0 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}.sh p{max-width:440px;margin:0;color:var(--mut)}
+.prods{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pc{background:var(--st);display:flex;flex-direction:column;transition:.25s}
+.pc:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(11,47,122,.45)}
+.pc .ph{height:230px;background:#cfd6e4 center/cover no-repeat;position:relative}
+.pc .ph i{position:absolute;left:14px;bottom:14px;background:var(--y);font:800 12px Archivo;padding:6px 10px;font-style:normal;letter-spacing:.08em}
+.pc .tx{padding:24px 24px 26px;flex:1;display:flex;flex-direction:column}
+.pc h3{font:800 22px Archivo;margin:0 0 8px;text-transform:uppercase;letter-spacing:-.01em}
+.pc p{margin:0 0 16px;color:var(--mut);font-size:15px;flex:1}
+.pc a{font:800 13px Archivo;letter-spacing:.1em;text-transform:uppercase;color:var(--bl)}
+.seg{background:var(--st)}
+.segs{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line);border:2px solid var(--line)}
+.sg{background:#fff;padding:34px}.sg .n{font:900 48px/1 Archivo;color:#d4dbea}
+.sg h3{font:800 22px Archivo;text-transform:uppercase;margin:14px 0 8px}.sg p{margin:0;color:var(--mut);font-size:15px}
+.sg ul{margin:14px 0 0;padding-left:18px;color:#36405a;font-size:14.5px}
+.calc{background:var(--nv);color:#fff}
+.calc .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:start}
+.calc h2{color:#fff}.calc .intro{color:#c9d5f2;font-size:18px;margin:20px 0}
+.calc .lab{color:var(--y)}
+.cbox{background:#0a2563;border:1px solid #1f3d86;padding:30px}
+.cbox label{font:800 12px Archivo;letter-spacing:.16em;text-transform:uppercase;color:#93a6d6;display:block}
+.opts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:10px 0 22px}
+.opts.three{grid-template-columns:repeat(3,1fr)}
+.opts button{background:transparent;border:1.5px solid #2a4a96;color:#fff;padding:12px 13px;font:700 14px "IBM Plex Sans";cursor:pointer;text-align:left}
+.opts button.on{border-color:var(--y);background:rgba(255,194,26,.12);color:var(--y)}
+input[type=range]{width:100%;accent-color:var(--y);margin:10px 0 22px}
+.val{float:right;color:#fff;letter-spacing:0;text-transform:none;font-size:14px}
+.res{border-top:1px solid #2a4a96;padding-top:20px}
+.res b{display:block;font:900 44px/1 Archivo;color:var(--y);letter-spacing:-.02em;margin-top:6px}
+.res small{display:block;color:#93a6d6;font-size:12.5px;margin-top:10px}
+.lead{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;margin-top:18px}
+.lead input{background:#071c4d;border:1px solid #2a4a96;color:#fff;padding:13px;font:500 15px "IBM Plex Sans"}
+.ok{display:none;background:#123d2a;color:#c8f0db;padding:12px 14px;margin-top:12px;font-size:14px}
+.fab .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+.fab .ph{min-height:460px;background:#cfd6e4 center/cover no-repeat;position:relative}
+.fab .ph b{position:absolute;right:-1px;bottom:-1px;background:var(--y);font:900 46px/1 Archivo;padding:20px 24px}
+.fab .ph b small{display:block;font:800 12px Archivo;letter-spacing:.14em;text-transform:uppercase;margin-top:6px}
+.fab p{color:var(--mut);font-size:17px}
+.chk{list-style:none;padding:0;margin:22px 0 0}.chk li{padding:12px 0 12px 32px;border-top:1px solid var(--line);position:relative;font-weight:600}
+.chk li:before{content:"✓";position:absolute;left:0;color:var(--bl);font-weight:900}
+.shop{background:var(--st)}
+.items{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.it{background:#fff;border:1px solid var(--line)}.it .ph{height:200px;background:#fff center/contain no-repeat}
+.it .tx{padding:18px}.it h4{margin:0 0 8px;font:700 15.5px "IBM Plex Sans"}.it s{color:var(--mut);margin-right:6px}.it b{color:var(--bl);font-size:18px}
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.p{border-top:4px solid var(--bl);padding-top:20px}.p b{font:900 38px Archivo;color:var(--bl)}.p h3{font:800 18px Archivo;text-transform:uppercase;margin:6px 0}.p p{margin:0;color:var(--mut);font-size:15px}
+.ct{background:var(--bl);color:#fff}.ct .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+.ct h2{color:#fff}.ct .d{font-size:17px;line-height:2;color:#e2e9ff}.ct .d b{color:#fff}
+.hours{background:rgba(0,0,0,.15);padding:26px}.hours h4{margin:0 0 10px;font:800 14px Archivo;letter-spacing:.14em;text-transform:uppercase;color:var(--y)}
+footer{background:var(--ink);color:#8a94a8;font-size:13px;padding:28px 0}footer b{color:#d5dbe7}
+@media(max-width:900px){nav{display:none}.facts .wrap,.prods,.segs,.items,.proc{grid-template-columns:1fr 1fr}.calc .wrap,.fab .wrap,.ct .wrap{grid-template-columns:1fr}.lead{grid-template-columns:1fr}.top span:nth-child(3){display:none}.hero{min-height:560px}}
+</style>
+</head>
+<body>
+<div class="concept"><b>Propuesta conceptual</b> de rediseño para Toldos Frutos · Demo privada preparada por Hoijtink Digital, no es la web oficial.</div>
+<div class="top"><div class="wrap"><span>✉ toldosfrutos@toldosfrutos.es</span><span>☎ 968 880 122 · 664 622 895</span><span>San Ginés (Murcia) · salida 6 de la MU-30</span><span>L–J 8:30–14:00 y 15:30–19:15 · V 8:30–14:00</span></div></div>
+<header><div class="wrap">
+  <a class="logo" href="#"><img src="https://toldosfrutos.com/wp-content/uploads/2024/05/LOGO-FINAL-TF.png" alt="Toldos Frutos" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="logo-f">TF · Toldos Frutos</span></a>
+  <nav><a href="#lonas">Lonas para camión</a><a href="#presupuesto">Presupuesto</a><a href="#taller">Taller</a><a href="#tienda">Tienda</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn btn-b" href="#presupuesto">Presupuesto en 1 min</a>
+</div></header>
+
+<section class="hero" style="padding:0;background-image:url('https://toldosfrutos.com/wp-content/uploads/2024/11/DSC_2896-scaled.jpg')"><div class="wrap">
+  <span class="tag">Desde 1970 · San Ginés, Murcia</span>
+  <h1>Tu camión, <span>con la lona</span> a medida.</h1>
+  <p>Fabricamos y reparamos cortinas tautliner, lonas de apertura lateral, arquilladas y separadores térmicos para transportistas y flotas de toda España. Y si es urgente, lo resolvemos rápido.</p>
+  <div class="cta"><a class="btn btn-y" href="#presupuesto">Calcular mi presupuesto</a><a class="btn btn-o" href="tel:968880122">Urgencia: 968 880 122</a></div>
+</div></section>
+
+<div class="facts"><div class="wrap">
+  <div><b>+50</b><span>años fabricando lonas</span></div>
+  <div><b>11.000 m²</b><span>de instalaciones en San Ginés</span></div>
+  <div><b>100 %</b><span>confección manual con soldadura por alta frecuencia</span></div>
+  <div><b>Toda España</b><span>de particulares a grandes flotas</span></div>
+</div></div>
+
+<section id="lonas"><div class="wrap">
+  <div class="sh"><div><span class="lab">Fabricación a medida</span><h2>Lonas que aguantan<br>la carretera.</h2></div><p>Cada lona se confecciona para tu caja y tu uso, en PVC de 650 o 900 g/m² y con refuerzos en los puntos de apoyo.</p></div>
+  <div class="prods">
+    <div class="pc"><div class="ph" style="background-image:url('https://toldosfrutos.com/wp-content/uploads/2024/11/DSC_0146-scaled.jpg')"><i>900 g/m²</i></div><div class="tx"><h3>Cortinas tautliner</h3><p>Lonas de PVC de 900 g/m², confeccionadas a medida para tu vehículo con refuerzos según norma. También con cintas XL.</p><a href="#presupuesto" data-t="tautliner">Presupuestar →</a></div></div>
+    <div class="pc"><div class="ph" style="background-image:url('https://toldosfrutos.com/wp-content/uploads/2024/04/Copia-de-TF-533-scaled.jpg')"><i>650 g/m²</i></div><div class="tx"><h3>Cortinas semitautliner</h3><p>Lonas de PVC de 650 g/m², confeccionadas a medida para tu vehículo.</p><a href="#presupuesto" data-t="semi">Presupuestar →</a></div></div>
+    <div class="pc"><div class="ph" style="background-image:url('https://toldosfrutos.com/wp-content/uploads/2024/04/Copia-de-IMG_20230906_154544-scaled.jpg')"><i>Reforzadas</i></div><div class="tx"><h3>Arquilladas correderas</h3><p>Lonas de PVC de 650 g/m² reforzadas para bañeras y volquetes. Reparamos también los sistemas correderos.</p><a href="#presupuesto" data-t="arquillada">Presupuestar →</a></div></div>
+    <div class="pc"><div class="ph" style="background-image:url('https://toldosfrutos.com/wp-content/uploads/2024/04/Copia-de-DSC_0656-scaled.jpg')"><i>650 / 900 g/m²</i></div><div class="tx"><h3>Apertura lateral</h3><p>Lonas de PVC de 650 o 900 g/m², con refuerzos en todos los apoyos de la caja.</p><a href="#presupuesto" data-t="lateral">Presupuestar →</a></div></div>
+    <div class="pc"><div class="ph" style="background-image:url('https://toldosfrutos.com/wp-content/uploads/2024/04/Copia-de-DSC_0073-2-scaled.jpg')"><i>Frío</i></div><div class="tx"><h3>Separadores térmicos</h3><p>Separadores a medida para dividir la carga bitemperatura y garantizar la separación del frío. Rotulables y en varios colores.</p><a href="#presupuesto" data-t="separador">Presupuestar →</a></div></div>
+    <div class="pc"><div class="ph" style="background-image:url('https://toldosfrutos.com/wp-content/uploads/2024/04/Copia-de-IMG_20231220_132855-scaled.jpg')"><i>Piscinas</i></div><div class="tx"><h3>Cubiertas de invierno</h3><p>Cubiertas a medida para piscinas, con perímetro reforzado, tensores elásticos regulables y rejillas de desagüe.</p><a href="#presupuesto" data-t="piscina">Presupuestar →</a></div></div>
+  </div>
+</div></section>
+
+<section class="seg"><div class="wrap">
+  <div class="sh"><div><span class="lab">Para quién trabajamos</span><h2>Del autónomo<br>a la gran flota.</h2></div><p>El mismo taller atiende al transportista que necesita la lona mañana y a la empresa que renueva toda su flota.</p></div>
+  <div class="segs">
+    <div class="sg"><span class="n">01</span><h3>Transportistas</h3><p>Lona nueva o reparación sin perder días de trabajo.</p><ul><li>Reparación de rajas y enganches</li><li>Cortina completa a medida</li><li>Sistemas de amarre</li></ul></div>
+    <div class="sg"><span class="n">02</span><h3>Flotas y carroceros</h3><p>Series de lonas con las mismas medidas y la imagen de tu empresa.</p><ul><li>Fabricación por lotes</li><li>Separadores bitemperatura rotulados</li><li>Envíos a toda España</li></ul></div>
+    <div class="sg"><span class="n">03</span><h3>Particulares</h3><p>Lonas para casa, campo y piscina, hechas a medida.</p><ul><li>Cubiertas de invierno para piscinas</li><li>Velas tensadas</li><li>Lonas para remolques y fruteras</li></ul></div>
+  </div>
+</div></section>
+
+<section class="calc" id="presupuesto"><div class="wrap">
+  <div><span class="lab">Presupuestador</span><h2>¿Cuánto cuesta<br>tu lona?</h2>
+    <p class="intro">Elige el trabajo, las medidas y el material, y mira al momento un rango orientativo. Deja tu teléfono y el taller te llama con el precio cerrado.</p>
+    <p style="color:#93a6d6;font-size:14px">Para Toldos Frutos: cada consulta llega como un contacto con el trabajo, las medidas, el material y la urgencia, sin pagar a portales.</p></div>
+  <div class="cbox">
+    <label>Trabajo</label>
+    <div class="opts" id="tipo"><button class="on" data-t="tautliner">Cortina tautliner</button><button data-t="semi">Semitautliner</button><button data-t="lateral">Apertura lateral</button><button data-t="arquillada">Arquillada corredera</button><button data-t="separador">Separador térmico</button><button data-t="piscina">Cubierta de piscina</button></div>
+    <label><span id="mlab">Largo de la caja</span> <span class="val" id="mv">13,6 m</span></label>
+    <input type="range" id="m" min="3" max="14" step="0.1" value="13.6">
+    <label>Material</label>
+    <div class="opts three" id="cal"><button data-c="0.9">PVC 650 g/m²</button><button class="on" data-c="1">PVC 900 g/m²</button><button data-c="1.15">900 g/m² + rotulado</button></div>
+    <label>¿Es una reparación?</label>
+    <div class="opts" id="rep"><button class="on" data-r="0">No, lona nueva</button><button data-r="1">Sí, reparación</button></div>
+    <div class="res"><span style="font:800 12px Archivo;letter-spacing:.16em;text-transform:uppercase;color:#93a6d6">Rango orientativo</span><b id="out">—</b>
+      <small>Rangos de ejemplo para esta demo, configurables con los precios reales de Toldos Frutos. No es un presupuesto.</small></div>
+    <form class="lead" id="lead" onsubmit="return false"><input placeholder="Tu nombre" required><input placeholder="Teléfono" required><button class="btn btn-y" id="send">Quiero el precio</button></form>
+    <div class="ok" id="ok">Demostración: no se ha enviado nada. En la web real, el contacto llegaría al taller con todos los datos de la consulta.</div>
+  </div>
+</div></section>
+
+<section class="fab" id="taller"><div class="wrap">
+  <div class="ph" style="background-image:url('https://toldosfrutos.com/wp-content/uploads/2024/04/Copia-de-DSC_0659-1536x1024.jpg')"><b>1970<small>Desde La Alberca</small></b></div>
+  <div><span class="lab">Nuestro taller</span><h2>Más de 50 años<br>cosiendo lonas.</h2>
+    <p>Toldos Frutos empezó hace más de 50 años en La Alberca, en casa de sus fundadores. Después pasó a un taller en el Polígono Oeste y, a principios de los 90, a las instalaciones actuales de San Ginés: casi 11.000 m² junto a la salida 6 de la MU-30.</p>
+    <p>Todo se confecciona a mano, con soldadura por alta frecuencia, por calor o encolado térmico.</p>
+    <ul class="chk"><li>Servicio rápido para imprevistos y urgencias</li><li>Lonas en PVC y otros tejidos</li><li>De particulares a las grandes empresas de la Región</li></ul></div>
+</div></section>
+
+<section class="shop" id="tienda"><div class="wrap">
+  <div class="sh"><div><span class="lab">Tienda online</span><h2>Accesorios<br>con envío.</h2></div><p>Amarres, tacos para cubiertas de piscina y velas tensadas, desde su tienda online actual.</p></div>
+  <div class="items">
+    <div class="it"><div class="ph" style="background-image:url('https://toldosfrutos.com/wp-content/uploads/2025/08/CTC-7500-WEB-800x700-1-450x450.png')"></div><div class="tx"><h4>Conjunto de amarre 50 mm / 9 m con gancho cerrado</h4><s>22,00 €</s><b>18,00 €</b></div></div>
+    <div class="it"><div class="ph" style="background-image:url('https://toldosfrutos.com/wp-content/uploads/2025/09/DSC_7532-450x450.jpg');background-size:cover"></div><div class="tx"><h4>Conjunto taco de latón + tornillo inox para piscina</h4><s>4,90 €</s><b>3,10 €</b></div></div>
+    <div class="it"><div class="ph" style="background-image:url('https://toldosfrutos.com/wp-content/uploads/2025/08/vela-para-sombra-550x550-square-450x450.jpg');background-size:cover"></div><div class="tx"><h4>Velas tensadas cuadradas</h4><b>100 – 280 €</b></div></div>
+    <div class="it"><div class="ph" style="background-image:url('https://toldosfrutos.com/wp-content/uploads/2024/11/DSC_3009-450x450.jpg');background-size:cover"></div><div class="tx"><h4>Cortinas tautliner con cintas XL</h4><b>A medida</b></div></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sh"><div><span class="lab">Cómo trabajamos</span><h2>De la medida<br>a la carretera.</h2></div></div>
+  <div class="proc">
+    <div class="p"><b>01</b><h3>Consulta</h3><p>Por teléfono, con el presupuestador o en el taller.</p></div>
+    <div class="p"><b>02</b><h3>Medición</h3><p>Medimos la caja o trabajamos con tus medidas.</p></div>
+    <div class="p"><b>03</b><h3>Confección</h3><p>A mano, con soldadura de alta frecuencia.</p></div>
+    <div class="p"><b>04</b><h3>Montaje o envío</h3><p>En el taller de San Ginés o a toda España.</p></div>
+  </div>
+</div></section>
+
+<section class="ct" id="contacto"><div class="wrap">
+  <div><span class="lab" style="color:var(--y)">Contacto</span><h2>¿Lona rota?<br>Llámanos hoy.</h2>
+    <div class="d" style="margin-top:22px">☎ <b>968 880 122</b> · 664 622 895<br>✉ <b>toldosfrutos@toldosfrutos.es</b><br>📍 C. Escultor Francisco Salzillo, 27-4 · 30169 San Ginés, Murcia</div>
+    <div class="cta" style="margin-top:22px"><a class="btn btn-y" href="#" data-open-bot="Quiero un presupuesto">Presupuesto con el asistente</a><a class="btn btn-o" target="_blank" rel="noopener" href="https://goo.gl/maps/dv359gSWnWm">Cómo llegar</a></div></div>
+  <div class="hours"><h4>Horario del taller</h4><p style="margin:0;font-size:17px">Lunes a jueves: 8:30–14:00 y 15:30–19:15<br>Viernes: 8:30–14:00</p><p style="margin:14px 0 0;color:#dbe4ff;font-size:14.5px">Junto a la salida 6 de la autovía MU-30. Entrada fácil para camiones.</p></div>
+</div></section>
+<footer><div class="wrap">Propuesta conceptual de rediseño preparada por <b>Hoijtink Digital</b>. Diseño y textos de presentación propios; productos, historia, fotos, logotipo y datos de contacto tomados de la web pública de Toldos Frutos (toldosfrutos.com) para que la empresa los valide. Página no indexada.</div></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+// Rangos de ejemplo (€/m de caja o €/m² en piscina); configurables por la empresa
+const R={tautliner:[95,140,'m','Largo de la caja',13.6,3,14],semi:[80,120,'m','Largo de la caja',13.6,3,14],lateral:[70,110,'m','Largo de la caja',8,3,14],arquillada:[60,95,'m','Largo de la bañera',8,3,12],separador:[350,600,'u','Ancho del separador',2.5,2,2.7],piscina:[9,15,'m2','Superficie de la piscina',32,10,120]};
+const N={tautliner:'Cortina tautliner',semi:'Semitautliner',lateral:'Apertura lateral',arquillada:'Arquillada corredera',separador:'Separador térmico',piscina:'Cubierta de piscina'};
+let T='tautliner',C=1,REP=0;
+const r100=n=>Math.round(n/10)*10;
+function rango(){const r=R[T],m=+$('m').value;let lo,hi;
+ if(r[2]==='m'){lo=r[0]*m*2*C;hi=r[1]*m*2*C}else if(r[2]==='u'){lo=r[0]*C;hi=r[1]*C}else{lo=r[0]*m*C;hi=r[1]*m*C}
+ if(REP){lo*=.18;hi*=.35}return [r100(lo),r100(hi)]}
+function calc(){const r=R[T],m=+$('m').value;$('mlab').textContent=r[3];$('mv').textContent=String(m).replace('.',',')+(r[2]==='m2'?' m²':' m');
+ const [lo,hi]=rango();$('out').textContent=lo.toLocaleString('es-ES')+' – '+hi.toLocaleString('es-ES')+' €'}
+function setT(t){T=t;const r=R[t],s=$('m');s.min=r[5];s.max=r[6];s.step=r[2]==='m2'?1:0.1;s.value=r[4];$('tipo').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));calc()}
+$('tipo').onclick=e=>{const b=e.target.closest('button');b&&setT(b.dataset.t)};
+$('cal').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('cal').querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');C=+b.dataset.c;calc()};
+$('rep').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('rep').querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');REP=+b.dataset.r;calc()};
+$('m').oninput=calc;calc();
+document.querySelectorAll('.pc a[data-t]').forEach(a=>a.addEventListener('click',()=>setT(a.dataset.t)));
+$('send').onclick=()=>{if($('lead').checkValidity())$('ok').style.display='block';else $('lead').reportValidity()};
+function est(tipo,med){const k=Object.keys(N).find(k=>N[k]===tipo)||'tautliner';const keep=[T,$('m').value];T=k;$('m').value=parseFloat(String(med).replace(',','.'))||R[k][4];const [lo,hi]=rango();T=keep[0];$('m').value=keep[1];return lo.toLocaleString('es-ES')+' – '+hi.toLocaleString('es-ES')+' €'}
+</script>
+<script>
+window.BOT_CONFIG={
+ brand:'Toldos Frutos',botName:'Asistente Toldos Frutos',avatar:'TF',subtitle:'Lonas a medida y reparaciones',
+ accent:'#1c4fc4',accentText:'#fff',headText:'#fff',quickText:'#1c4fc4',headBg:'#0b2f7a',font:'"IBM Plex Sans",system-ui,sans-serif',launchLabel:'¿Lona rota?',
+ greeting:['¡Hola! Soy el asistente de Toldos Frutos.','Te ayudo a pedir presupuesto de una lona nueva o de una reparación. ¿Qué necesitas?'],
+ quick:['Quiero un presupuesto','Tengo una lona rota','¿Dónde estáis?','¿Hacéis envíos?'],
+ quickMap:{'Quiero un presupuesto':'presu','Tengo una lona rota':'presu','¿Dónde estáis?':'donde','¿Hacéis envíos?':'envio'},
+ intents:[
+  {id:'presu',k:['presupuesto','precio','cuanto','lona','tautliner','cortina','arquillada','separador','piscina','rota','reparar','reparacion'],flow:'presu'},
+  {id:'donde',k:['donde','direccion','taller','llegar','horario','abierto'],a:['📍 C. Escultor Francisco Salzillo, 27-4 · San Ginés (Murcia), junto a la salida 6 de la MU-30.','🕗 Lunes a jueves 8:30–14:00 y 15:30–19:15 · viernes 8:30–14:00.']},
+  {id:'envio',k:['envio','envios','toda españa','mandar','peninsula'],a:['Sí: trabajamos para clientes de toda España, y los accesorios de la tienda online se envían a domicilio.'],quick:['Quiero un presupuesto']},
+  {id:'contacto',k:['telefono','email','llamar','contacto'],a:['☎ 968 880 122 · 664 622 895','✉ toldosfrutos@toldosfrutos.es']},
+  {id:'gracias',k:['gracias','perfecto','genial'],a:'¡A ti! Buen viaje.'}],
+ flows:{presu:{intro:'Vamos allá, son unas preguntas rápidas.',steps:[
+   {field:'tipo',q:'¿Qué necesitas?',options:['Cortina tautliner','Semitautliner','Apertura lateral','Arquillada corredera','Separador térmico','Cubierta de piscina']},
+   {field:'rep',q:'¿Es una lona nueva o una reparación?',options:['Lona nueva','Reparación']},
+   {field:'med',q:'¿Medida aproximada? (largo de la caja en metros, o m² si es una piscina)'},
+   {field:'urg',q:'¿Para cuándo la necesitas?',options:['Es urgente','Esta semana','Sin prisa']},
+   {field:'nombre',q:'¿Tu nombre o el de tu empresa?'},
+   {field:'tel',q:'¿Un teléfono para llamarte con el precio?',validate:t=>t.replace(/\D/g,'').length<9?'Necesito 9 dígitos para que el taller te llame.':null}],
+   done:d=>{const hot=/urgente/i.test(d.urg);const e=d.rep==='Reparación'?'según daño':est(d.tipo,d.med);return{msgs:[`Gracias, ${d.nombre.split(' ')[0]}. ${d.rep==='Reparación'?'Para una reparación, el taller necesita ver la lona o una foto.':'El rango orientativo es <b>'+e+'</b>.'}`,'El taller te llamará con el precio cerrado.'],card:{title:hot?'🔥 Lead caliente: urgencia':'Nueva consulta de lona',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Trabajo',d.tipo],['Tipo',d.rep],['Medida',d.med],['Urgencia',d.urg],['Rango visto',e]],note:'Demostración: no se ha enviado nada. En producción llegaría al móvil del taller, con prioridad si es urgente.'}}}}},
+ fallback:['No te he entendido del todo.','Puedo darte un presupuesto orientativo o decirte dónde está el taller.'],
+ fallbackQuick:['Quiero un presupuesto','¿Dónde estáis?']};
+</script>
+<script src="../assets/chatbot.js"></script>
+</body>
+</html>
