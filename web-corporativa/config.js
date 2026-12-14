@@ -2,13 +2,13 @@
    Los campos vacíos ("") no se muestran en la web. Rellénalos cuando estén confirmados. */
 window.HD_CONFIG = {
   marca: "Hoijtink Digital",
-  logo: "assets/logo.svg",          // sustituir por el logotipo oficial (SVG o PNG transparente)
+  logo: "assets/logo.png",          // logotipo oficial (IMG_0255.png del repo, recortado)
   email: "hoijtinkjr@gmail.com",    // correo de contacto visible
-  telefono: "",                     // p. ej. "600 000 000"
+  telefono: "+34 644 76 52 17",
   whatsapp: "",                     // solo dígitos con prefijo, p. ej. "34600000000"
   ciudad: "",
   razonSocial: "",                  // titular para el aviso legal
-  nif: "",
+  nif: "23877593M",
   direccion: "",
   linkedin: "",                     // URL completa
   urlSitio: "https://markhoijtink14-web.github.io/propuestas-hoijtink/web-corporativa/",
