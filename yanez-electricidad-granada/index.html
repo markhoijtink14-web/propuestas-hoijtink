@@ -77,4 +77,11 @@ done:(d)=>({msgs:[(/quemado/i.test(d.pb)?'⚠️ Si hay olor a quemado o chispas
 otra:{intro:'Cuéntame un poco.',steps:[{field:'tipo',q:'¿Qué tipo de trabajo?',options:['Instalación eléctrica','Telecomunicaciones','Automatismos','Energías renovables']},{field:'para',q:'¿Para qué espacio?',options:['Vivienda','Negocio','Industria']},{field:'nombre',q:'¿Tu nombre?'},{field:'tel',q:'¿Teléfono de contacto?',validate:(t)=>t.replace(/\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],
 done:(d)=>({msgs:['Gracias, '+d.nombre.split(' ')[0]+'. Te llamaremos para concretar.'],card:{title:'Nueva solicitud',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Trabajo',d.tipo],['Espacio',d.para]],note:'Demostración: no se ha enviado nada.'}})}},
 fallback:['No te he entendido del todo. 🤔','Puedo calcular tu cargador, registrar una urgencia o tomar nota de otra instalación.'],fallbackQuick:['Quiero instalar un cargador','Tengo una urgencia eléctrica']};
-</script><script src="../assets/chatbot.js"></script></body></html>
+</script><!-- HD-ENVIO --><script>
+(function(){const EP='https://formsubmit.co/ajax/hoijtinkjr@gmail.com';const EMP='Yáñez Electricidad';const C=window.BOT_CONFIG;if(!C||!C.flows)return;
+C.demoNote='⚠️ <b>Demostración</b> preparada por Hoijtink Digital. No es un canal oficial de '+EMP+'. Si completas una solicitud, tus datos se envían a Hoijtink Digital solo para mostrar cómo funcionaría; no llegan a '+EMP+'.';
+for(const k in C.flows){const o=C.flows[k].done;C.flows[k].done=function(d){const r=o(d);const c=r.card||{};const body={_subject:'[Demo '+EMP+'] '+(c.title||k),_template:'table',_captcha:'false',empresa_demo:EMP,tipo_solicitud:k,pagina:location.href};(c.rows||[]).forEach(function(x){body[x[0]]=x[1]});
+fetch(EP,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)}).then(function(res){return res.json()}).then(function(j){console.log('HD envío',j)}).catch(function(e){console.warn('HD envío falló',e)});
+if(r.card)r.card.note='Solicitud de demostración enviada a Hoijtink Digital (no a '+EMP+'). En la web real llegaría directamente a la empresa.';return r}}})();
+</script><!-- /HD-ENVIO -->
+<script src="../assets/chatbot.js"></script></body></html>

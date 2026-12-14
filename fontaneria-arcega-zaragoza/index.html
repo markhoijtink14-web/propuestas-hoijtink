@@ -74,4 +74,11 @@ done:(d)=>{const hot=/^S/.test(d.urg);return{msgs:[(hot?'💡 Mientras llega el 
 presu:{intro:'Perfecto, 4 preguntas.',steps:[{field:'tr',q:'¿Qué trabajo?',options:['Cambio de caldera','Reforma de baño','Aire acondicionado','Mobiliario de baño','Otro']},{field:'fin',q:'¿Le interesa pagar en 12 meses sin intereses?',options:['Sí','No','Quizá']},{field:'nombre',q:'¿Su nombre?'},{field:'tel',q:'¿Teléfono para el presupuesto?',validate:(t)=>t.replace(/\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],
 done:(d)=>({msgs:['Gracias, '+d.nombre.split(' ')[0]+'. Le llamaremos para preparar su presupuesto sin compromiso.'],card:{title:'Nueva solicitud de presupuesto',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Trabajo',d.tr],['Financiación',d.fin]],note:'Demostración: no se ha enviado nada.'}})}},
 fallback:['No le he entendido del todo.','Puedo registrar una avería, pedir un presupuesto o explicarle la financiación.'],fallbackQuick:['Tengo una avería','Quiero un presupuesto']};
-</script><script src="../assets/chatbot.js"></script></body></html>
+</script><!-- HD-ENVIO --><script>
+(function(){const EP='https://formsubmit.co/ajax/hoijtinkjr@gmail.com';const EMP='Fontanería Arcega';const C=window.BOT_CONFIG;if(!C||!C.flows)return;
+C.demoNote='⚠️ <b>Demostración</b> preparada por Hoijtink Digital. No es un canal oficial de '+EMP+'. Si completas una solicitud, tus datos se envían a Hoijtink Digital solo para mostrar cómo funcionaría; no llegan a '+EMP+'.';
+for(const k in C.flows){const o=C.flows[k].done;C.flows[k].done=function(d){const r=o(d);const c=r.card||{};const body={_subject:'[Demo '+EMP+'] '+(c.title||k),_template:'table',_captcha:'false',empresa_demo:EMP,tipo_solicitud:k,pagina:location.href};(c.rows||[]).forEach(function(x){body[x[0]]=x[1]});
+fetch(EP,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)}).then(function(res){return res.json()}).then(function(j){console.log('HD envío',j)}).catch(function(e){console.warn('HD envío falló',e)});
+if(r.card)r.card.note='Solicitud de demostración enviada a Hoijtink Digital (no a '+EMP+'). En la web real llegaría directamente a la empresa.';return r}}})();
+</script><!-- /HD-ENVIO -->
+<script src="../assets/chatbot.js"></script></body></html>

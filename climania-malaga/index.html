@@ -77,4 +77,11 @@ done:(d)=>({msgs:['Gracias, '+d.nombre.split(' ')[0]+'. Le llamaremos con una pr
 mant:{intro:'Le apunto para mantenimiento.',steps:[{field:'para',q:'¿Para?',options:['Vivienda','Negocio','Frío industrial']},{field:'n',q:'¿Cuántos equipos?',options:['1','2-3','4 o más']},{field:'nombre',q:'¿Su nombre?'},{field:'tel',q:'¿Teléfono?',validate:(t)=>t.replace(/\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],
 done:(d)=>({msgs:['Hecho, '+d.nombre.split(' ')[0]+'. Le contactaremos para programar la revisión.'],card:{title:'Solicitud de mantenimiento',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Para',d.para],['Equipos',d.n]],note:'Demostración: no se ha enviado nada.'}})}},
 fallback:['No le he entendido del todo.','Puedo registrar una avería, pedir un equipo nuevo o un mantenimiento.'],fallbackQuick:['Tengo una avería','Equipo nuevo']};
-</script><script src="../assets/chatbot.js"></script></body></html>
+</script><!-- HD-ENVIO --><script>
+(function(){const EP='https://formsubmit.co/ajax/hoijtinkjr@gmail.com';const EMP='Aire Acondicionado Climanía';const C=window.BOT_CONFIG;if(!C||!C.flows)return;
+C.demoNote='⚠️ <b>Demostración</b> preparada por Hoijtink Digital. No es un canal oficial de '+EMP+'. Si completas una solicitud, tus datos se envían a Hoijtink Digital solo para mostrar cómo funcionaría; no llegan a '+EMP+'.';
+for(const k in C.flows){const o=C.flows[k].done;C.flows[k].done=function(d){const r=o(d);const c=r.card||{};const body={_subject:'[Demo '+EMP+'] '+(c.title||k),_template:'table',_captcha:'false',empresa_demo:EMP,tipo_solicitud:k,pagina:location.href};(c.rows||[]).forEach(function(x){body[x[0]]=x[1]});
+fetch(EP,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)}).then(function(res){return res.json()}).then(function(j){console.log('HD envío',j)}).catch(function(e){console.warn('HD envío falló',e)});
+if(r.card)r.card.note='Solicitud de demostración enviada a Hoijtink Digital (no a '+EMP+'). En la web real llegaría directamente a la empresa.';return r}}})();
+</script><!-- /HD-ENVIO -->
+<script src="../assets/chatbot.js"></script></body></html>

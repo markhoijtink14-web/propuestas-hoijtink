@@ -25,17 +25,17 @@
   [
    "Asistente de urgencias",
    "Prioriza avisos y da consejos básicos de seguridad",
-   "Funciona; en la demo no envía nada"
+   "Funciona; en la demo la solicitud llega a Hoijtink Digital (no a la empresa)"
   ],
   [
    "Asistente de presupuesto",
    "Ficha de cliente lista para llamar",
-   "Funciona; en la demo no envía nada"
+   "Funciona; en la demo la solicitud llega a Hoijtink Digital (no a la empresa)"
   ],
   [
-   "Envío al móvil o correo de la empresa",
+   "Envío de solicitudes por correo",
    "El aviso llega al momento",
-   "Pendiente de conectar (Netlify Forms o WhatsApp Business)"
+   "Conectado en la demo (FormSubmit, gratuito) a Hoijtink Digital; en producción, al correo o WhatsApp de la empresa"
   ],
   [
    "Asistente con IA generativa",

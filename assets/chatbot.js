@@ -67,7 +67,7 @@
     <div class="hd-head"><div class="hd-head-row"><div class="hd-ava">${C.avatar || 'IA'}</div>
       <div><div class="hd-title">${C.botName}</div><div class="hd-sub"><i></i> ${C.subtitle || 'Responde al instante, 24 h'}</div></div>
       <button class="hd-x" aria-label="Cerrar">×</button></div>
-      <div class="hd-demo">⚠️ <b>Demostración</b> preparada por Hoijtink Digital. No es un canal oficial de ${C.brand}: lo que escribas no se envía a nadie y se borra al cerrar la página.</div></div>
+      <div class="hd-demo">${C.demoNote || `⚠️ <b>Demostración</b> preparada por Hoijtink Digital. No es un canal oficial de ${C.brand}: lo que escribas no se envía a nadie y se borra al cerrar la página.`}</div></div>
     <div class="hd-body"></div>
     <form class="hd-foot"><input placeholder="Escribe tu pregunta…" aria-label="Mensaje" autocomplete="off"><button>Enviar</button></form>
     <div class="hd-legal">Prototipo conceptual · respuestas basadas en información pública de ${C.brand}</div>`;
