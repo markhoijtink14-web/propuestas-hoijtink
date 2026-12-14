@@ -1,0 +1,68 @@
+{
+ "empresa": "Yáñez Electricidad",
+ "fecha": "14-12-2026",
+ "accent": "#ea580c",
+ "resumen": "Una web que convierte su especialidad en cargadores y su servicio de urgencias en solicitudes listas para presupuestar.",
+ "actual": [
+  "Bloque de plantilla sin rellenar en la página de inicio: «Affordable Pricing Plans» con texto «Lorem ipsum dolor sit amet…»",
+  "Sin formulario en la página de inicio",
+  "Sin WhatsApp ni chat",
+  "La disponibilidad para emergencias fuera de horario no se usa como reclamo"
+ ],
+ "fuente_actual": "Revisión de yanezelectricidad.es el 14-12-2026 (curl, siteaudit y Lighthouse móvil: rendimiento 74, accesibilidad 93).",
+ "mejora": [
+  "Mensaje claro: empresa autorizada, más de 20 años de experiencia y urgencias",
+  "Calculadora de cargador de coche eléctrico con horquilla al momento",
+  "Flujo de urgencia eléctrica con consejos de seguridad",
+  "Diseño propio, sin restos de plantilla"
+ ],
+ "funciones": [
+  [
+   "Calculadora de cargador VE",
+   "Llega cada solicitud con garaje, metros y potencia",
+   "Funciona (precios de ejemplo)"
+  ],
+  [
+   "Asistente de urgencias",
+   "Prioriza avisos y da consejos básicos de seguridad",
+   "Funciona; en la demo no envía nada"
+  ],
+  [
+   "Asistente de presupuesto",
+   "Ficha de cliente lista para llamar",
+   "Funciona; en la demo no envía nada"
+  ],
+  [
+   "Envío al móvil o correo de la empresa",
+   "El aviso llega al momento",
+   "Pendiente de conectar (Netlify Forms o WhatsApp Business)"
+  ],
+  [
+   "Asistente con IA generativa",
+   "Responde preguntas abiertas con los datos de la empresa",
+   "Opcional, pendiente de aprobación (coste por uso de API)"
+  ]
+ ],
+ "pendiente": [
+  "Precios reales de instalación de cargadores",
+  "Logo, fotos de proyectos y reseñas",
+  "Horario de urgencias y zona exacta de servicio"
+ ],
+ "precios": [
+  [
+   "Entrada",
+   "690 €",
+   "Web de una página con calculadora y asistente básico"
+  ],
+  [
+   "Recomendado",
+   "1.490 €",
+   "Web completa por servicio, calculadora, asistente con avisos al móvil y SEO local"
+  ],
+  [
+   "Premium",
+   "2.900 €",
+   "Todo lo anterior + asistente con IA, panel de solicitudes e integración con WhatsApp Business"
+  ]
+ ]
+}

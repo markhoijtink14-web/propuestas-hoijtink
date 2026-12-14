@@ -1,0 +1,135 @@
+{
+ "empresa": "Aire Acondicionado Climanía",
+ "theme": {
+  "hero": "dark",
+  "ink": "#06222b",
+  "ink2": "#0b3440",
+  "bg": "#fff",
+  "soft": "#e7f7fa",
+  "acc": "#0891b2",
+  "accd": "#0e7490",
+  "hi": "#fbbf24",
+  "mut": "#52666d",
+  "line": "#d9ecf0",
+  "radius": "20px",
+  "head": "'IBM Plex Sans'",
+  "body": "'IBM Plex Sans'",
+  "h1w": "600"
+ },
+ "logo_mark": "C",
+ "logo_name": "Climanía",
+ "logo_sub": "Aire acondicionado y frío industrial",
+ "nav": [
+  [
+   "servicios",
+   "Servicios"
+  ],
+  [
+   "calculadora",
+   "¿Reparar o cambiar?"
+  ],
+  [
+   "porque",
+   "Experiencia"
+  ],
+  [
+   "contacto",
+   "Contacto"
+  ]
+ ],
+ "bot_cta": "Tengo una avería",
+ "header_cta": "WhatsApp",
+ "kick": "🕗 L–V 8:00–20:30 · Sábados 8:00–18:00",
+ "h1": "Más de 30 años en <span>aire acondicionado y frío industrial</span> en Málaga.",
+ "lead": "Instalación, reparación y mantenimiento de splits, multisplit, conductos y frío industrial. Todas las marcas y técnicos certificados.",
+ "hero_cta": "<a class=\"btn btn-a\" href=\"https://wa.me/34675624396\" target=\"_blank\" rel=\"noopener\">WhatsApp 675 624 396</a><a class=\"btn btn-g\" href=\"#calculadora\">¿Reparar o cambiar? →</a>",
+ "facts": [
+  {
+   "n": "30+",
+   "t": "años en climatización y frío industrial"
+  },
+  {
+   "n": "6",
+   "t": "días a la semana de atención"
+  },
+  {
+   "n": "✔",
+   "t": "Técnicos certificados · Instalamos todas las marcas y modelos",
+   "big": true
+  }
+ ],
+ "ticker": "Splits ✦ Multisplit 2x1 · 3x1 · 4x1 ✦ Conductos y centralizados ✦ Frío industrial ✦ Mantenimiento preventivo ✦ Mantenimiento correctivo ✦ Ahorro energético ✦",
+ "svc_h2": "Instalamos, reparamos y mantenemos",
+ "svc_p": "Para viviendas, negocios e instalaciones de frío industrial.",
+ "services": [
+  [
+   "🌬️",
+   "Splits",
+   "Cualquier capacidad y todas las marcas."
+  ],
+  [
+   "🏠",
+   "Multisplit",
+   "Equipos 2x1, 3x1 y 4x1: montaje y reparación."
+  ],
+  [
+   "🏢",
+   "Conductos y centralizados",
+   "Instalación, reparación y mantenimiento."
+  ],
+  [
+   "🧊",
+   "Frío industrial",
+   "Instalación, mantenimiento y reparación."
+  ],
+  [
+   "🗓️",
+   "Mantenimiento preventivo",
+   "Evita averías y alarga la vida del equipo."
+  ],
+  [
+   "⚡",
+   "Ahorro energético",
+   "Mantenimiento orientado a consumir menos."
+  ]
+ ],
+ "calc_lab": "Asesor",
+ "calc_h2": "¿Reparar o cambiar su equipo?",
+ "calc_intro": "Responda tres preguntas y le decimos qué suele compensar más. Después, un técnico lo confirma.",
+ "calc_biz": "Para la empresa: separa clientes de reparación, mantenimiento y equipo nuevo antes de la primera llamada.",
+ "calc_html": "<label>Tipo de equipo</label><div class=\"opts\" id=\"tip\"><button class=\"on\" data-v=\"split\">Split / multisplit</button><button data-v=\"cond\">Conductos</button><button data-v=\"ind\">Frío industrial</button></div><label>Antigüedad <span class=\"val\" id=\"av\">8 años</span></label><input type=\"range\" id=\"edad\" min=\"1\" max=\"25\" value=\"8\"><label>Averías en el último año</label><div class=\"opts\" id=\"avs\"><button class=\"on\" data-v=\"0\">Ninguna</button><button data-v=\"1\">Una</button><button data-v=\"2\">Dos o más</button></div><div class=\"res\"><span style=\"opacity:.6;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase\">Recomendación orientativa</span><div class=\"rec\" id=\"rec\">—</div><b id=\"out\">—</b><small id=\"sm\">Rangos de ejemplo para esta demo, configurables con los precios reales de la empresa. No es un presupuesto.</small><a class=\"btn btn-h\" style=\"margin-top:18px;width:100%\" href=\"#\" id=\"toBot\">Que me llame un técnico</a></div>",
+ "calc_js": "let TP='split',AV=0;function calc(){const e=+edad.value;av.textContent=e+' años';let r,t;\nif(TP==='ind'){r='Revisión técnica';t='Frío industrial: diagnóstico in situ'}else if(e>=12&&AV>=1||e>=15){r='Valorar cambio de equipo';t='Equipo nuevo + retirada'}else if(AV>=2){r='Reparar y revisar';t='Diagnóstico de avería'}else if(AV===1){r='Reparar';t='Reparación + mantenimiento'}else{r='Mantenimiento preventivo';t='Revisión anual'}\nrec.textContent=r;out.textContent=t;sm.textContent='Criterio orientativo de esta demo, configurable por Climanía. No sustituye el diagnóstico de un técnico.'}\npick(tip,b=>TP=b.dataset.v);pick(avs,b=>AV=+b.dataset.v);edad.oninput=calc;calc();",
+ "why_h2": "Experiencia que se nota",
+ "why": [
+  [
+   "30+",
+   "Años",
+   "En climatización y frío industrial."
+  ],
+  [
+   "✔",
+   "Técnicos certificados",
+   "Trabajo profesional y seguro."
+  ],
+  [
+   "∞",
+   "Todas las marcas",
+   "Instalamos todas las marcas y modelos."
+  ],
+  [
+   "6/7",
+   "Horario amplio",
+   "L–V 8:00–20:30 y sábados 8:00–18:00."
+  ]
+ ],
+ "zones": [
+  "Málaga",
+  "Provincia: consultar"
+ ],
+ "ct_h2": "Escríbanos por WhatsApp o llámenos",
+ "ct_d": "💬 WhatsApp <a href='https://wa.me/34675624396' target='_blank' rel='noopener'>675 624 396</a><br>📞 <a href='tel:+34625245019'>625 245 019</a><br>✉️ info@aireacondicionadoclimania.com<br><small>📍 Calle Adela Quiguisola, 4 · 29009 Málaga</small>",
+ "ct_cta": "<a class=\"btn btn-h\" href=\"https://wa.me/34675624396\" target=\"_blank\" rel=\"noopener\">Abrir WhatsApp</a><a class=\"btn btn-g\" href=\"#\" data-open-bot=\"Tengo una avería\">Aviso de avería</a>",
+ "extra_css": "header .btn-a{background:#25d366}",
+ "fuentes": "servicios, experiencia, horario y datos de contacto tomados de la web pública actual de Climanía (aireacondicionadoclimania.com, consultada el 14-12-2026). El botón de WhatsApp usa su número público real",
+ "bot_js": "{brand:'Climanía',botName:'Asistente Climanía',avatar:'❄',subtitle:'Averías, mantenimiento y presupuestos',accent:'#0891b2',accentText:'#fff',headBg:'#06222b',headText:'#fff',quickText:'#0891b2',font:\"'IBM Plex Sans',system-ui,sans-serif\",launchLabel:'¿Le ayudo?',\ngreeting:['¡Hola! ❄️ Soy el asistente de Climanía.','Registro una avería, le oriento sobre si reparar o cambiar, o le paso con un técnico por WhatsApp. ¿Qué necesita?'],\nquick:['Tengo una avería','Equipo nuevo','Mantenimiento','Horario'],\nquickMap:{'Tengo una avería':'av','Equipo nuevo':'nuevo','Mantenimiento':'mant','Horario':'horario'},\nintents:[{id:'av',k:['averia','no enfria','no funciona','gotea','ruido','reparar','urgente','roto'],flow:'av'},\n{id:'nuevo',k:['nuevo','cambiar','comprar','instalar','presupuesto','precio','oferta'],flow:'nuevo'},\n{id:'mant',k:['mantenimiento','revision','limpieza','preventivo'],flow:'mant'},\n{id:'horario',k:['horario','abierto','sabado','hora'],a:'Lunes a viernes de 8:00 a 20:30 y sábados de 8:00 a 18:00.'},\n{id:'ind',k:['industrial','camara','frigorific','restaurante','frio'],a:'También trabajamos frío industrial: instalación, mantenimiento y reparación.',quick:['Mantenimiento','Tengo una avería']},\n{id:'wa',k:['whatsapp','escribir','mensaje'],a:'Puede escribirnos por WhatsApp al 675 624 396: <a href=\"https://wa.me/34675624396\" target=\"_blank\" rel=\"noopener\">abrir WhatsApp</a>.'},\n{id:'contacto',k:['telefono','email','direccion','donde','contacto'],a:['💬 WhatsApp 675 624 396 · 📞 625 245 019','✉️ info@aireacondicionadoclimania.com','📍 Calle Adela Quiguisola, 4 · Málaga']},\n{id:'gracias',k:['gracias','perfecto','vale'],a:'¡A usted! ❄️'}],\nflows:{av:{intro:'Registramos la avería.',steps:[{field:'eq',q:'¿Qué equipo?',options:['Split / multisplit','Conductos','Frío industrial']},{field:'pb',q:'¿Qué le pasa?',options:['No enfría / no calienta','Gotea','Hace ruido','No enciende']},{field:'nombre',q:'¿Su nombre?'},{field:'tel',q:'¿Teléfono?',validate:(t)=>t.replace(/\\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],\ndone:(d)=>({msgs:['Aviso registrado, '+d.nombre.split(' ')[0]+'. También puede escribirnos por WhatsApp al 675 624 396.'],card:{title:/industrial/i.test(d.eq)?'🔴 Avería frío industrial':'Aviso de avería',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Equipo',d.eq],['Problema',d.pb]],note:'Demostración: no se ha enviado nada. En producción llegaría al WhatsApp del técnico.'}})},\nnuevo:{intro:'Perfecto, 4 preguntas.',steps:[{field:'tipo',q:'¿Qué busca?',options:['Split','Multisplit','Conductos','No lo sé']},{field:'est',q:'¿Cuántas estancias?',options:['1','2','3','4 o más']},{field:'nombre',q:'¿Su nombre?'},{field:'tel',q:'¿Teléfono?',validate:(t)=>t.replace(/\\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],\ndone:(d)=>({msgs:['Gracias, '+d.nombre.split(' ')[0]+'. Le llamaremos con una propuesta.'],card:{title:'Solicitud de equipo nuevo',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Tipo',d.tipo],['Estancias',d.est]],note:'Demostración: no se ha enviado nada.'}})},\nmant:{intro:'Le apunto para mantenimiento.',steps:[{field:'para',q:'¿Para?',options:['Vivienda','Negocio','Frío industrial']},{field:'n',q:'¿Cuántos equipos?',options:['1','2-3','4 o más']},{field:'nombre',q:'¿Su nombre?'},{field:'tel',q:'¿Teléfono?',validate:(t)=>t.replace(/\\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],\ndone:(d)=>({msgs:['Hecho, '+d.nombre.split(' ')[0]+'. Le contactaremos para programar la revisión.'],card:{title:'Solicitud de mantenimiento',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Para',d.para],['Equipos',d.n]],note:'Demostración: no se ha enviado nada.'}})}},\nfallback:['No le he entendido del todo.','Puedo registrar una avería, pedir un equipo nuevo o un mantenimiento.'],fallbackQuick:['Tengo una avería','Equipo nuevo']}"
+}

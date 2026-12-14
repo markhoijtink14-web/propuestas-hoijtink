@@ -1,0 +1,63 @@
+{
+ "empresa": "Fontanería Arcega",
+ "fecha": "14-12-2026",
+ "accent": "#0e7490",
+ "resumen": "Una web a la altura de más de 35 años de oficio, que da protagonismo a las urgencias y a la financiación sin intereses.",
+ "actual": [
+  "Pie de página con copyright de 2014",
+  "Página de inicio muy reducida y sin formulario (está solo en «Contactar»)",
+  "Sin WhatsApp ni chat",
+  "Lighthouse móvil: rendimiento 71, buenas prácticas 65, SEO 73"
+ ],
+ "fuente_actual": "Revisión de fontaneriaarcega.com el 14-12-2026 (curl y siteaudit).",
+ "mejora": [
+  "Aviso de avería en un minuto, con prioridad si sale agua",
+  "Calculadora de cuota a 12 meses sin intereses",
+  "Consejo de seguridad si huele a gas",
+  "Diseño actual con su trayectoria desde 1989 en primer plano"
+ ],
+ "funciones": [
+  [
+   "Calculadora de financiación",
+   "Ayuda a cerrar calderas y baños que el cliente aplazaría",
+   "Funciona (precios de ejemplo)"
+  ],
+  [
+   "Asistente de averías",
+   "Clasifica la urgencia y avisa al fontanero",
+   "Funciona; en la demo no envía nada"
+  ],
+  [
+   "Envío al móvil o correo de la empresa",
+   "El aviso llega al momento",
+   "Pendiente de conectar (Netlify Forms o WhatsApp Business)"
+  ],
+  [
+   "Asistente con IA generativa",
+   "Responde preguntas abiertas con los datos de la empresa",
+   "Opcional, pendiente de aprobación (coste por uso de API)"
+  ]
+ ],
+ "pendiente": [
+  "Precios reales y condiciones de la financiación",
+  "Fotos de trabajos y reseñas",
+  "Zona de servicio y horario"
+ ],
+ "precios": [
+  [
+   "Entrada",
+   "690 €",
+   "Web de una página con calculadora y asistente básico"
+  ],
+  [
+   "Recomendado",
+   "1.490 €",
+   "Web completa por servicio, calculadora, asistente con avisos al móvil y SEO local"
+  ],
+  [
+   "Premium",
+   "2.900 €",
+   "Todo lo anterior + asistente con IA, panel de solicitudes e integración con WhatsApp Business"
+  ]
+ ]
+}

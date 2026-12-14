@@ -1,0 +1,67 @@
+{
+ "empresa": "Aire Acondicionado Climanía",
+ "fecha": "14-12-2026",
+ "accent": "#0891b2",
+ "resumen": "Una web que pone en primer plano su WhatsApp, su horario amplio y su experiencia en frío industrial.",
+ "actual": [
+  "Título de la página repitiendo «Aire Acondicionado Málaga Climanía» varias veces",
+  "Pie de página con «Copyrights © 2022»",
+  "Sin formulario en la página de inicio",
+  "Lighthouse móvil: rendimiento 56 y 1 enlace roto"
+ ],
+ "fuente_actual": "Revisión de aireacondicionadoclimania.com el 14-12-2026 (curl y siteaudit).",
+ "mejora": [
+  "WhatsApp real (675 624 396) visible desde el primer momento",
+  "Asesor «¿reparar o cambiar?»",
+  "Flujos separados para avería, equipo nuevo y mantenimiento",
+  "Horario de atención destacado"
+ ],
+ "funciones": [
+  [
+   "Asesor reparar o cambiar",
+   "Clasifica al cliente antes de la primera llamada",
+   "Funciona (criterio de ejemplo)"
+  ],
+  [
+   "Botón de WhatsApp",
+   "Contacto inmediato con la empresa",
+   "Funciona: abre su WhatsApp público real"
+  ],
+  [
+   "Asistente de averías y mantenimiento",
+   "Fichas de cliente listas para llamar",
+   "Funciona; en la demo no envía nada"
+  ],
+  [
+   "Envío al móvil o correo de la empresa",
+   "El aviso llega al momento",
+   "Pendiente de conectar (Netlify Forms o WhatsApp Business)"
+  ],
+  [
+   "Asistente con IA generativa",
+   "Responde preguntas abiertas con los datos de la empresa",
+   "Opcional, pendiente de aprobación (coste por uso de API)"
+  ]
+ ],
+ "pendiente": [
+  "Criterios reales de reparar o cambiar",
+  "Fotos, reseñas y zona de servicio"
+ ],
+ "precios": [
+  [
+   "Entrada",
+   "690 €",
+   "Web de una página con calculadora y asistente básico"
+  ],
+  [
+   "Recomendado",
+   "1.490 €",
+   "Web completa por servicio, calculadora, asistente con avisos al móvil y SEO local"
+  ],
+  [
+   "Premium",
+   "2.900 €",
+   "Todo lo anterior + asistente con IA, panel de solicitudes e integración con WhatsApp Business"
+  ]
+ ]
+}

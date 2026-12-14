@@ -1,0 +1,135 @@
+{
+ "empresa": "Yáñez Electricidad",
+ "theme": {
+  "hero": "dark",
+  "ink": "#121417",
+  "ink2": "#1c2026",
+  "bg": "#fff",
+  "soft": "#fff4e8",
+  "acc": "#ea580c",
+  "accd": "#c2410c",
+  "hi": "#facc15",
+  "mut": "#5d636b",
+  "line": "#ece6df",
+  "radius": "14px",
+  "head": "Archivo",
+  "body": "'DM Sans'",
+  "h1w": "900"
+ },
+ "logo_mark": "YE",
+ "logo_name": "Yáñez Electricidad",
+ "logo_sub": "Instalaciones eléctricas · Granada",
+ "nav": [
+  [
+   "servicios",
+   "Servicios"
+  ],
+  [
+   "calculadora",
+   "Cargador VE"
+  ],
+  [
+   "porque",
+   "Empresa"
+  ],
+  [
+   "contacto",
+   "Contacto"
+  ]
+ ],
+ "bot_cta": "Quiero instalar un cargador",
+ "header_cta": "Pedir presupuesto",
+ "kick": "⚡ Disponibles fuera de horario para emergencias",
+ "h1": "Instalaciones eléctricas <span>seguras y certificadas</span> en Granada.",
+ "lead": "Empresa autorizada para instalaciones eléctricas y de telecomunicaciones en baja tensión. Viviendas, negocios e industria, con trato cercano y personalizado.",
+ "hero_cta": "<a class=\"btn btn-a\" href=\"#calculadora\">Calcular mi cargador →</a><a class=\"btn btn-g\" href=\"#\" data-open-bot=\"Tengo una urgencia eléctrica\">Urgencia eléctrica</a>",
+ "facts": [
+  {
+   "n": "2018",
+   "t": "Al servicio de Granada desde su fundación"
+  },
+  {
+   "n": "+20",
+   "t": "años de experiencia del equipo"
+  },
+  {
+   "n": "24/7",
+   "t": "Atención de emergencias eléctricas fuera del horario laboral",
+   "big": true
+  }
+ ],
+ "ticker": "Instalaciones eléctricas ✦ Cargadores de coche eléctrico ✦ Telecomunicaciones ✦ Automatismos ✦ Energías renovables ✦ Baja tensión certificada ✦",
+ "svc_h2": "Todo lo eléctrico, con una sola empresa",
+ "svc_p": "Instalaciones en baja tensión certificadas y adaptadas a la normativa vigente.",
+ "services": [
+  [
+   "💡",
+   "Instalaciones eléctricas",
+   "Sistemas eléctricos en viviendas e industrias, seguros y eficientes."
+  ],
+  [
+   "🚗",
+   "Cargadores de coche eléctrico",
+   "Puntos de recarga para vehículos eléctricos en casa o en la empresa."
+  ],
+  [
+   "📡",
+   "Telecomunicaciones",
+   "Empresa autorizada para instalaciones de telecomunicaciones."
+  ],
+  [
+   "⚙️",
+   "Automatismos",
+   "Automatización de instalaciones."
+  ],
+  [
+   "☀️",
+   "Energías renovables",
+   "Soluciones de energía renovable."
+  ],
+  [
+   "🚨",
+   "Emergencias",
+   "Respuesta rápida fuera del horario laboral."
+  ]
+ ],
+ "calc_lab": "Calculadora",
+ "calc_h2": "¿Cuánto cuesta instalar tu cargador?",
+ "calc_intro": "Dinos dónde aparcas, la distancia hasta el cuadro eléctrico y la potencia: te damos una horquilla orientativa al momento.",
+ "calc_biz": "Para la empresa: cada consulta llega con tipo de garaje, metros de cableado y potencia, lista para presupuestar sin visita previa.",
+ "calc_html": "<label>¿Dónde lo instalamos?</label><div class=\"opts\" id=\"lug\"><button class=\"on\" data-v=\"uni\">Garaje de vivienda</button><button data-v=\"com\">Garaje comunitario</button><button data-v=\"emp\">Empresa / parking</button></div><label>Distancia al cuadro eléctrico <span class=\"val\" id=\"dv\">10 m</span></label><input type=\"range\" id=\"dist\" min=\"2\" max=\"60\" value=\"10\"><label>Potencia</label><div class=\"opts\" id=\"pot\"><button class=\"on\" data-v=\"7\">7,4 kW (monofásico)</button><button data-v=\"22\">22 kW (trifásico)</button></div><div class=\"res\"><span style=\"opacity:.6;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase\">Estimación orientativa</span><div class=\"rec\" id=\"rec\">—</div><b id=\"out\">—</b><small>Rangos de ejemplo para esta demo, configurables con los precios reales de Yáñez Electricidad. No es un presupuesto.</small><a class=\"btn btn-h\" style=\"margin-top:18px;width:100%\" href=\"#\" id=\"toBot\">Solicitar presupuesto</a></div>",
+ "calc_js": "let L='uni',PW=7;const BASE={uni:[850,1300],com:[1100,1900],emp:[1400,2500]};const LN={uni:'Garaje de vivienda',com:'Garaje comunitario',emp:'Empresa / parking'};\nfunction est(l,m,p){const b=BASE[l];const ex=Math.max(0,m-10);let lo=b[0]+ex*15,hi=b[1]+ex*25;if(p==22){lo+=600;hi+=900}return fmt(lo)+' – '+fmt(hi)+' €'}\nfunction calc(){const m=+dist.value;dv.textContent=m+' m';rec.textContent=LN[L]+' · '+(PW==22?'22 kW':'7,4 kW');out.textContent=est(L,m,PW)}\npick(lug,b=>L=b.dataset.v);pick(pot,b=>PW=+b.dataset.v);dist.oninput=calc;calc();",
+ "why_h2": "Profesionales, autorizados y cercanos",
+ "why": [
+  [
+   "✔",
+   "Empresa autorizada",
+   "Instalaciones eléctricas y de telecomunicaciones según normativa."
+  ],
+  [
+   "20+",
+   "Años de experiencia",
+   "Equipo multidisciplinar de profesionales."
+  ],
+  [
+   "24/7",
+   "Emergencias",
+   "Disponibles fuera del horario laboral."
+  ],
+  [
+   "1:1",
+   "Trato personalizado",
+   "Seguridad, eficiencia y calidad en cada instalación."
+  ]
+ ],
+ "zones": [
+  "Albolote",
+  "Granada",
+  "Área metropolitana: consultar"
+ ],
+ "ct_h2": "¿Hablamos de tu instalación?",
+ "ct_d": "📞 <a href='tel:+34858693713'>858 69 37 13</a> · <a href='tel:+34628324920'>628 32 49 20</a><br>✉️ info@yanezelectricidad.es<br><small>📍 C. Huétor Vega, 23 · 18220 Albolote (Granada)</small>",
+ "ct_cta": "<a class=\"btn btn-h\" href=\"#\" data-open-bot=\"Quiero instalar un cargador\">Presupuesto de cargador</a><a class=\"btn btn-g\" href=\"#\" data-open-bot=\"Tengo una urgencia eléctrica\">Urgencia</a>",
+ "fuentes": "servicios, años, disponibilidad y datos de contacto tomados de la web pública actual de Yáñez Electricidad (yanezelectricidad.es, consultada el 14-12-2026)",
+ "bot_js": "{brand:'Yáñez Electricidad',botName:'Asistente Yáñez Electricidad',avatar:'⚡',subtitle:'Presupuestos y urgencias',accent:'#ea580c',accentText:'#fff',headBg:'#121417',headText:'#fff',quickText:'#ea580c',font:\"'DM Sans',system-ui,sans-serif\",launchLabel:'¿Te ayudo?',\ngreeting:['¡Hola! ⚡ Soy el asistente de Yáñez Electricidad.','Te doy un presupuesto orientativo de cargador en 1 minuto o registro una urgencia eléctrica. ¿Qué necesitas?'],\nquick:['Quiero instalar un cargador','Tengo una urgencia eléctrica','Otra instalación','¿Estáis autorizados?'],\nquickMap:{'Quiero instalar un cargador':'carg','Tengo una urgencia eléctrica':'urg','Otra instalación':'otra','¿Estáis autorizados?':'aut'},\nintents:[{id:'carg',k:['cargador','coche electrico','recarga','punto de carga','wallbox','vehiculo'],flow:'carg'},\n{id:'urg',k:['urgencia','urgente','sin luz','salta','diferencial','apagon','quemado','chispa','emergencia'],flow:'urg'},\n{id:'otra',k:['instalacion','presupuesto','boletin','reforma','local','vivienda','industria','automatismo','renovable','solar','telecomunicacion','antena'],flow:'otra'},\n{id:'aut',k:['autorizad','certificad','normativa','legal'],a:'Sí: Yáñez Electricidad S.L. es empresa autorizada para instalaciones eléctricas y de telecomunicaciones, cumpliendo la normativa vigente.'},\n{id:'exp',k:['experiencia','años','desde cuando','fundacion'],a:'Fundada en 2018, con un equipo que suma más de 20 años de experiencia en el sector eléctrico.'},\n{id:'contacto',k:['telefono','email','direccion','donde estais','contacto'],a:['📞 858 69 37 13 · 628 32 49 20','✉️ info@yanezelectricidad.es','📍 C. Huétor Vega, 23 · Albolote (Granada)']},\n{id:'humano',k:['persona','tecnico','hablar','llamar'],a:['En la versión real, el asistente avisaría a un técnico con tu resumen.','Ahora mismo: 📞 628 32 49 20']},\n{id:'gracias',k:['gracias','perfecto','genial','vale'],a:'¡A ti! Aquí estoy para lo que necesites. ⚡'}],\nflows:{carg:{intro:'Perfecto, 6 preguntas rápidas.',steps:[{field:'lug',q:'¿Dónde lo instalamos?',options:['Garaje de vivienda','Garaje comunitario','Empresa / parking']},{field:'dist',q:'¿A cuántos metros está el cuadro eléctrico, más o menos? (ej. 15)'},{field:'pot',q:'¿Qué potencia?',options:['7,4 kW (monofásico)','22 kW (trifásico)','No lo sé']},{field:'mun',q:'¿En qué municipio?'},{field:'nombre',q:'¿Cómo te llamas?'},{field:'tel',q:'¿Teléfono para enviarte el presupuesto?',validate:(t)=>t.replace(/\\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],\ndone:(d)=>{const l=/comunit/i.test(d.lug)?'com':/empresa/i.test(d.lug)?'emp':'uni';const e=est(l,parseInt(d.dist)||10,/22/.test(d.pot)?22:7);return{msgs:['Gracias, '+d.nombre.split(' ')[0]+'. Horquilla orientativa de ejemplo: <b>'+e+'</b>.','Un técnico te confirmará el presupuesto exacto.'],card:{title:'Nueva solicitud: cargador VE',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Lugar',d.lug],['Distancia cuadro',(parseInt(d.dist)||'—')+' m'],['Potencia',d.pot],['Municipio',d.mun],['Horquilla vista',e]],note:'Demostración: no se ha enviado nada. En producción llegaría al móvil de la empresa al momento.'}}}},\nurg:{intro:'Vamos a registrar la urgencia.',steps:[{field:'pb',q:'¿Qué ocurre?',options:['Sin luz en casa','Salta el diferencial','Olor a quemado / chispas','Otro']},{field:'mun',q:'¿En qué municipio estás?'},{field:'nombre',q:'¿Tu nombre?'},{field:'tel',q:'¿Teléfono de contacto?',validate:(t)=>t.replace(/\\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],\ndone:(d)=>({msgs:[(/quemado/i.test(d.pb)?'⚠️ Si hay olor a quemado o chispas, desconecta el interruptor general si puedes hacerlo con seguridad y, si hay humo o fuego, llama al 112. ':'')+'Aviso registrado, '+d.nombre.split(' ')[0]+'.'],card:{title:'🚨 Urgencia eléctrica',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Problema',d.pb],['Municipio',d.mun]],note:'Demostración: no se ha enviado nada. En producción sonaría en el móvil del técnico de guardia.'}})},\notra:{intro:'Cuéntame un poco.',steps:[{field:'tipo',q:'¿Qué tipo de trabajo?',options:['Instalación eléctrica','Telecomunicaciones','Automatismos','Energías renovables']},{field:'para',q:'¿Para qué espacio?',options:['Vivienda','Negocio','Industria']},{field:'nombre',q:'¿Tu nombre?'},{field:'tel',q:'¿Teléfono de contacto?',validate:(t)=>t.replace(/\\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],\ndone:(d)=>({msgs:['Gracias, '+d.nombre.split(' ')[0]+'. Te llamaremos para concretar.'],card:{title:'Nueva solicitud',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Trabajo',d.tipo],['Espacio',d.para]],note:'Demostración: no se ha enviado nada.'}})}},\nfallback:['No te he entendido del todo. 🤔','Puedo calcular tu cargador, registrar una urgencia o tomar nota de otra instalación.'],fallbackQuick:['Quiero instalar un cargador','Tengo una urgencia eléctrica']}"
+}

@@ -1,0 +1,134 @@
+{
+ "empresa": "Fontanería Arcega",
+ "theme": {
+  "hero": "light",
+  "ink": "#0c2a3a",
+  "ink2": "#123a50",
+  "bg": "#fbfaf7",
+  "soft": "#eef6f8",
+  "acc": "#0e7490",
+  "accd": "#0b5e75",
+  "hi": "#7dd3fc",
+  "mut": "#566a74",
+  "line": "#dde8ec",
+  "radius": "6px",
+  "head": "Fraunces",
+  "body": "'Source Sans 3'",
+  "h1w": "700"
+ },
+ "logo_mark": "FA",
+ "logo_name": "Fontanería Arcega",
+ "logo_sub": "Instaladores autorizados desde 1989",
+ "nav": [
+  [
+   "servicios",
+   "Servicios"
+  ],
+  [
+   "calculadora",
+   "Financiación"
+  ],
+  [
+   "porque",
+   "Garantía"
+  ],
+  [
+   "contacto",
+   "Contacto"
+  ]
+ ],
+ "bot_cta": "Tengo una avería",
+ "header_cta": "Aviso de avería",
+ "kick": "💧 Reparaciones rápidas en Zaragoza",
+ "h1": "Fontaneros en Zaragoza <span>desde 1989.</span>",
+ "lead": "Calderas de gas, aire acondicionado, baños y reparaciones. Instaladores autorizados, presupuesto sin compromiso y pago en 12 meses sin intereses.",
+ "hero_cta": "<a class=\"btn btn-a\" href=\"#\" data-open-bot=\"Tengo una avería\">Avisar de una avería</a><a class=\"btn btn-g\" href=\"#calculadora\">Calcular mi cuota →</a>",
+ "facts": [
+  {
+   "n": "1989",
+   "t": "Instaladores autorizados desde ese año"
+  },
+  {
+   "n": "12",
+   "t": "meses sin intereses para pagar su obra"
+  },
+  {
+   "n": "0 €",
+   "t": "Presupuesto sin compromiso. Calidad y servicio garantizado.",
+   "big": true
+  }
+ ],
+ "ticker": "Calderas de gas ✦ Instaladores de gas ✦ Aire acondicionado ✦ Saneamientos y grifería ✦ Mobiliario de baño ✦ Mantenimiento ✦ Reparaciones en general ✦",
+ "svc_h2": "Agua, gas y climatización en buenas manos",
+ "svc_p": "Instalación, mantenimiento y reparación para su vivienda o negocio en Zaragoza.",
+ "services": [
+  [
+   "🔥",
+   "Calderas de gas",
+   "Instalación, cambio y reparación de calderas."
+  ],
+  [
+   "🛠️",
+   "Instaladores de gas",
+   "Instaladores autorizados para trabajos de gas."
+  ],
+  [
+   "❄️",
+   "Aire acondicionado",
+   "Instalación con presupuesto sin compromiso."
+  ],
+  [
+   "🚿",
+   "Saneamientos y grifería",
+   "Todo tipo de saneamientos y grifería."
+  ],
+  [
+   "🛁",
+   "Mobiliario de baño",
+   "Muebles y equipamiento para su baño."
+  ],
+  [
+   "🔧",
+   "Mantenimiento y reparaciones",
+   "Servicios de mantenimiento y reparaciones en general."
+  ]
+ ],
+ "calc_lab": "Financiación",
+ "calc_h2": "Calcule su cuota en 12 meses sin intereses",
+ "calc_intro": "Elija el trabajo y el nivel de equipamiento: le mostramos una horquilla orientativa y lo que pagaría al mes.",
+ "calc_biz": "Para la empresa: destacar la financiación sin intereses ayuda a cerrar trabajos grandes (calderas, baños) que el cliente aplazaría.",
+ "calc_html": "<label>Trabajo</label><div class=\"opts\" id=\"trab\"><button class=\"on\" data-v=\"cal\">Cambio de caldera</button><button data-v=\"ban\">Reforma de baño</button><button data-v=\"aire\">Aire acondicionado</button><button data-v=\"mob\">Mobiliario de baño</button></div><label>Equipamiento</label><div class=\"opts\" id=\"niv\"><button data-v=\".85\">Básico</button><button class=\"on\" data-v=\"1\">Medio</button><button data-v=\"1.3\">Alto</button></div><div class=\"res\"><span style=\"opacity:.6;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase\">Estimación y cuota orientativas</span><div class=\"rec\" id=\"rec\">—</div><b id=\"out\">—</b><small id=\"sm\">Rangos de ejemplo para esta demo, configurables con los precios reales de la empresa. No es un presupuesto.</small><a class=\"btn btn-h\" style=\"margin-top:18px;width:100%\" href=\"#\" id=\"toBot\">Pedir presupuesto sin compromiso</a></div>",
+ "calc_js": "let TR='cal',NV=1;const RG={cal:[1600,2600],ban:[3500,7500],aire:[900,1600],mob:[500,1400]};const TN={cal:'Cambio de caldera',ban:'Reforma de baño',aire:'Aire acondicionado',mob:'Mobiliario de baño'};\nfunction calc(){const r=RG[TR];const lo=r[0]*NV,hi=r[1]*NV;rec.textContent=TN[TR];out.textContent=fmt(lo)+' – '+fmt(hi)+' €';sm.textContent='≈ '+fmt(lo/12)+' – '+fmt(hi/12)+' €/mes en 12 meses sin intereses. Rangos de ejemplo para esta demo, configurables con los precios reales de Fontanería Arcega. No es un presupuesto.'}\npick(trab,b=>TR=b.dataset.v);pick(niv,b=>NV=+b.dataset.v);calc();",
+ "why_h2": "Más de 35 años de oficio",
+ "why": [
+  [
+   "1989",
+   "Autorizados",
+   "Instaladores autorizados desde 1989."
+  ],
+  [
+   "12",
+   "Meses sin intereses",
+   "Pague su obra cómodamente."
+  ],
+  [
+   "0 €",
+   "Presupuesto",
+   "Sin compromiso."
+  ],
+  [
+   "✔",
+   "Garantía",
+   "Calidad y servicio garantizado."
+  ]
+ ],
+ "zones": [
+  "Zaragoza",
+  "Alrededores: consultar"
+ ],
+ "ct_h2": "¿Una fuga o una obra pendiente?",
+ "ct_d": "📞 <a href='tel:+34976252005'>976 25 20 05</a><br>✉️ info@fontaneriaarcega.com<br><small>📍 C/ García Lorca, 8 · 50007 Zaragoza</small>",
+ "ct_cta": "<a class=\"btn btn-h\" href=\"#\" data-open-bot=\"Tengo una avería\">Avisar de una avería</a><a class=\"btn btn-g\" href=\"#\" data-open-bot=\"Quiero un presupuesto\">Presupuesto</a>",
+ "fuentes": "servicios, año de autorización, financiación y datos de contacto tomados de la web pública actual de Fontanería Arcega (fontaneriaarcega.com, consultada el 14-12-2026)",
+ "bot_js": "{brand:'Fontanería Arcega',botName:'Asistente Fontanería Arcega',avatar:'💧',subtitle:'Averías y presupuestos',accent:'#0e7490',accentText:'#fff',headBg:'#0c2a3a',headText:'#fff',quickText:'#0e7490',font:\"'Source Sans 3',system-ui,sans-serif\",launchLabel:'¿Le ayudo?',\ngreeting:['¡Hola! 💧 Soy el asistente de Fontanería Arcega.','Registro su avería en un minuto o le preparo una solicitud de presupuesto. ¿Qué necesita?'],\nquick:['Tengo una avería','Quiero un presupuesto','¿Puedo pagar a plazos?','Huele a gas'],\nquickMap:{'Tengo una avería':'av','Quiero un presupuesto':'presu','¿Puedo pagar a plazos?':'fin','Huele a gas':'gas'},\nintents:[{id:'gas',k:['huele a gas','olor a gas','fuga de gas'],a:['⚠️ Si huele a gas: no encienda luces ni aparatos, abra ventanas, cierre la llave del gas, salga de la vivienda y llame al 112.','Después podemos revisar la instalación: 📞 976 25 20 05']},\n{id:'av',k:['averia','fuga','gotea','atasco','atascado','sin agua caliente','caldera no','no funciona','inund','reparar','urgente'],flow:'av'},\n{id:'presu',k:['presupuesto','precio','cuanto cuesta','cambiar caldera','reforma','baño','bano','aire','mueble'],flow:'presu'},\n{id:'fin',k:['plazos','financ','meses','intereses','pagar'],a:'Sí: ofrecemos <b>pago en 12 meses sin intereses</b>. Puede ver su cuota orientativa en la calculadora.',quick:['Quiero un presupuesto']},\n{id:'aut',k:['autorizad','desde cuando','años','experiencia'],a:'Somos instaladores autorizados desde 1989.'},\n{id:'contacto',k:['telefono','email','direccion','donde','contacto'],a:['📞 976 25 20 05','✉️ info@fontaneriaarcega.com','📍 C/ García Lorca, 8 · 50007 Zaragoza']},\n{id:'humano',k:['persona','fontanero','hablar','llamar'],a:['En la versión real, avisaría al fontanero con su resumen.','Ahora mismo: 📞 976 25 20 05']},\n{id:'gracias',k:['gracias','perfecto','vale'],a:'¡A usted! Aquí estoy para lo que necesite.'}],\nflows:{av:{intro:'Vamos a registrar la avería. 5 preguntas.',steps:[{field:'pb',q:'¿Qué ocurre?',options:['Fuga de agua','Sin agua caliente / caldera','Atasco','Otro']},{field:'urg',q:'¿Está saliendo agua ahora mismo?',options:['Sí, ahora mismo','No']},{field:'barrio',q:'¿En qué barrio o localidad?'},{field:'nombre',q:'¿Su nombre?'},{field:'tel',q:'¿Teléfono de contacto?',validate:(t)=>t.replace(/\\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],\ndone:(d)=>{const hot=/^S/.test(d.urg);return{msgs:[(hot?'💡 Mientras llega el técnico, cierre la llave de paso general. ':'')+'Aviso registrado, '+d.nombre.split(' ')[0]+'.'],card:{title:hot?'🔴 Avería urgente':'Aviso de avería',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Problema',d.pb],['Sale agua ahora',d.urg],['Zona',d.barrio]],note:'Demostración: no se ha enviado nada. En producción llegaría al fontanero con prioridad según urgencia.'}}}},\npresu:{intro:'Perfecto, 4 preguntas.',steps:[{field:'tr',q:'¿Qué trabajo?',options:['Cambio de caldera','Reforma de baño','Aire acondicionado','Mobiliario de baño','Otro']},{field:'fin',q:'¿Le interesa pagar en 12 meses sin intereses?',options:['Sí','No','Quizá']},{field:'nombre',q:'¿Su nombre?'},{field:'tel',q:'¿Teléfono para el presupuesto?',validate:(t)=>t.replace(/\\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],\ndone:(d)=>({msgs:['Gracias, '+d.nombre.split(' ')[0]+'. Le llamaremos para preparar su presupuesto sin compromiso.'],card:{title:'Nueva solicitud de presupuesto',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Trabajo',d.tr],['Financiación',d.fin]],note:'Demostración: no se ha enviado nada.'}})}},\nfallback:['No le he entendido del todo.','Puedo registrar una avería, pedir un presupuesto o explicarle la financiación.'],fallbackQuick:['Tengo una avería','Quiero un presupuesto']}"
+}

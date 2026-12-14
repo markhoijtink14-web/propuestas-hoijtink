@@ -1,0 +1,135 @@
+{
+ "empresa": "Aluminios Fátima",
+ "theme": {
+  "hero": "light",
+  "ink": "#2a1d12",
+  "ink2": "#3a2a1c",
+  "bg": "#fffdf9",
+  "soft": "#f6eee4",
+  "acc": "#9a5b1e",
+  "accd": "#7c4816",
+  "hi": "#fcd34d",
+  "mut": "#6f6052",
+  "line": "#eadfd2",
+  "radius": "4px",
+  "head": "'Cormorant Garamond'",
+  "body": "Manrope",
+  "h1w": "700"
+ },
+ "logo_mark": "AF",
+ "logo_name": "Aluminios Fátima",
+ "logo_sub": "Carpintería de aluminio y metálica · Córdoba",
+ "nav": [
+  [
+   "servicios",
+   "Trabajos"
+  ],
+  [
+   "calculadora",
+   "Configura tu ventana"
+  ],
+  [
+   "porque",
+   "Taller"
+  ],
+  [
+   "contacto",
+   "Contacto"
+  ]
+ ],
+ "bot_cta": "Quiero presupuesto de ventanas",
+ "header_cta": "Presupuesto",
+ "kick": "🏠 Trabajamos a domicilio, dentro y fuera de la provincia",
+ "h1": "Ventanas, cerramientos y <span>carpintería metálica</span> en Córdoba.",
+ "lead": "Más de 35 años como fabricantes e instaladores. Aluminio y hierro, series europeas y rotura de puente térmico, con acabados lacados, anodizados o madera.",
+ "hero_cta": "<a class=\"btn btn-a\" href=\"#calculadora\">Configurar mi ventana →</a><a class=\"btn btn-g\" href=\"tel:+34647462228\">Llamar 647 46 22 28</a>",
+ "facts": [
+  {
+   "n": "35+",
+   "t": "años de experiencia"
+  },
+  {
+   "n": "2",
+   "t": "en uno: fabricantes e instaladores"
+  },
+  {
+   "n": "RPT",
+   "t": "Carpintería con rotura de puente térmico para más aislamiento térmico y acústico",
+   "big": true
+  }
+ ],
+ "ticker": "Puertas y ventanas ✦ Cerramientos de aluminio ✦ Mamparas de baño y ducha ✦ Mamparas de oficina ✦ Locales comerciales ✦ Forja ✦ Cristalería ✦",
+ "svc_h2": "Hecho en nuestro taller, instalado en su casa",
+ "svc_p": "Trabajos de taller y a domicilio para particulares y negocios.",
+ "services": [
+  [
+   "🪟",
+   "Puertas y ventanas",
+   "Correderas y abatibles en series europeas, estándar o con rotura de puente térmico."
+  ],
+  [
+   "🏡",
+   "Cerramientos",
+   "Cerramientos de aluminio integrados."
+  ],
+  [
+   "🚿",
+   "Mamparas",
+   "De baño, ducha y oficina, fabricadas e instaladas."
+  ],
+  [
+   "🏪",
+   "Locales comerciales",
+   "Reformas, vitrinas, mostradores y escaparates."
+  ],
+  [
+   "⚒️",
+   "Forja y hierro",
+   "Trabajos de forja y carpintería metálica."
+  ],
+  [
+   "🔷",
+   "Cristalería",
+   "Trabajos de cristalería."
+  ]
+ ],
+ "calc_lab": "Configurador",
+ "calc_h2": "Configure su ventana",
+ "calc_intro": "Elija apertura, serie, medidas y acabado: verá una horquilla orientativa y nos llega su configuración lista para presupuestar.",
+ "calc_biz": "Para la empresa: cada solicitud llega con medidas, serie y acabado, sin idas y venidas por teléfono.",
+ "calc_html": "<label>Apertura</label><div class=\"opts\" id=\"ape\"><button class=\"on\" data-v=\"corr\">Corredera</button><button data-v=\"abat\">Abatible</button></div><label>Serie</label><div class=\"opts\" id=\"ser\"><button class=\"on\" data-v=\"1\">Estándar europea</button><button data-v=\"1.35\">Rotura de puente térmico</button></div><label>Ancho <span class=\"val\" id=\"anv\">120 cm</span></label><input type=\"range\" id=\"an\" min=\"50\" max=\"300\" step=\"10\" value=\"120\"><label>Alto <span class=\"val\" id=\"alv\">110 cm</span></label><input type=\"range\" id=\"al\" min=\"50\" max=\"250\" step=\"10\" value=\"110\"><label>Acabado</label><div class=\"opts\" id=\"aca\"><button class=\"on\" data-v=\"1\">Lacado blanco</button><button data-v=\"1.1\">Lacado color</button><button data-v=\"1.12\">Anodizado</button><button data-v=\"1.25\">Imitación madera</button></div><div class=\"res\"><span style=\"opacity:.6;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase\">Estimación orientativa</span><div class=\"rec\" id=\"rec\">—</div><b id=\"out\">—</b><small id=\"sm\">Rangos de ejemplo para esta demo, configurables con los precios reales de la empresa. No es un presupuesto.</small><a class=\"btn btn-h\" style=\"margin-top:18px;width:100%\" href=\"#\" id=\"toBot\">Pedir presupuesto con esta configuración</a></div>",
+ "calc_js": "let AP='corr',SE=1,AC=1;function calc(){const w=+an.value,h=+al.value;anv.textContent=w+' cm';alv.textContent=h+' cm';const m2=Math.max(.6,w*h/10000);const base=AP==='corr'?[220,330]:[260,380];\nconst lo=base[0]*m2*SE*AC,hi=base[1]*m2*SE*AC;rec.textContent=(AP==='corr'?'Corredera':'Abatible')+' · '+(SE>1?'RPT':'estándar')+' · '+m2.toFixed(2).replace('.',',')+' m²';out.textContent=fmt(lo)+' – '+fmt(hi)+' €';sm.textContent='Rangos de ejemplo para esta demo, configurables con los precios reales de Aluminios Fátima. No incluye instalación ni es un presupuesto.'}\npick(ape,b=>AP=b.dataset.v);pick(ser,b=>SE=+b.dataset.v);pick(aca,b=>AC=+b.dataset.v);an.oninput=calc;al.oninput=calc;calc();",
+ "why_h2": "Oficio de taller",
+ "why": [
+  [
+   "35+",
+   "Años",
+   "Al servicio del particular."
+  ],
+  [
+   "🏭",
+   "Fabricantes",
+   "Fabricamos e instalamos."
+  ],
+  [
+   "🚐",
+   "A domicilio",
+   "Dentro y fuera de la provincia de Córdoba."
+  ],
+  [
+   "0 €",
+   "Presupuesto",
+   "Sin compromiso."
+  ]
+ ],
+ "zones": [
+  "Córdoba",
+  "Provincia de Córdoba",
+  "Fuera de la provincia: consultar"
+ ],
+ "ct_h2": "Visite nuestro taller o llámenos",
+ "ct_d": "📞 <a href='tel:+34647462228'>647 46 22 28</a> · <a href='tel:+34957325275'>957 325 275</a><br><small>📍 Polígono Industrial Las Quemadas · C/ Esteban Cabrera, parcela 9, nave B-10 · 14014 Córdoba</small><br><small>Correo: pendiente de confirmar con la empresa</small>",
+ "ct_cta": "<a class=\"btn btn-h\" href=\"#\" data-open-bot=\"Quiero presupuesto de ventanas\">Presupuesto de ventanas</a><a class=\"btn btn-g\" href=\"tel:+34647462228\">Llamar</a>",
+ "fuentes": "servicios, experiencia y datos de contacto tomados de la web pública actual de Aluminios Fátima (aluminiosfatima.es, consultada el 14-12-2026)",
+ "bot_js": "{brand:'Aluminios Fátima',botName:'Asistente Aluminios Fátima',avatar:'AF',subtitle:'Presupuestos de carpintería',accent:'#9a5b1e',accentText:'#fff',headBg:'#2a1d12',headText:'#fff',quickText:'#9a5b1e',font:\"Manrope,system-ui,sans-serif\",launchLabel:'¿Le ayudo?',\ngreeting:['¡Hola! Soy el asistente de Aluminios Fátima.','Le preparo una solicitud de presupuesto de ventanas, cerramientos o mamparas en un minuto. ¿Qué necesita?'],\nquick:['Quiero presupuesto de ventanas','Cerramiento','Mampara','¿Venís a domicilio?'],\nquickMap:{'Quiero presupuesto de ventanas':'ven','Cerramiento':'otro','Mampara':'otro','¿Venís a domicilio?':'dom'},\nintents:[{id:'ven',k:['ventana','puerta','corredera','abatible','presupuesto','precio','rotura','rpt'],flow:'ven'},\n{id:'otro',k:['cerramiento','mampara','escaparate','vitrina','mostrador','local','forja','reja','cristal'],flow:'otro'},\n{id:'dom',k:['domicilio','venis','zona','provincia','fuera'],a:'Sí, trabajamos a domicilio, dentro y fuera de la provincia de Córdoba.'},\n{id:'rpt',k:['aislamiento','termico','acustico','frio','ruido'],a:'Para más aislamiento térmico y acústico trabajamos carpintería con rotura de puente térmico.',quick:['Quiero presupuesto de ventanas']},\n{id:'contacto',k:['telefono','direccion','donde','taller','contacto'],a:['📞 647 46 22 28 · 957 325 275','📍 Pol. Ind. Las Quemadas, C/ Esteban Cabrera, parcela 9, nave B-10 · Córdoba']},\n{id:'gracias',k:['gracias','perfecto','vale'],a:'¡A usted!'}],\nflows:{ven:{intro:'Perfecto, 6 preguntas.',steps:[{field:'n',q:'¿Cuántas ventanas o puertas?',options:['1','2-3','4-6','Más de 6']},{field:'ap',q:'¿Apertura?',options:['Corredera','Abatible','No lo sé']},{field:'ser',q:'¿Serie?',options:['Estándar','Rotura de puente térmico','Que me asesoren']},{field:'aca',q:'¿Acabado?',options:['Lacado blanco','Lacado color','Anodizado','Imitación madera']},{field:'nombre',q:'¿Su nombre?'},{field:'tel',q:'¿Teléfono para el presupuesto?',validate:(t)=>t.replace(/\\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],\ndone:(d)=>({msgs:['Gracias, '+d.nombre.split(' ')[0]+'. Le llamaremos para tomar medidas y cerrar el presupuesto sin compromiso.'],card:{title:'Nueva solicitud: ventanas',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Unidades',d.n],['Apertura',d.ap],['Serie',d.ser],['Acabado',d.aca]],note:'Demostración: no se ha enviado nada.'}})},\notro:{intro:'Cuénteme un poco.',steps:[{field:'tr',q:'¿Qué trabajo?',options:['Cerramiento','Mampara de baño/ducha','Mampara de oficina','Local comercial','Forja','Cristalería']},{field:'nombre',q:'¿Su nombre?'},{field:'tel',q:'¿Teléfono?',validate:(t)=>t.replace(/\\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],\ndone:(d)=>({msgs:['Gracias, '+d.nombre.split(' ')[0]+'. Le llamaremos para concretar.'],card:{title:'Nueva solicitud',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Trabajo',d.tr]],note:'Demostración: no se ha enviado nada.'}})}},\nfallback:['No le he entendido del todo.','Puedo pedir presupuesto de ventanas, cerramientos o mamparas.'],fallbackQuick:['Quiero presupuesto de ventanas']}"
+}
