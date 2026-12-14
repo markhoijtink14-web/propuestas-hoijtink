@@ -53,7 +53,7 @@ nav="".join(f'<a href="#{a}">{b}</a>' for a,b in c["nav"])
 page=f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
 <title>Propuesta de rediseño · {E(c['empresa'])} (demo)</title><link rel="stylesheet" href="../assets/fonts/fonts.css"><style>{css}{c.get('extra_css','')}</style></head><body>
-<div class="concept">🔎 Propuesta conceptual de rediseño preparada por Hoijtink Digital para {E(c['empresa'])}. No es la web oficial de la empresa. · <a href="propuesta.html">Ver qué mejora esta propuesta</a></div>
+<div class="concept">🔎 Propuesta conceptual de rediseño preparada por Hoijtink Digital para {E(c['empresa'])}. No es la web oficial de la empresa. · <a href="propuesta.html">Ver qué mejora esta propuesta y su precio (desde 550 €, IVA incluido)</a></div>
 <header><div class="wrap"><a class="logo" href="#"><i>{c['logo_mark']}</i><span>{c['logo_name']}<small>{c['logo_sub']}</small></span></a><nav>{nav}</nav><a class="btn btn-a" href="#" data-open-bot="{c['bot_cta']}">{c['header_cta']}</a></div></header>
 <section class="hero"><div class="wrap hgrid"><div><span class="kick">{c['kick']}</span><h1>{c['h1']}</h1><p class="lead">{c['lead']}</p><div class="cta">{c['hero_cta']}</div></div><div class="facts">{facts}</div></div></section>
 <div class="ticker"><div>{c['ticker']} {c['ticker']}&nbsp;</div></div>
@@ -61,7 +61,7 @@ page=f"""<!DOCTYPE html>
 <section class="calc" id="calculadora"><div class="wrap"><div><span class="lab" style="color:var(--hi)">{c['calc_lab']}</span><h2>{c['calc_h2']}</h2><p class="intro">{c['calc_intro']}</p><p style="opacity:.6;font-size:14px">{c['calc_biz']}</p></div><div class="cbox">{c['calc_html']}</div></div></section>
 <section id="porque"><div class="wrap"><div class="sh"><div><span class="lab">Por qué nosotros</span><h2>{c['why_h2']}</h2></div></div><div class="why">{why}</div><div style="margin-top:56px"><span class="lab">Dónde trabajamos</span><div class="zones">{zones}</div></div></div></section>
 <section class="ct" id="contacto"><div class="wrap"><div><span class="lab" style="color:#fff;opacity:.8">Contacto</span><h2>{c['ct_h2']}</h2></div><div><div class="d">{c['ct_d']}</div><div class="cta" style="margin-top:20px">{c['ct_cta']}</div></div></div></section>
-<footer><div class="wrap">Propuesta conceptual de rediseño preparada por Hoijtink Digital. Diseño y textos propios; {c['fuentes']}, a validar antes de publicar. Los precios de la calculadora son de ejemplo. No es la web oficial de la empresa. · <a href="propuesta.html">Qué mejora esta propuesta</a></div></footer>
+<footer><div class="wrap">Propuesta conceptual de rediseño preparada por Hoijtink Digital. Diseño y textos propios; {c['fuentes']}, a validar antes de publicar. {c.get('calc_note','Los precios de la calculadora son de ejemplo.')} No es la web oficial de la empresa. · <a href="propuesta.html">Qué mejora esta propuesta</a></div></footer>
 <script>
 const fmt=n=>(Math.round(n/10)*10).toLocaleString('es-ES');
 function pick(box,cb){{box.onclick=e=>{{const b=e.target.closest('button');if(!b)return;box.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cb(b);calc()}}}}

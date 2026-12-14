@@ -18,16 +18,18 @@ table{{width:100%;border-collapse:collapse}}td,th{{padding:10px;border-bottom:1p
 .price{{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}}.p{{background:#fff;border:1px solid #e1e7ee;border-radius:18px;padding:22px}}.p.rec{{border:2px solid {c}}}.p b{{font:700 32px 'Space Grotesk'}}.p small{{color:#5b6b80}}
 .note{{background:#fff8e6;border:1px solid #ffd98a;border-radius:14px;padding:18px;font-size:14.5px;margin:26px 0}}
 footer{{color:#5b6b80;font-size:13px;padding:30px 0 60px}}
-@media(max-width:760px){{.grid,.price{{grid-template-columns:1fr}}}}</style></head><body>
+@media(max-width:760px){{.grid,.price{{grid-template-columns:1fr}}table,tbody,tr,td{{display:block;width:100%}}tr:first-child{{display:none}}tr{{border-bottom:1px solid #e1e7ee;padding:10px 0}}td{{border:0;padding:3px 0}}td:nth-child(3){{color:#5b6b80;font-size:14px}}}}
+.cta2{{background:#0b1d33;color:#fff;border-radius:18px;padding:26px;margin:30px 0 0}}.cta2 h2{{font:700 22px 'Space Grotesk';margin:0 0 6px}}.cta2 a{{color:#fff}}</style></head><body>
 <div class="concept">⚠️ Propuesta conceptual de Hoijtink Digital — no es la web oficial de {E(d['empresa'])}.</div>
 <header><div class="wrap"><small>Propuesta de Hoijtink Digital · {E(d['fecha'])}</small><h1>Qué mejora esta propuesta para {E(d['empresa'])}</h1><p>{d['resumen']}</p><a class="btn" href="index.html">Ver la demo →</a></div></header>
 <div class="wrap">
 <div class="grid"><div class="card bad"><h2>Situación de la web actual</h2><ul>{li(d['actual'])}</ul><small style="color:#5b6b80">{d['fuente_actual']}</small></div>
 <div class="card good"><h2>Qué resuelve esta demo</h2><ul>{li(d['mejora'])}</ul></div></div>
-<div class="card"><h2>Funciones de IA y automatización incluidas</h2><table><tr><th>Función</th><th>Qué aporta al negocio</th><th>Estado en la demo</th></tr>{''.join(f'<tr><td><b>{a}</b></td><td>{b}</td><td>{s}</td></tr>' for a,b,s in d['funciones'])}</table></div>
+<div class="card"><h2>Funciones incluidas en la demo</h2><table><tr><th>Función</th><th>Qué aporta al negocio</th><th>Estado en la demo</th></tr>{''.join(f'<tr><td><b>{a}</b></td><td>{b}</td><td>{s}</td></tr>' for a,b,s in d['funciones'])}</table></div>
 <div class="note"><b>Pendiente de confirmar con la empresa antes de publicar:</b><ul>{li(d['pendiente'])}</ul></div>
 <h2 style="font:700 26px 'Space Grotesk'">Inversión orientativa</h2>
 <div class="price">{''.join(f'<div class="p{" rec" if i==1 else ""}"><small>{n}</small><br><b>{p}</b><p>{t}</p></div>' for i,(n,p,t) in enumerate(d['precios']))}</div>
 <p style="margin:16px 0 4px"><b>Precios con IVA incluido. Precio fundador (−20 %) para los primeros clientes.</b></p><p style="margin:0;color:#5b6b80">Mantenimiento mensual opcional: 29 €/mes, IVA incluido (hosting, renovación del dominio y cambios pequeños)</p>
-<footer>Datos tomados de fuentes públicas indicadas; las cifras de la auditoría dependen de la máquina que mide. Esta página no está publicada ni indexada.</footer></div></body></html>"""
+<div class="cta2"><h2>¿Hablamos?</h2><p style="margin:0 0 14px;color:#c3d0de">Responda a nuestro correo o escriba a <a href="mailto:hoijtinkjr@gmail.com">hoijtinkjr@gmail.com</a> y le explicamos la propuesta sin compromiso.</p><a class="btn" style="margin-top:0" href="index.html">Ver la demo →</a></div>
+<footer>Datos tomados de fuentes públicas indicadas; las cifras de la auditoría dependen de la máquina que mide. Página de demostración sin indexar en buscadores (noindex).</footer></div></body></html>"""
 open(os.path.join(os.path.dirname(sys.argv[1]),"propuesta.html"),"w",encoding="utf-8").write(page); print("ok")
