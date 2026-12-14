@@ -50,17 +50,17 @@
  "precios": [
   [
    "Entrada",
-   "690 €",
+   "<s>690 €</s> 550 €",
    "Web de una página con calculadora y asistente básico"
   ],
   [
    "Recomendado",
-   "1.490 €",
+   "<s>1.490 €</s> 1.190 €",
    "Web completa por servicio, calculadora, asistente con avisos al móvil y SEO local"
   ],
   [
    "Premium",
-   "2.900 €",
+   "<s>2.900 €</s> 2.320 €",
    "Todo lo anterior + asistente con IA, panel de solicitudes e integración con WhatsApp Business"
   ]
  ]

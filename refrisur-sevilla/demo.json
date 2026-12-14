@@ -1,0 +1,136 @@
+{
+ "empresa": "Refrisur",
+ "theme": {
+  "hero": "light",
+  "ink": "#0d1b2a",
+  "ink2": "#1b2d42",
+  "bg": "#fff",
+  "soft": "#eef4fb",
+  "acc": "#d9480f",
+  "accd": "#b03a0b",
+  "hi": "#ffd43b",
+  "mut": "#566577",
+  "line": "#dde5ee",
+  "radius": "14px",
+  "head": "'Space Grotesk'",
+  "body": "Manrope",
+  "h1w": "700"
+ },
+ "logo_mark": "R",
+ "logo_name": "Refrisur",
+ "logo_sub": "Aire acondicionado y calefacción · Sevilla",
+ "nav": [
+  [
+   "servicios",
+   "Servicios"
+  ],
+  [
+   "calculadora",
+   "Precio cerrado"
+  ],
+  [
+   "porque",
+   "Por qué Refrisur"
+  ],
+  [
+   "contacto",
+   "Contacto"
+  ]
+ ],
+ "bot_cta": "Quiero presupuesto",
+ "header_cta": "Pedir presupuesto",
+ "kick": "📞 954 333 467 · L–J 9–14 h y 16–18:30 h · V 9–14:30 h",
+ "h1": "Aire acondicionado en Sevilla con <span>precio cerrado, montaje e IVA incluidos</span>.",
+ "lead": "Más de 30 años instalando y manteniendo aire acondicionado y calefacción en Sevilla. Consulte el precio de su equipo en segundos y pida su estudio sin compromiso.",
+ "hero_cta": "<a class=\"btn btn-a\" href=\"#calculadora\">Ver mi precio →</a><a class=\"btn btn-g\" href=\"tel:+34954333467\">Llamar 954 333 467</a>",
+ "facts": [
+  {
+   "n": "30+",
+   "t": "años de experiencia en Sevilla"
+  },
+  {
+   "n": "2 años",
+   "t": "de garantía total"
+  },
+  {
+   "n": "3 años",
+   "t": "de garantía del compresor · Instalación completa incluida en el precio",
+   "big": true
+  }
+ ],
+ "ticker": "Conductos y centralizados ✦ Splits ✦ Calefacción por bomba de calor ✦ Preinstalaciones ✦ Mantenimiento de empresas y particulares ✦ Energía solar ✦ Purificadores de aire ✦",
+ "svc_h2": "Instalamos, preinstalamos y mantenemos",
+ "svc_p": "Para viviendas y para naves, locales y oficinas.",
+ "services": [
+  [
+   "🌬️",
+   "Aire acondicionado centralizado",
+   "Equipos por conductos con montaje e IVA incluidos."
+  ],
+  [
+   "❄️",
+   "Splits",
+   "Equipos de pared para una o varias estancias."
+  ],
+  [
+   "🔥",
+   "Calefacción",
+   "Instalación de calefacción y bomba de calor."
+  ],
+  [
+   "📐",
+   "Preinstalaciones y proyectos",
+   "Conductos y proyectos de climatización."
+  ],
+  [
+   "🛠️",
+   "Mantenimiento",
+   "Revisiones para empresas y particulares."
+  ],
+  [
+   "☀️",
+   "Energía solar",
+   "Proyectos y sistemas fotovoltaicos."
+  ]
+ ],
+ "calc_lab": "Precio cerrado",
+ "calc_h2": "¿Cuánto cuesta su aire acondicionado por conductos?",
+ "calc_intro": "Elija marca y tamaño de vivienda y vea el precio de oferta publicado por Refrisur, con montaje e IVA incluidos.",
+ "calc_biz": "Para la empresa: la tabla de ofertas que hoy está en una página interna se convierte en una herramienta que capta solicitudes con el equipo ya elegido.",
+ "calc_html": "<label>Marca</label><div class=\"opts\" id=\"mar\"><button class=\"on\" data-v=\"General\">General</button><button data-v=\"Fujitsu\">Fujitsu</button><button data-v=\"Toshiba\">Toshiba</button><button data-v=\"Daitsu\">Daitsu (wifi)</button></div><label>Vivienda</label><div class=\"opts\" id=\"dor\"><button class=\"on\" data-v=\"0\">2–3 dormitorios</button><button data-v=\"1\">3 dormitorios</button><button data-v=\"2\">4 dormitorios</button><button data-v=\"3\">5 dormitorios</button></div><div class=\"res\"><span style=\"opacity:.6;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase\">Oferta publicada</span><div class=\"rec\" id=\"rec\">—</div><b id=\"out\">—</b><small id=\"sm\">—</small><a class=\"btn btn-h\" style=\"margin-top:18px;width:100%\" href=\"#\" id=\"toBot\">Pedir estudio sin compromiso</a></div>",
+ "calc_js": "const P={General:[['ACG 24-KA',2350],['ACG 30-KA',2900],['ACG 36-KA',3100],['ACG 45-KA',3400]],Fujitsu:[['ACY 71-KA',2450],['ACY 80-KA',3000],['ACY 100-KA',3200],['ACY 125-KA',3530]],Toshiba:[['SPA DI 80',2450],['SPA DI 90',2860],['SPA DI 110',3250],['SPA DI 140',3700]],Daitsu:[['ACD 24 K-DBS',1950],['ACD 30 K-DBS',2350],['ACD 36 K-DBS',2600],null]};let M='General',D=0;\nfunction calc(){const x=P[M][D];if(!x){rec.textContent=M+' · sin oferta para 5 dormitorios';out.textContent='Consultar';}else{rec.textContent=M+' '+x[0];out.textContent=x[1].toLocaleString('es-ES')+' €';}sm.textContent='Precios de la «Oferta invierno 2025-26» publicada en refrisur.com (consultada el 14-12-2026), montaje e IVA incluidos. A confirmar por la empresa; la instalación final depende del estudio.'}\npick(mar,b=>M=b.dataset.v);pick(dor,b=>D=+b.dataset.v);calc();",
+ "why_h2": "Lo que ya ofrecen, bien a la vista",
+ "why": [
+  [
+   "30+",
+   "Años",
+   "Instalando aire acondicionado y calefacción en Sevilla."
+  ],
+  [
+   "2+3",
+   "Garantía",
+   "2 años de garantía total y 3 años para el compresor."
+  ],
+  [
+   "✔",
+   "Todo incluido",
+   "Mano de obra, mando programable, conexionado, tuberías, aislamiento y soportes."
+  ],
+  [
+   "7",
+   "Marcas",
+   "Airwell, Carrier, Daikin, Fujitsu, General, Mitsubishi y Toshiba."
+  ]
+ ],
+ "zones": [
+  "Sevilla",
+  "Residencial",
+  "Naves, locales y oficinas"
+ ],
+ "ct_h2": "Pida su estudio sin compromiso",
+ "ct_d": "📞 <a href='tel:+34954333467'>954 333 467</a><br>✉️ refrisur@refrisur.com<br><small>📍 Calle Condes de Bustillo, 44 · 41010 Sevilla<br>L–J 9–14 h y 16–18:30 h · V 9–14:30 h</small>",
+ "ct_cta": "<a class=\"btn btn-h\" href=\"#\" data-open-bot=\"Quiero presupuesto\">Pedir presupuesto</a><a class=\"btn btn-g\" href=\"#\" data-open-bot=\"Mantenimiento\">Solicitar mantenimiento</a>",
+ "extra_css": "",
+ "fuentes": "servicios, ofertas y precios, garantías, marcas, horario y datos de contacto tomados de la web pública actual de Refrisur (refrisur.com, consultada el 14-12-2026); correo tomado de su página pública de Facebook",
+ "bot_js": "{brand:'Refrisur',botName:'Asistente Refrisur',avatar:'❄',subtitle:'Presupuestos, mantenimiento y averías',accent:'#d9480f',accentText:'#fff',headBg:'#0d1b2a',headText:'#fff',quickText:'#d9480f',font:\"Manrope,system-ui,sans-serif\",launchLabel:'¿Le ayudo?',\ngreeting:['¡Hola! Soy el asistente de Refrisur.','Le preparo una solicitud de presupuesto, apunto un mantenimiento o registro una avería. ¿Qué necesita?'],\nquick:['Quiero presupuesto','Mantenimiento','Tengo una avería','Horario'],\nquickMap:{'Quiero presupuesto':'pres','Mantenimiento':'mant','Tengo una avería':'av','Horario':'horario'},\nintents:[{id:'pres',k:['presupuesto','precio','oferta','instalar','nuevo','conductos','split','cuanto'],flow:'pres'},\n{id:'av',k:['averia','no enfria','no funciona','gotea','ruido','reparar','roto'],flow:'av'},\n{id:'mant',k:['mantenimiento','revision','limpieza'],flow:'mant'},\n{id:'horario',k:['horario','abierto','hora','viernes'],a:'Lunes a jueves de 9 a 14 h y de 16 a 18:30 h. Viernes de 9 a 14:30 h.'},\n{id:'gar',k:['garantia'],a:'2 años de garantía total y 3 años para el compresor.'},\n{id:'incl',k:['incluye','incluido','montaje','iva'],a:'Los precios de oferta incluyen montaje e IVA: mano de obra, mando programable, conexionado eléctrico, tuberías frigoríficas, aislamiento y soportes.'},\n{id:'solar',k:['solar','placas','fotovolt'],a:'También hacemos proyectos y sistemas de energía solar. Le preparo una solicitud.',quick:['Quiero presupuesto']},\n{id:'contacto',k:['telefono','email','direccion','donde','contacto'],a:['📞 954 333 467','✉️ refrisur@refrisur.com','📍 Calle Condes de Bustillo, 44 · Sevilla']},\n{id:'gracias',k:['gracias','perfecto','vale'],a:'¡A usted!'}],\nflows:{pres:{intro:'Perfecto, 4 preguntas.',steps:[{field:'tipo',q:'¿Qué busca?',options:['Conductos / centralizado','Split','Calefacción','No lo sé']},{field:'viv',q:'¿Para?',options:['Vivienda 2–3 dorm.','Vivienda 4–5 dorm.','Local / oficina / nave']},{field:'nombre',q:'¿Su nombre?'},{field:'tel',q:'¿Teléfono?',validate:(t)=>t.replace(/\\\\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],\ndone:(d)=>({msgs:['Gracias, '+d.nombre.split(' ')[0]+'. Le llamaremos para el estudio sin compromiso.'],card:{title:'Solicitud de presupuesto',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Tipo',d.tipo],['Para',d.viv]],note:'Demostración: no se ha enviado nada.'}})},\nmant:{intro:'Le apunto para mantenimiento.',steps:[{field:'para',q:'¿Para?',options:['Particular','Empresa']},{field:'n',q:'¿Cuántos equipos?',options:['1','2-3','4 o más']},{field:'nombre',q:'¿Su nombre?'},{field:'tel',q:'¿Teléfono?',validate:(t)=>t.replace(/\\\\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],\ndone:(d)=>({msgs:['Hecho, '+d.nombre.split(' ')[0]+'. Le contactaremos para programar la revisión.'],card:{title:'Solicitud de mantenimiento',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Para',d.para],['Equipos',d.n]],note:'Demostración: no se ha enviado nada.'}})},\nav:{intro:'Registramos la avería.',steps:[{field:'eq',q:'¿Qué equipo?',options:['Conductos','Split','Calefacción']},{field:'pb',q:'¿Qué le pasa?',options:['No enfría / no calienta','Gotea','Hace ruido','No enciende']},{field:'nombre',q:'¿Su nombre?'},{field:'tel',q:'¿Teléfono?',validate:(t)=>t.replace(/\\\\D/g,'').length<9?'Necesito 9 dígitos para que podamos llamarle.':null}],\ndone:(d)=>({msgs:['Aviso registrado, '+d.nombre.split(' ')[0]+'. Le llamaremos en horario de atención.'],card:{title:'Aviso de avería',rows:[['Cliente',d.nombre],['Teléfono',d.tel],['Equipo',d.eq],['Problema',d.pb]],note:'Demostración: no se ha enviado nada.'}})}},\nfallback:['No le he entendido del todo.','Puedo preparar un presupuesto, un mantenimiento o registrar una avería.'],fallbackQuick:['Quiero presupuesto','Tengo una avería']}"
+}

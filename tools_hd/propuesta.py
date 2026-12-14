@@ -28,5 +28,6 @@ footer{{color:#5b6b80;font-size:13px;padding:30px 0 60px}}
 <div class="note"><b>Pendiente de confirmar con la empresa antes de publicar:</b><ul>{li(d['pendiente'])}</ul></div>
 <h2 style="font:700 26px 'Space Grotesk'">Inversión orientativa</h2>
 <div class="price">{''.join(f'<div class="p{" rec" if i==1 else ""}"><small>{n}</small><br><b>{p}</b><p>{t}</p></div>' for i,(n,p,t) in enumerate(d['precios']))}</div>
+<p style="margin:16px 0 4px"><b>Precios con IVA incluido. Precio fundador (−20 %) para los primeros clientes.</b></p><p style="margin:0;color:#5b6b80">Mantenimiento mensual opcional: 29 €/mes, IVA incluido (hosting, renovación del dominio y cambios pequeños)</p>
 <footer>Datos tomados de fuentes públicas indicadas; las cifras de la auditoría dependen de la máquina que mide. Esta página no está publicada ni indexada.</footer></div></body></html>"""
 open(os.path.join(os.path.dirname(sys.argv[1]),"propuesta.html"),"w",encoding="utf-8").write(page); print("ok")
