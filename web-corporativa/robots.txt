@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://markhoijtink14-web.github.io/propuestas-hoijtink/web-corporativa/sitemap.xml
+# Nota: los buscadores solo leen robots.txt en la raíz del dominio; este archivo sirve si la web se publica en su propio dominio.
