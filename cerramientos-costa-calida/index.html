@@ -238,7 +238,7 @@ footer b{color:#d9d0c6}
     <figure class="w" data-src="https://de.cdn-website.com/b7f449114ec54e108d761b485190a299/DESKTOP/jpg/cerramientos-costa-calida-s-l-trabajos-2.jpg"><figcaption>Restaurante con cortina de cristal</figcaption></figure>
   </div>
 </div></section>
-<div class="lb" id="lb"><img alt=""><p></p></div>
+<div class="lb" id="lb"><p></p></div>
 
 <section class="tec" id="servicio"><div class="wrap">
   <div><span class="lab">Servicio técnico oficial</span><h2>¿Ya tienes cristal<br><em>y algo no va bien?</em></h2>
@@ -307,8 +307,8 @@ pick('sys','s',v=>{S=v;$('panels').innerHTML=''});pick('uso','u',v=>U=v);
 $('ml').oninput=draw;$('op').oninput=draw;draw();
 document.querySelectorAll('[data-sys]').forEach(a=>a.addEventListener('click',()=>{const b=document.querySelector('#sys [data-s="'+a.dataset.sys+'"]');b&&b.click()}));
 $('toBot').onclick=e=>{e.preventDefault();window.SIM={sistema:SYS[S].n,uso:U,ml:$('ml').value};HDBot.open();setTimeout(()=>HDBot.send('Quiero un presupuesto'),700)};
-document.querySelectorAll('#gal figure').forEach(f=>{f.style.backgroundImage="url('"+f.dataset.src+"')";f.onclick=()=>{const lb=$('lb');lb.querySelector('img').src=f.dataset.src;lb.querySelector('p').textContent=f.textContent;lb.classList.add('on')}});
-$('lb').onclick=()=>$('lb').classList.remove('on');
+document.querySelectorAll('#gal figure').forEach(f=>{f.style.backgroundImage="url('"+f.dataset.src+"')";f.onclick=()=>{const lb=$('lb');let img=lb.querySelector('img');if(!img){img=document.createElement('img');lb.insertBefore(img,lb.firstChild)}img.alt=f.textContent;img.src=f.dataset.src;lb.querySelector('p').textContent=f.textContent;lb.classList.add('on')}});
+$('lb').onclick=()=>{const lb=$('lb');lb.classList.remove('on');const img=lb.querySelector('img');if(img)img.remove()};
 $('send').onclick=()=>{$('ok').style.display='block'};
 </script>
 <script>
