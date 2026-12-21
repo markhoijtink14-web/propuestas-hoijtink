@@ -49,19 +49,19 @@
  ],
  "precios": [
   [
-   "Entrada",
-   "<s>690 €</s> 550 €",
-   "Web de una página con calculadora y asistente básico"
+   "Solo web",
+   "350 € <small>+ IVA</small>",
+   "Web a medida con alcance cerrado (1–2 rondas de cambios). Mantenimiento opcional: 29 €/mes (1er mes gratis)."
   ],
   [
-   "Recomendado",
-   "<s>1.490 €</s> 1.190 €",
-   "Web completa por servicio, calculadora, asistente con avisos al móvil y SEO local"
+   "Web + Chatbot IA",
+   "550 € <small>+ IVA</small>",
+   "Web completa + Chatbot IA entrenado con tu negocio. Cuota mensual: 49 €/mes (1er mes gratis, con tope de mensajes)."
   ],
   [
-   "Premium",
-   "<s>2.900 €</s> 2.320 €",
-   "Todo lo anterior + asistente con IA, panel de solicitudes e integración con WhatsApp Business"
+   "Full Equip",
+   "690 € <small>+ IVA</small>",
+   "Web + Chatbot IA + Google Business Profile optimizado, sistema de reseñas, botón/leads directos a WhatsApp y SEO local básico. 49 €/mes (1er mes gratis, con tope de mensajes)."
   ]
  ]
 }

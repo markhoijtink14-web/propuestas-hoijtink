@@ -7,13 +7,13 @@ I={"web":'<path d="M3 5h18v14H3z"/><path d="M3 9h18"/>',"chat":'<path d="M21 12a
 "ai":'<path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2"/><circle cx="12" cy="12" r="3.5"/>'}
 ic=lambda k:f'<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">{I[k]}</svg></span>'
 SV=[("web","Una web que trae llamadas","Una web clara, rápida y pensada para el móvil, que explica lo que haces y pone fácil pedirte presupuesto.",
- ["Diseño propio para tu negocio, sin plantillas","Calculadora o presupuestador si tu sector lo pide","Aparecer en Google en tu zona","Cada solicitud te llega al momento"],"Desde 550 €, IVA incluido","Web"),
+ ["Diseño propio para tu negocio, sin plantillas","Calculadora o presupuestador si tu sector lo pide","Aparecer en Google en tu zona","Cada solicitud te llega al momento"],"Desde 350 € + IVA","Web"),
 ("chat","Un asistente que atiende por ti","Responde lo de siempre (horarios, precios orientativos, zonas) y, cuando alguien necesita algo, te deja su ficha lista para llamar.",
- ["Atiende a cualquier hora, también en fines de semana","Distingue una urgencia de un presupuesto","Te avisa por correo o WhatsApp","Lo puedes probar en esta misma web"],"Incluido desde el plan Entrada","Asistente"),
+ ["Atiende a cualquier hora, también en fines de semana","Distingue una urgencia de un presupuesto","Te avisa por correo o WhatsApp","Lo puedes probar en esta misma web"],"Incluido desde Web + Chatbot IA","Asistente"),
 ("auto","Menos papeleo repetido","Los avisos, presupuestos y recordatorios que hoy haces a mano salen solos, sin que tengas que aprender ningún programa.",
  ["Avisos automáticos cuando entra una solicitud","Respuestas de confirmación al cliente","Recordatorios de citas y revisiones","Datos ordenados en una hoja o en tu agenda"],"Presupuesto según tu caso","Automatización"),
 ("ai","IA, solo donde te ahorre tiempo","Un asistente con IA que conoce tus servicios y responde preguntas abiertas, con límites claros. Si en tu caso no compensa, te lo decimos.",
- ["Aprende de la información de tu negocio","No inventa precios ni promete lo que no haces","Pasa la conversación a una persona cuando hace falta","Te explicamos el coste de uso antes de empezar"],"Incluido en el plan Premium","IA")]
+ ["Aprende de la información de tu negocio","No inventa precios ni promete lo que no haces","Pasa la conversación a una persona cuando hace falta","Te explicamos el coste de uso antes de empezar"],"Incluido en Web + Chatbot IA y Full Equip","IA")]
 PJ=[("climatizaciones-malaga-2000","Climatizaciones Málaga 2000","Climatización","Asesor que recomienda el equipo según la vivienda y asistente que registra averías."),
 ("yanez-electricidad-granada","Yáñez Electricidad","Electricidad","Calculadora de cargador para coche eléctrico y flujo de urgencias con consejos de seguridad."),
 ("fontaneria-arcega-zaragoza","Fontanería Arcega","Fontanería","Aviso de avería en un minuto, con prioridad si sale agua, y calculadora de cuotas."),
@@ -25,14 +25,14 @@ SE=[("❄️","Climatización","Averías en verano y presupuestos de equipos.","
 ("🔧","Fontanería","Fugas que no pueden esperar.","../fontaneria-arcega-zaragoza/"),("🏗️","Reformas","Presupuestos con medidas y fotos.","../afp-reformas-zaragoza/"),
 ("🍽️","Restaurantes","Reservas sin coger el teléfono en plena comida.",None),("🦷","Clínicas","Citas y dudas sin saturar la recepción.","../clinica-dental-test-lugo/"),
 ("🏠","Inmobiliarias","Visitas con compradores que encajan.",None),("🛍️","Comercios","Horarios, stock y pedidos, respondidos.","../toldos-frutos/"),("💼","Servicios profesionales","Primeras consultas ordenadas.","../gestoria-esparza-logrono/")]
-PL=[("Entrada","690 €","550 €","Para empezar con buen pie.",["Web de una página","Calculadora o presupuestador","Asistente básico","Formulario conectado a tu correo"],False),
-("Recomendado","1.490 €","1.190 €","Para captar clientes cada semana.",["Web completa, una página por servicio","Calculadora y asistente con avisos al móvil","SEO local para tu zona","Todo lo del plan Entrada"],True),
-("Premium","2.900 €","2.320 €","Para atender y organizarte sin esfuerzo.",["Asistente con IA","Panel con tus solicitudes","Integración con WhatsApp Business","Todo lo del plan Recomendado"],False)]
+PL=[("Solo web","","350 €","Alcance cerrado, 1–2 rondas de cambios.",["Web clara y rápida pensada para móvil","Calculadora o presupuestador","Formulario conectado a tu correo","Mantenimiento opcional: 29 €/mes (1er mes gratis)"],False),
+("Web + Chatbot IA","","550 €","49 €/mes (1er mes gratis, con tope de mensajes).",["Todo lo del plan Solo web","Chatbot con IA entrenado con tu negocio","Avisos de solicitudes al instante","1er mes de mantenimiento e IA gratis"],True),
+("Full Equip","","690 €","49 €/mes (1er mes gratis, con tope de mensajes).",["Web + Chatbot IA","Google Business Profile optimizado y sistema de reseñas","Botón y leads directos a WhatsApp","SEO local básico"],False)]
 FAQ=[("¿Pago algo por la demo?","No te comprometes a nada. Te enseñamos cómo quedaría tu web y, si te convence, hablamos de precio y plazos."),
-("¿Cuánto cuesta?","Las webs empiezan en 550 € con IVA incluido (precio fundador, −20 %, para los primeros clientes). Antes de empezar te damos un precio cerrado."),
+("¿Cuánto cuesta?","Solo web desde 350 € + IVA (mantenimiento opcional 29 €/mes), Web + Chatbot IA por 550 € + IVA (49 €/mes) y Full Equip por 690 € + IVA (49 €/mes). Todos con el 1er mes gratis y precio cerrado antes de empezar."),
 ("¿Cuánto se tarda?","Depende de lo que necesites. Te damos el plazo por escrito antes de empezar."),
 ("¿Tengo que saber de tecnología?","No. Nosotros lo montamos y te lo dejamos funcionando. Si quieres cambiar algo, nos escribes."),
-("¿Y después de publicar?","Puedes encargarte tú o contratar el mantenimiento opcional: 29 €/mes con IVA, que incluye hosting, renovación del dominio y cambios pequeños."),
+("¿Y después de publicar?","En Solo web el mantenimiento es opcional (29 €/mes + IVA, 1er mes gratis). En Web + Chatbot IA y Full Equip la cuota mensual es de 49 €/mes + IVA (1er mes gratis, con tope de mensajes) e incluye hosting, mantenimiento y soporte del asistente."),
 ("¿La IA puede decir cosas que no debe?","La configuramos con la información de tu negocio y con límites: no da precios cerrados ni promete lo que no haces, y pasa a una persona cuando hace falta.")]
 NEEDS=["Web nueva","Mejorar mi web","Asistente o chatbot","Automatizar tareas","No lo sé todavía"]
 
@@ -42,7 +42,7 @@ pj="".join(f'''<article class="p rv"><div class="th"><img src="img/{d}.webp" alt
 <div class="bd"><span class="sec">{E(s)}</span><h3>{E(n)}</h3><p>{E(t)}</p><a class="btn btn-g btn-s" href="../{d}/" target="_blank" rel="noopener">Probar la demo <span aria-hidden="true">↗</span><span class="hp"> (se abre en otra pestaña)</span></a></div></article>''' for d,n,s,t in PJ)
 more=", ".join(f'<a class="lk" href="../{d}/" target="_blank" rel="noopener">{E(t)}</a>' for d,t in MORE)
 se="".join(f'<div class="sc rv"><h3><span aria-hidden="true">{e}</span>{E(n)}</h3><p>{E(p)}</p>'+(f'<a href="{u}" target="_blank" rel="noopener">Ver un ejemplo →</a>' if u else '<a href="#contacto" data-need="No lo sé todavía">Cuéntanos tu caso →</a>')+'</div>' for e,n,p,u in SE)
-pl="".join(f'''<div class="pl rv{" rec" if r else ""}"><h3>{E(n)}</h3><div class="amt"><s>{o}</s>{p}</div><small>IVA incluido · {E(t)}</small><ul>{"".join(f"<li>{E(x)}</li>" for x in fs)}</ul>
+pl="".join(f'''<div class="pl rv{" rec" if r else ""}"><h3>{E(n)}</h3><div class="amt">{f"<s>{o}</s>" if o else ""}{p}</div><small>+ IVA · {E(t)}</small><ul>{"".join(f"<li>{E(x)}</li>" for x in fs)}</ul>
 <a class="btn {"btn-p" if r else "btn-g"}" href="#contacto" data-need="{"Web nueva"}">Pide tu demo</a></div>''' for n,o,p,t,fs,r in PL)
 faq="".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q,a in FAQ)
 needs="".join(f'<label><input type="radio" name="necesidad" value="{E(n)}"{" required" if i==0 else ""}><span>{E(n)}</span></label>' for i,n in enumerate(NEEDS))
@@ -50,7 +50,7 @@ U="https://markhoijtink14-web.github.io/propuestas-hoijtink/web-corporativa/"
 page=f'''<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hoijtink Digital · Webs y asistentes para autónomos y pymes</title>
-<meta name="description" content="Webs, asistentes y automatizaciones para autónomos y pymes. Te enseñamos tu web funcionando antes de que decidas. Desde 550 € con IVA.">
+<meta name="description" content="Webs, asistentes y automatizaciones para autónomos y pymes. Te enseñamos tu web funcionando antes de que decidas. Desde 350 € + IVA.">
 <link rel="canonical" href="{U}"><meta name="robots" content="index, follow"><meta name="theme-color" content="#0E3B3D">
 <meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Hoijtink Digital">
 <meta property="og:title" content="Hoijtink Digital · Tu web, trabajando para tu negocio"><meta property="og:description" content="Webs, asistentes y automatizaciones para autónomos y pymes. Pide tu demo sin compromiso.">
@@ -68,7 +68,7 @@ page=f'''<!DOCTYPE html>
 <h1>Tu web, trabajando para tu negocio. <em>También cuando tú no puedes coger el teléfono.</em></h1>
 <p class="lead">Hacemos webs, asistentes y automatizaciones para autónomos y pymes. Antes de que decidas nada, te enseñamos tu web funcionando.</p>
 <div class="cta"><a class="btn btn-p" href="#contacto">Pide tu demo sin compromiso</a><a class="btn btn-g" href="#ejemplos">Ver ejemplos</a></div>
-<div class="trust"><span>Precios con IVA desde 550 €</span><span>Demo antes de decidir</span><span>Trato directo, sin intermediarios</span></div></div>
+<div class="trust"><span>Desde 350 € + IVA</span><span>Demo antes de decidir</span><span>Trato directo, sin intermediarios</span></div></div>
 <div class="shot"><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="img/climatizaciones-malaga-2000.webp" alt="Demo de web para una empresa de climatización con asesor de equipos" width="720" height="450" fetchpriority="high"></div>
 <div class="badge"><b>Ejemplo de demo</b>Así le enseñamos su web a una empresa de climatización de Málaga.</div></div></div></section>
 
@@ -101,9 +101,9 @@ page=f'''<!DOCTYPE html>
 <div class="st rv"><h3>Te acompañamos</h3><p>Te enseñamos a usarlo y, si quieres, nos ocupamos del mantenimiento.</p></div></div></div></section>
 
 <section class="sand" id="precios"><div class="wrap">
-<div class="sh rv"><span class="lab">Precios</span><h2>Precios claros, con IVA incluido.</h2><p>Precio fundador (−20 %) para los primeros clientes. Antes de empezar te damos un precio cerrado.</p></div>
+<div class="sh rv"><span class="lab">Precios</span><h2>Precios claros, sin sorpresas.</h2><p>Tarifa única para pymes y negocios locales (+ IVA). Primer mes de cuota mensual gratis.</p></div>
 <div class="price">{pl}</div>
-<p class="pnote">Mantenimiento opcional: 29 €/mes, IVA incluido (hosting, renovación del dominio y cambios pequeños).</p></div></section>
+<p class="pnote">Todos los precios son + IVA. Solo web incluye alcance cerrado (1–2 rondas de cambios) y mantenimiento opcional de 29 €/mes (1er mes gratis). Web + Chatbot IA y Full Equip incluyen 49 €/mes (1er mes gratis, con tope de mensajes).</p></div></section>
 
 <section id="faq"><div class="wrap"><div class="sh rv"><span class="lab">Preguntas frecuentes</span><h2>Lo que nos suelen preguntar.</h2></div><div class="faq rv">{faq}</div></div></section>
 

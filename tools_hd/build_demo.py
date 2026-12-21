@@ -53,7 +53,7 @@ nav="".join(f'<a href="#{a}">{b}</a>' for a,b in c["nav"])
 page=f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
 <title>Propuesta de rediseño · {E(c['empresa'])} (demo)</title><link rel="stylesheet" href="../assets/fonts/fonts.css"><style>{css}{c.get('extra_css','')}</style></head><body>
-<div class="concept">🔎 Propuesta conceptual de rediseño preparada por Hoijtink Digital para {E(c['empresa'])}. No es la web oficial de la empresa. · <a href="propuesta.html">Ver qué mejora esta propuesta y su precio (desde 550 €, IVA incluido)</a></div>
+<div class="concept">🔎 Propuesta conceptual de rediseño preparada por Hoijtink Digital para {E(c['empresa'])}. No es la web oficial de la empresa. · <a href="propuesta.html">Ver qué mejora esta propuesta y su precio (desde 350 € + IVA)</a></div>
 <header><div class="wrap"><a class="logo" href="#"><i>{c['logo_mark']}</i><span>{c['logo_name']}<small>{c['logo_sub']}</small></span></a><nav>{nav}</nav><a class="btn btn-a" href="#" data-open-bot="{c['bot_cta']}">{c['header_cta']}</a></div></header>
 <section class="hero"><div class="wrap hgrid"><div><span class="kick">{c['kick']}</span><h1>{c['h1']}</h1><p class="lead">{c['lead']}</p><div class="cta">{c['hero_cta']}</div></div><div class="facts">{facts}</div></div></section>
 <div class="ticker"><div>{c['ticker']} {c['ticker']}&nbsp;</div></div>

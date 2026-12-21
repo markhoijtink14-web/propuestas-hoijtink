@@ -11,7 +11,7 @@ greeting:["¡Hola! 👋 Soy el asistente de Hoijtink Digital.","Puedo prepararte
 quick:["Quiero una demo","Precios","Ver ejemplos","Hablar con una persona"],
 quickMap:{"Quiero una demo":"demo","Precios":"precios","Ver ejemplos":"ejemplos","Hablar con una persona":"persona"},
 intents:[{id:"demo",k:["demo","presupuesto","web","quiero","empezar","contratar"],flow:"demo"},
-{id:"precios",k:["precio","cuesta","coste","cuanto","tarifa","iva"],a:["Las webs empiezan en 550 € con IVA (precio fundador). El plan más elegido son 1.190 € y el Premium, con IA, 2.320 €.","El mantenimiento es opcional: 29 €/mes."],quick:["Quiero una demo","Ver ejemplos"]},
+{id:"precios",k:["precio","cuesta","coste","cuanto","tarifa","iva"],a:["Tenemos 3 planes (+ IVA): Solo web por 350 € (mantenimiento opcional 29 €/mes), Web + Chatbot IA por 550 € (49 €/mes) y Full Equip por 690 € (49 €/mes).","Todos incluyen el 1er mes gratis. Full Equip añade Google Business Profile, sistema de reseñas, WhatsApp y SEO local básico."],quick:["Quiero una demo","Ver ejemplos"]},
 {id:"ejemplos",k:["ejemplo","demos","proyecto","ver"],a:'Tienes demos de climatización, electricidad, fontanería, aluminio y reformas en la sección <a href="#ejemplos">Ejemplos</a>. Puedes abrirlas y probarlas.',quick:["Quiero una demo"]},
 {id:"persona",k:["persona","llamar","telefono","hablar","humano"],a:tel?"Llámanos al "+tel+" o déjame tus datos y te llamamos.":"Déjame tus datos y te contactamos.",quick:["Quiero una demo"]},
 {id:"ia",k:["ia","inteligencia","chatgpt","chatbot","asistente"],a:"Montamos asistentes como este en tu web. Si quieres IA generativa, te explicamos antes el coste de uso.",quick:["Quiero una demo","Precios"]},

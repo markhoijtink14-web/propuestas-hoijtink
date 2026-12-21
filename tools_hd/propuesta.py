@@ -29,7 +29,7 @@ footer{{color:#5b6b80;font-size:13px;padding:30px 0 60px}}
 <div class="note"><b>Pendiente de confirmar con la empresa antes de publicar:</b><ul>{li(d['pendiente'])}</ul></div>
 <h2 style="font:700 26px 'Space Grotesk'">Inversión orientativa</h2>
 <div class="price">{''.join(f'<div class="p{" rec" if i==1 else ""}"><small>{n}</small><br><b>{p}</b><p>{t}</p></div>' for i,(n,p,t) in enumerate(d['precios']))}</div>
-<p style="margin:16px 0 4px"><b>Precios con IVA incluido. Precio fundador (−20 %) para los primeros clientes.</b></p><p style="margin:0;color:#5b6b80">Mantenimiento mensual opcional: 29 €/mes, IVA incluido (hosting, renovación del dominio y cambios pequeños)</p>
+<p style="margin:16px 0 4px"><b>Precios + IVA · 1er mes gratis en todas las cuotas mensuales.</b></p><p style="margin:0;color:#5b6b80">Solo web: mantenimiento opcional 29 €/mes (alcance cerrado, 1–2 rondas de cambios). Web + Chatbot IA y Full Equip: 49 €/mes (con tope de mensajes).</p>
 <div class="cta2"><h2>¿Hablamos?</h2><p style="margin:0 0 14px;color:#c3d0de">Responda a nuestro correo o escriba a <a href="mailto:hoijtinkjr@gmail.com">hoijtinkjr@gmail.com</a> y le explicamos la propuesta sin compromiso.</p><a class="btn" style="margin-top:0" href="index.html">Ver la demo →</a></div>
 <footer>Datos tomados de fuentes públicas indicadas; las cifras de la auditoría dependen de la máquina que mide. Página de demostración sin indexar en buscadores (noindex).</footer></div></body></html>"""
 open(os.path.join(os.path.dirname(sys.argv[1]),"propuesta.html"),"w",encoding="utf-8").write(page); print("ok")
