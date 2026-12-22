@@ -70,47 +70,123 @@ function selectIndustry(key) {
 tiles.forEach(t => t.addEventListener('click', () => selectIndustry(t.dataset.industry)));
 selectIndustry('hospitality');
 
-// Interactive Design Your Own configurator
-const cfg = { layout: '1x1', frame: 'black', cover: true, box: false, blower: false, walls: false };
+// Interactive Design Your Own Photo Visualizer + Live Dimensions + Hotspots + Inline Quote Form
+const cfg = { layout: '1x1', frame: 'black', view: 'auto', cover: true, box: false, blower: false, walls: false };
 const layouts = {
-  '1x1': { cols: 1, units: 1, dims: '3 × 3 m', area: '9 m²', setup: '~10 min (1 person)' },
-  '1x2': { cols: 2, units: 2, dims: '6 × 3 m', area: '18 m²', setup: '~15–20 min' },
-  '1x3': { cols: 3, units: 3, dims: '9 × 3 m', area: '27 m²', setup: '~25 min (or faster w/ extra blowers)' },
-  '2x2': { cols: 2, units: 4, dims: '6 × 6 m', area: '36 m²', setup: '~30 min (or faster w/ extra blowers)' }
+  '1x1': { cols: 1, units: 1, w: 300, d: 300, dims: '300 × 300 × 280 cm', area: '9 m²', setup: '~10 min (1 person)' },
+  '1x2': { cols: 2, units: 2, w: 600, d: 300, dims: '600 × 300 × 280 cm', area: '18 m²', setup: '~15–20 min' },
+  '1x3': { cols: 3, units: 3, w: 900, d: 300, dims: '900 × 300 × 280 cm', area: '27 m²', setup: '~25 min (faster w/ extra blowers)' },
+  '2x2': { cols: 2, units: 4, w: 600, d: 600, dims: '600 × 600 × 280 cm', area: '36 m²', setup: '~30 min (faster w/ extra blowers)' }
 };
+
+const hotspotsData = {
+  roof: {
+    title: "150 kg High-Pressure Drop-Stitch Roof",
+    desc: "Rigid B1 flame-retardant coated drop-stitch ceiling supports up to 150 kg on top — ideal for lighting rigs, speakers, signage or even a scooter display."
+  },
+  ceiling: {
+    title: "Full-Color Interior Ceiling & Exterior Branding",
+    desc: "Adhesive satin polyester covers let you print your campaign graphics on every outer wall AND inside the ceiling, swapping covers between events."
+  },
+  arch: {
+    title: "230 cm Clear Walk-In Opening (280 cm Exterior Height)",
+    desc: "Wide architectural entry on all four sides (300 × 300 × 280 cm outer footprint) with 230 cm walk-in clearance for high-traffic events."
+  },
+  velcro: {
+    title: "Heavy-Duty Velcro Module Connection",
+    desc: "Link 2, 3 or 4 AirQ’be cubes seamlessly side-by-side into 18 m², 27 m² or 36 m² branded pavilions in minutes."
+  },
+  feet: {
+    title: "Reinforced Protective Feet & All-Surface Anchoring",
+    desc: "Built for asphalt, tarmac, grass or beach. Pair with Spirafix ground anchors on soft ground or Water Ballast Cylinders on plazas and paddocks."
+  }
+};
+
+function resolvePhoto() {
+  const box = document.getElementById('interactive-photo-box');
+  box.classList.toggle('is-blueprint', cfg.view === 'blueprint');
+  if (cfg.view === 'roof') return 'assets/img/AirQBe_loaded-1619x2048.png';
+  if (cfg.view === 'connected') return 'assets/img/visual-airqbe-connect2-scaled.jpg';
+  if (cfg.view === 'blueprint') return 'assets/img/Airqbe-drawing1.png';
+  // Auto view matches selected layout & base frame
+  if (cfg.layout !== '1x1') return 'assets/img/visual-airqbe-connect2-scaled.jpg';
+  if (cfg.frame === 'grey' && !cfg.cover) return 'assets/img/AirQBe_grey-1.jpg';
+  if (cfg.frame === 'grey') return 'assets/img/AirQBe_grey-1.jpg';
+  return 'assets/img/Cover-Full.png';
+}
 
 function renderCfg() {
   const l = layouts[cfg.layout];
   const grid = document.getElementById('cube-grid');
-  grid.style.gridTemplateColumns = `repeat(${l.cols}, 92px)`;
+  grid.style.gridTemplateColumns = `repeat(${l.cols}, 34px)`;
   grid.innerHTML = Array.from({ length: l.units }, (_, i) => `
     <div class="cube-unit ${cfg.frame === 'black' ? 'frame-black' : 'frame-grey'} ${cfg.cover ? 'branded' : ''}">
-      <span>Q'be ${i + 1}</span><small>3×3 m</small>
+      <span>Q${i + 1}</span>
     </div>
   `).join('');
+
+  const photo = document.getElementById('cfg-photo');
+  if (photo) photo.src = resolvePhoto();
+
+  document.getElementById('dim-width-badge').textContent = `WIDTH · ${l.w} cm`;
+  document.getElementById('dim-depth-badge').textContent = `DEPTH · ${l.d} cm`;
   document.getElementById('cfg-dims').textContent = l.dims;
   document.getElementById('cfg-area').textContent = l.area;
   document.getElementById('cfg-setup').textContent = l.setup;
+
   let total = l.units * 3950 + (cfg.box ? l.units * 900 : 0) + (cfg.blower ? 175 : 0);
   const quoteExtra = cfg.cover || cfg.walls;
-  document.getElementById('cfg-total').textContent = '€' + total.toLocaleString('en-US') + (quoteExtra ? ' + custom' : '');
+  const totalStr = '€' + total.toLocaleString('en-US') + (quoteExtra ? ' + custom' : '');
+  document.getElementById('cfg-total').textContent = totalStr;
+
+  const specLine = `${l.units}× AirQ’be (${cfg.layout} · ${l.dims} · ${l.area}) · ${cfg.frame === 'black' ? 'Carbon Black' : 'Light Grey'}${cfg.cover ? ' · Custom Cover' : ''}${cfg.box ? ' · Transport Box' : ''}${cfg.blower ? ' · Extra OV-10' : ''}${cfg.walls ? ' · Sidewalls/Ballast' : ''} · Est. ${totalStr}`;
+  const specRo = document.getElementById('cfg-spec-readonly');
+  if (specRo) specRo.value = specLine;
   const summary = document.getElementById('footer-config-msg');
-  if (summary) {
-    summary.value = `Setup: ${l.units}× AirQ'be (${cfg.layout}, ${l.area}), ${cfg.frame === 'black' ? 'Carbon Black' : 'Light Grey'}${cfg.cover ? ', Custom Cover' : ''}${cfg.box ? ', Transport Box' : ''}${cfg.blower ? ', Extra OV-10 Blower' : ''}${cfg.walls ? ', Sidewalls/Ballast' : ''}`;
-  }
+  if (summary) summary.value = specLine;
 }
+
 document.querySelectorAll('[data-layout]').forEach(b => b.addEventListener('click', () => {
   document.querySelectorAll('[data-layout]').forEach(x => x.classList.remove('active'));
-  b.classList.add('active'); cfg.layout = b.dataset.layout; renderCfg();
+  b.classList.add('active'); cfg.layout = b.dataset.layout; cfg.view = 'auto';
+  document.querySelectorAll('[data-view]').forEach(v => v.classList.toggle('active', v.dataset.view === 'auto'));
+  renderCfg();
 }));
 document.querySelectorAll('[data-frame]').forEach(b => b.addEventListener('click', () => {
   document.querySelectorAll('[data-frame]').forEach(x => x.classList.remove('active'));
-  b.classList.add('active'); cfg.frame = b.dataset.frame; renderCfg();
+  b.classList.add('active'); cfg.frame = b.dataset.frame; cfg.view = 'auto';
+  document.querySelectorAll('[data-view]').forEach(v => v.classList.toggle('active', v.dataset.view === 'auto'));
+  renderCfg();
+}));
+document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('[data-view]').forEach(x => x.classList.remove('active'));
+  b.classList.add('active'); cfg.view = b.dataset.view; renderCfg();
+}));
+document.querySelectorAll('[data-hs]').forEach(pin => pin.addEventListener('click', () => {
+  document.querySelectorAll('[data-hs]').forEach(p => p.classList.remove('active'));
+  pin.classList.add('active');
+  const hs = hotspotsData[pin.dataset.hs];
+  if (hs) {
+    document.getElementById('hs-title').textContent = hs.title;
+    document.getElementById('hs-desc').textContent = hs.desc;
+  }
 }));
 ['cover', 'box', 'blower', 'walls'].forEach(k => {
   const el = document.getElementById('opt-' + k);
   if (el) el.addEventListener('change', () => { cfg[k] = el.checked; renderCfg(); });
 });
+
+const cfgForm = document.getElementById('cfg-quote-form');
+const cfgStatus = document.getElementById('cfg-form-status');
+if (cfgForm) {
+  cfgForm.addEventListener('submit', e => {
+    e.preventDefault();
+    const nm = document.getElementById('cfg-name').value.trim();
+    const sec = document.getElementById('cfg-sector').value;
+    const spec = document.getElementById('cfg-spec-readonly').value;
+    cfgStatus.textContent = `✓ Thank you, ${nm}! Your ${sec} brief (${spec}) is ready for Creative Structures Breda (+31 (0)76 2100 401 · info@creativeairqbe.nl).`;
+  });
+}
 renderCfg();
 
 // Mobile menu
@@ -184,7 +260,7 @@ function appendMsg(cls, text) {
 
 function sendBotReply(userText, botText) {
   appendMsg('msg-user', userText);
-  const t = appendMsg('msg-bot msg-typing', 'AirQ'be Advisor is typing...');
+  const t = appendMsg('msg-bot msg-typing', "AirQ’be Advisor is typing...");
   setTimeout(() => {
     t.className = 'msg-bot';
     t.textContent = botText;
@@ -214,3 +290,14 @@ if (advForm && advInput) {
     sendBotReply(val, smartAnswer(val));
   });
 }
+
+const openChatCta = document.getElementById('open-chat-cta');
+if (openChatCta) openChatCta.addEventListener('click', () => {
+  if (!advBox.classList.contains('open')) toggleChat();
+});
+const cfgAskBot = document.getElementById('cfg-ask-bot');
+if (cfgAskBot) cfgAskBot.addEventListener('click', () => {
+  if (!advBox.classList.contains('open')) toggleChat();
+  const spec = document.getElementById('cfg-spec-readonly').value;
+  sendBotReply("Can you review my selected setup?", `Great choice! You configured: ${spec}. Setup takes ${layouts[cfg.layout].setup}, it is B1 flame-retardant certified for indoor & outdoor use (-20°C to +70°C), and every roof section holds up to 150 kg. Want details on custom covers or anchoring?`);
+});
