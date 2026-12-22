@@ -9,7 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="icon" type="image/svg+xml" href="assets/img/AirQbe-Logo.svg">
 </head>
 <body>
   <header class="site-header">
@@ -543,8 +544,17 @@
 
   <aside class="advisor-box" id="advisor-box" aria-label="AirQ'be quick guide">
     <div class="advisor-head">
-      <span>AirQ’be · Creative Structures</span>
-      <button id="advisor-close" type="button" aria-label="Close">×</button>
+      <div class="advisor-head-title">
+        <span class="online-dot"></span>
+        <div>
+          <strong>AirQ’be Product Specialist</strong>
+          <small>Instant answers · EN / ES</small>
+        </div>
+      </div>
+      <div class="advisor-head-btns">
+        <button id="advisor-reset" type="button" aria-label="Reset chat" title="Reset chat">↺</button>
+        <button id="advisor-close" type="button" aria-label="Close" title="Close">×</button>
+      </div>
     </div>
     <div class="advisor-log" id="advisor-log">
       <div class="msg-bot">Hello! I’m the AirQ’be Product Advisor. Ask me anything about specs, roof load, industries, custom branding, or pricing — or pick a quick topic below.</div>
@@ -563,6 +573,6 @@
     </form>
   </aside>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>
