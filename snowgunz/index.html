@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SNOWGUNZ — Monoskis Chamonix · Piste, Freeride, Split Rando & Custom</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c1117'/%3E%3Cpath d='M8 24L16 6l8 18h-4.5l-3.5-8.5L12.5 24H8z' fill='%23e03426'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=1" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#" class="brand" aria-label="Snowgunz Chamonix">
+      <img src="assets/img/logo-white.png" alt="Snowgunz Monoskis Chamonix" />
+      <span class="brand-sub">CHAMONIX · MONT-BLANC</span>
+    </a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#gamme">Monoskis</a>
+      <a href="#finder">Trouver ma taille</a>
+      <a href="#custom">Custom Lab</a>
+      <a href="#fixations">Fixations</a>
+      <a href="#chamonix">Chamonix &amp; Location</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="btn-ghost-sm" id="nav-chat-btn"><span class="online-dot"></span>Conseiller</button>
+      <button type="button" class="cart-pill" id="cart-open-btn" aria-label="Panier">
+        <span>Panier</span>
+        <strong id="cart-count">0</strong>
+      </button>
+      <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Menu">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-media">
+      <img src="assets/img/action-2023.jpg" alt="Monoski Snowgunz en freeride à Chamonix" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow">CHAMONIX · ASSOCIATION TKB · 4 GÉNÉRATIONS DE MONITEURS</div>
+        <h1>LES ARMES DU <span class="accent">MONOSKI</span> MODERNE.</h1>
+        <p class="hero-lead">Piste, super carving, freeride poudre et split rando. Conçus à Chamonix pour tous les skieurs — hommes, femmes et enfants — fabriqués en Europe avec <strong>garantie 5 ans</strong> et prix direct usine.</p>
+        <div class="hero-ctas">
+          <a href="#gamme" class="btn-primary">Explorer la gamme 26/27</a>
+          <a href="#finder" class="btn-outline-light">Trouver mon monoski</a>
+        </div>
+        <div class="hero-trust">
+          <span><strong>Made in EU</strong> · Garantie 5 ans</span>
+          <span><strong>Livraison 48H</strong> France</span>
+          <span><strong>Flex adapté</strong> à votre poids</span>
+        </div>
+      </div>
+
+      <aside class="hero-spec-card">
+        <div class="spec-card-head">
+          <span class="mono-tag">COLLECTION 2026 / 2027</span>
+          <span class="mono-tag red">DIRECT USINE</span>
+        </div>
+        <img src="assets/img/hero-gamme-26-27.jpg" alt="Gamme Monoskis Snowgunz 2026-2027" class="hero-lineup-img" />
+        <div class="spec-mini-grid">
+          <div><small>CONSTRUCTION</small><strong>100% Bois + 4× Quadraxes</strong></div>
+          <div><small>SEMELLE</small><strong>Frittée 8K · Diamant</strong></div>
+          <div><small>TARIFS</small><strong>Dès 240 € · Adulte 480–680 €</strong></div>
+          <div><small>CUSTOM</small><strong>+150 € · Prêt en 5–10 j</strong></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- DISCIPLINES QUICK BAR -->
+  <section class="disciplines-bar">
+    <div class="container disc-grid">
+      <button type="button" class="disc-card" data-jump-cat="famille">
+        <span class="mono-num">01 · 50% PISTE / 50% FREERIDE</span>
+        <strong>Easy Ski</strong>
+        <p>Enfants, débutants &amp; polyvalent · 129 à 197 cm · dès 240 €</p>
+      </button>
+      <button type="button" class="disc-card" data-jump-cat="piste">
+        <span class="mono-num">02 · 70–90% PISTE &amp; CARVING</span>
+        <strong>Alpine Rocket &amp; G-Turn</strong>
+        <p>Neige dure, bosses, slalom &amp; carving radical · 480–580 €</p>
+      </button>
+      <button type="button" class="disc-card" data-jump-cat="freeride">
+        <span class="mono-num">03 · 70–90% FREERIDE POUDRE</span>
+        <strong>Flake Shot &amp; Big Pow</strong>
+        <p>Flottaison maximale en forêt et neiges profondes · 580 €</p>
+      </button>
+      <button type="button" class="disc-card" data-jump-cat="rando">
+        <span class="mono-num">04 · FREE RANDO SPLIT</span>
+        <strong>Ice Axe Split</strong>
+        <p>Monoski split pour la randonnée et la pente raide · 680 €</p>
+      </button>
+    </div>
+  </section>
+
+  <!-- ORGANIZED CATALOG -->
+  <section class="section" id="gamme">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">CATALOGUE OFFICIEL · CHAMONIX</span>
+          <h2>Choisissez votre programme.</h2>
+        </div>
+        <div class="filter-tabs" id="catalog-filters" role="tablist">
+          <button type="button" class="f-tab active" data-cat="all">Toute la gamme (9)</button>
+          <button type="button" class="f-tab" data-cat="famille">Easy Ski · Famille</button>
+          <button type="button" class="f-tab" data-cat="piste">Piste &amp; Carving</button>
+          <button type="button" class="f-tab" data-cat="freeride">Freeride &amp; Poudre</button>
+          <button type="button" class="f-tab" data-cat="rando">Split Rando</button>
+        </div>
+      </div>
+
+      <div class="catalog-grid" id="catalog-grid"></div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE FINDER & PACK CONFIGURATOR -->
+  <section class="section section-dark" id="finder">
+    <div class="container">
+      <div class="sec-head dark">
+        <div>
+          <span class="kicker red">CONFIGURATEUR &amp; GUIDE DE TAILLE</span>
+          <h2>Trouvez votre monoski idéal en 15 secondes.</h2>
+        </div>
+        <p class="sec-sub dark">Basé sur la règle officielle des moniteurs Snowgunz de Chamonix : <em>Monoski &lt; Skieur (+Maniable)</em> · <em>Monoski = Skieur (Équilibré)</em> · <em>Monoski &gt; Skieur (+Vitesse / Flottaison)</em>.</p>
+      </div>
+
+      <div class="finder-layout">
+        <div class="finder-controls">
+          <div class="ctrl-group">
+            <label for="f-height">01 · VOTRE TAILLE : <strong id="f-height-val">178 cm</strong></label>
+            <input type="range" id="f-height" min="125" max="200" value="178" />
+            <div class="range-ticks"><span>125 cm (Enfant)</span><span>175 cm</span><span>200 cm</span></div>
+          </div>
+
+          <div class="ctrl-group">
+            <label for="f-weight">02 · VOTRE POIDS (POUR LE FLEX ADAPTÉ) : <strong id="f-weight-val">75 kg</strong></label>
+            <input type="range" id="f-weight" min="30" max="115" value="75" />
+            <div class="range-ticks"><span>30 kg</span><span>75 kg</span><span>115 kg</span></div>
+          </div>
+
+          <div class="ctrl-group">
+            <span class="ctrl-label">03 · PROGRAMME PRINCIPAL</span>
+            <div class="pill-grid" id="f-prog">
+              <button type="button" class="pill-btn" data-val="famille">Polyvalent / Famille</button>
+              <button type="button" class="pill-btn active" data-val="piste">Piste &amp; Vitesse</button>
+              <button type="button" class="pill-btn" data-val="carving">Super Carving</button>
+              <button type="button" class="pill-btn" data-val="freeride">Freeride Poudre</button>
+              <button type="button" class="pill-btn" data-val="bigpow">Big Pow Profonde</button>
+              <button type="button" class="pill-btn" data-val="rando">Split Free Rando</button>
+            </div>
+          </div>
+
+          <div class="ctrl-group">
+            <span class="ctrl-label">04 · STYLE DE GLISSE</span>
+            <div class="pill-grid three" id="f-style">
+              <button type="button" class="pill-btn" data-val="agile">+ Maniable</button>
+              <button type="button" class="pill-btn active" data-val="balanced">Équilibré</button>
+              <button type="button" class="pill-btn" data-val="fast">+ Vitesse / Flottaison</button>
+            </div>
+          </div>
+
+          <div class="ctrl-group">
+            <span class="ctrl-label">05 · FIXATIONS EN PACK &amp; PERSONNALISATION</span>
+            <div class="pack-options">
+              <select id="f-binding" class="dark-select">
+                <option value="0|Planche seule (sans fixations)">Planche seule — sans fixations (+0 €)</option>
+                <option value="150|Fixations Snowgunz PROFX (pack -50%)" selected>Snowgunz PROFX spéciales monoski — 1,0 kg (+150 € en pack)</option>
+                <option value="120|Marker Squire 11 GW (DIN 4-11)">Marker Squire 11 GW — 40–75 kg (+120 €)</option>
+                <option value="150|Marker Griffon 13 GW (DIN 5-13)">Marker Griffon 13 GW — 70–110 kg (+150 €)</option>
+                <option value="240|Marker Jester 16 GW (DIN 6-16)">Marker Jester 16 GW — 90–120 kg (+240 €)</option>
+                <option value="400|Split PROFX Touring (Free Rando)">Split PROFX Touring — 500 g/ski (+400 €)</option>
+                <option value="300|Plum Guide 12 (Rando Split)">Plum Guide 12 — 350 g/ski (+300 €)</option>
+              </select>
+              <label class="dark-check">
+                <input type="checkbox" id="f-custom" />
+                <span>Ajouter <strong>Graphisme Personnalisable</strong> (vos photos/logos ou 100 décos · 5–10 j)</span>
+                <em>+150 €</em>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="finder-result" id="finder-result">
+          <div class="result-top">
+            <span class="mono-tag red">RECOMMANDATION CHAMONIX</span>
+            <span class="mono-tag" id="rec-flex">FLEX CALIBRÉ · 75 KG</span>
+          </div>
+          <div class="result-board-wrap">
+            <img id="rec-img" src="assets/img/board-ar-178.jpg" alt="Monoski recommandé Snowgunz" />
+          </div>
+          <div class="result-body">
+            <h3 id="rec-name">Monoski Alpine Rocket 178</h3>
+            <p id="rec-desc">70% Piste / 30% Freeride · Shape parabolique pintail puissant et maniable pour tous terrains.</p>
+            <div class="result-specs">
+              <div><small>CÔTES</small><strong id="rec-shape">242 / 200 / 230</strong></div>
+              <div><small>RAYON</small><strong id="rec-radius">R 14 m</strong></div>
+              <div><small>PROGRAMME</small><strong id="rec-ratio">70% Piste / 30% FR</strong></div>
+            </div>
+            <div class="result-total-row">
+              <div>
+                <small>TOTAL PACK ESTIMÉ (PRIX OFFICIELS)</small>
+                <strong class="total-price" id="rec-total">730 €</strong>
+              </div>
+              <button type="button" class="btn-primary" id="rec-add-btn">Ajouter le pack au panier</button>
+            </div>
+            <p class="result-note" id="rec-breakdown">Planche 580 € + Snowgunz PROFX 150 € · Garantie 5 ans · Made in EU</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOM LAB -->
+  <section class="section" id="custom">
+    <div class="container">
+      <div class="custom-split">
+        <div class="custom-copy">
+          <span class="kicker">CUSTOM DESIGN LAB · +150 €</span>
+          <h2>Votre monoski au look unique, prêt en moins de 10 jours.</h2>
+          <p>Créez votre propre graphisme avec vos photos, dessins et logos, ou choisissez parmi <strong>100 couleurs et designs riders</strong>. Impression quadrichromie haute définition et vernissage pro sur tous les modèles Snowgunz (ES, AR, FS, GT, BC).</p>
+          <ul class="check-list">
+            <li>Disponible sur toute la gamme Snowgunz (adulte &amp; enfant)</li>
+            <li>Délai de fabrication rapide : 5 à 10 jours</li>
+            <li>Impression quadri haute résistance + vernissage pro</li>
+            <li>Tarif unique transparent : <strong>150,00 €</strong></li>
+          </ul>
+          <div class="custom-actions">
+            <button type="button" class="btn-primary" id="add-custom-btn">Ajouter l’option Custom (150 €)</button>
+            <a href="#chamonix" class="btn-outline-dark">Envoyer ma maquette à l’atelier</a>
+          </div>
+        </div>
+        <div class="custom-gallery">
+          <figure class="cg-big"><img src="assets/img/custom-fire.jpg" alt="Monoski Snowgunz design custom flammes" /><figcaption>Impression quadri &amp; vernissage pro</figcaption></figure>
+          <figure><img src="assets/img/custom-2024.jpg" alt="Monoski Custom 2024 Snowgunz" /></figure>
+          <figure><img src="assets/img/custom-vert.jpg" alt="Graphisme personnalisé vert Snowgunz" /></figure>
+          <figure class="cg-wide"><img src="assets/img/custom-shop.jpg" alt="100 designs riders Snowgunz Custom" /></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIXATIONS -->
+  <section class="section section-alt" id="fixations">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">FIXATIONS SPÉCIALES MONOSKI</span>
+          <h2>Précision, sécurité et légèreté.</h2>
+        </div>
+        <p class="sec-sub">Créées par les monoskieurs de Chamonix : plaques et étriers <strong>PROFX</strong> (1,0 kg) pour ne jamais déchausser, ou fixations de sécurité <strong>Marker</strong> et <strong>Plum</strong> avec tarifs pack réduits.</p>
+      </div>
+
+      <div class="bindings-grid">
+        <article class="bind-card featured">
+          <div class="bind-img"><img src="assets/img/fix-profx.jpg" alt="Fixations Monoski Snowgunz PROFX" /><span class="promo-badge">-50% EN PACK</span></div>
+          <div class="bind-body">
+            <span class="mono-num">SPÉCIALE MONOSKI · 1,0 KG</span>
+            <h3>Snowgunz PROFX</h3>
+            <p>Fixation plaques &amp; étriers pour plus de puissance, précision et maniabilité. Monoskieurs 40–110 kg, niveau Intermédiaire à Expert.</p>
+            <div class="bind-foot">
+              <div class="price-stack"><s>300 €</s><strong>150 €</strong></div>
+              <button type="button" class="btn-add-sm" data-add-item="Fixations Snowgunz PROFX (pack)|150">Ajouter</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bind-card">
+          <div class="bind-img"><img src="assets/img/fix-griffon.jpg" alt="Fixations Marker Griffon 13 GW" /><span class="promo-badge">-37,5%</span></div>
+          <div class="bind-body">
+            <span class="mono-num">DÉCHAUSSAGE SÉCURITÉ · 2,0 KG</span>
+            <h3>Marker Griffon 13 GW</h3>
+            <p>DIN 5–13, solide et efficace en transmission pour monoskieurs de 70 à 110 kg. Existe aussi en Squire 11 GW (120 €) et Jester 16 GW (240 €).</p>
+            <div class="bind-foot">
+              <div class="price-stack"><s>240 €</s><strong>150 €</strong></div>
+              <button type="button" class="btn-add-sm" data-add-item="Fixations Marker Griffon 13 GW|150">Ajouter</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bind-card">
+          <div class="bind-img"><img src="assets/img/fix-touring.jpg" alt="Fixations Split PROFX Touring Light" /><span class="promo-badge">-37,5%</span></div>
+          <div class="bind-body">
+            <span class="mono-num">SKI ALPINISME SPLIT · 275 G / SKI</span>
+            <h3>Split PROFX Touring Light</h3>
+            <p>Butée avant Plum + PROFX arrière pour monter léger et descendre en toute puissance. Version Free Rando PROFX Touring également à 400 €.</p>
+            <div class="bind-foot">
+              <div class="price-stack"><s>480 €</s><strong>300 €</strong></div>
+              <button type="button" class="btn-add-sm" data-add-item="Fixations Split PROFX Touring Light|300">Ajouter</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bind-card">
+          <div class="bind-img"><img src="assets/img/fix-plum.jpg" alt="Fixations Ski Rando PLUM Guide 12" /><span class="promo-badge">-21%</span></div>
+          <div class="bind-body">
+            <span class="mono-num">RANDO &amp; FREE RANDO · 350 G / SKI</span>
+            <h3>PLUM Guide 12</h3>
+            <p>Fixation de randonnée complète avec sécurité pour monoskis splits, skieurs jusqu’à 120 kg. En stock.</p>
+            <div class="bind-foot">
+              <div class="price-stack"><s>380 €</s><strong>300 €</strong></div>
+              <button type="button" class="btn-add-sm" data-add-item="Fixations Rando PLUM Guide 12|300">Ajouter</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONSTRUCTION & DNA -->
+  <section class="section" id="adn">
+    <div class="container dna-grid">
+      <div class="dna-media">
+        <img src="assets/img/action-carving.jpg" alt="Carving en monoski Snowgunz" />
+        <div class="dna-quote">
+          <p>“Greetings from Mt. Baker, Washington USA! Always a favorite ski out of the 5 I own — replacing my 2010 Alpine Rocket with a new Snowgunz.”</p>
+          <span>— John A., 12 mars 2025 · Avis vérifié snowgunz.com</span>
+        </div>
+      </div>
+      <div class="dna-copy">
+        <span class="kicker">INGÉNIERIE ALPINE · MADE IN EU</span>
+        <h2>Construits pour durer 10+ saisons.</h2>
+        <p>Développés depuis Chamonix par l’<strong>Association TKB</strong> des moniteurs de monoski, chaque planche associe un noyau bois intégral à une construction sandwich renforcée et un flex calibré selon votre poids.</p>
+        <div class="tech-list">
+          <div><strong>100% Full Woodcore</strong><span>Noyau bois intégral (Peuplier / Frêne)</span></div>
+          <div><strong>4 Couches Quadraxes</strong><span>Fibres quadraxes &amp; renforts carbone selon modèle</span></div>
+          <div><strong>Chants ABS &amp; Finition Cap</strong><span>Renfort phénol sous les fixations</span></div>
+          <div><strong>Semelle Frittée 8K</strong><span>Haute densité + finition structure diamant</span></div>
+          <div><strong>Carres Larges 89° / 0,5°</strong><span>Accroche franche sur neige dure et verglas</span></div>
+          <div><strong>Garantie 5 Ans · Made in EU</strong><span>Fabrication européenne à prix direct usine</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAMONIX SHOP, RENTAL & CONTACT -->
+  <section class="section section-dark" id="chamonix">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="kicker red">FLAGSHIP CHAMONIX &amp; RÉSEAU MONDIAL</span>
+        <h2>Testez, louez ou commandez avec nos moniteurs BE.</h2>
+        <div class="shop-card">
+          <img src="assets/img/shop-chamonix.jpg" alt="Magasin Chamonix Ski Snowgunz" />
+          <div>
+            <strong>Monoskis SNOWGUNZ · Magasin CHAMONIX SKI</strong>
+            <p>117 Route des Pècles, 74400 Chamonix, France</p>
+            <p><a href="mailto:service@snowgunz.com">service@snowgunz.com</a> · <a href="tel:+33681213598">06 81 21 35 98</a></p>
+            <small>Tests &amp; commandes sur place · Livraison 48H France · Guides UIAGM &amp; École Sensations Chamonix</small>
+          </div>
+        </div>
+        <div class="network-box">
+          <span class="mono-tag">RÉSEAU PARTENAIRE LOCATION &amp; TESTS (100+ MAGASINS)</span>
+          <p>Disponible en location et test dans les principales stations : <strong>Chamonix, Argentière, Val d’Isère, Tignes, La Plagne, Courchevel, Val Thorens, Méribel, Les 2 Alpes, Alpe d’Huez, La Clusaz, Morzine, Avoriaz, Saint-Lary, Baqueira (ESP), Pas de la Casa (AND), Crans-Montana &amp; Davos (CH), Salt Lake City &amp; Vail (USA)</strong>.</p>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contact-form">
+        <h3>Demander un conseil ou un test</h3>
+        <p class="form-sub">Indiquez votre taille, votre poids et votre programme — notre équipe Chamonix vous répond rapidement.</p>
+        <div class="form-row">
+          <input type="text" id="cf-name" placeholder="Votre nom *" required />
+          <input type="email" id="cf-email" placeholder="Votre email *" required />
+        </div>
+        <div class="form-row">
+          <select id="cf-topic">
+            <option value="Conseil taille & flex">Conseil taille &amp; flex</option>
+            <option value="Projet Custom Design (+150 €)">Projet Custom Design (+150 €)</option>
+            <option value="Test / Location Chamonix">Test / Location à Chamonix</option>
+            <option value="Commande internationale">Commande &amp; livraison internationale</option>
+          </select>
+          <input type="text" id="cf-rider" placeholder="Taille / Poids (ex: 178 cm · 75 kg)" />
+        </div>
+        <textarea id="cf-msg" rows="3" placeholder="Votre programme (piste, freeride, rando) ou question..." required></textarea>
+        <button type="submit" class="btn-primary full">Envoyer ma demande (démo)</button>
+        <p class="form-status" id="cf-status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="assets/img/logo-white.png" alt="Snowgunz" />
+      <p>1er fabricant mondial de monoskis · Développés à Chamonix par l’Association TKB · Made in EU · Garantie 5 ans.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#gamme">Gamme Monoskis</a>
+      <a href="#finder">Guide de taille</a>
+      <a href="#custom">Custom Lab</a>
+      <a href="#fixations">Fixations PROFX</a>
+      <a href="#chamonix">Magasin Chamonix</a>
+    </div>
+    <div class="footer-socials">
+      <a href="https://www.instagram.com/monoski.snowgunz" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/snowgunz.monoski" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.youtube.com/user/TKBFILMS" target="_blank" rel="noopener">YouTube TKB</a>
+    </div>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+  <div class="cart-head">
+    <strong>Votre sélection Snowgunz</strong>
+    <button type="button" id="cart-close-btn" aria-label="Fermer">✕</button>
+  </div>
+  <div class="cart-items" id="cart-items"><p class="cart-empty">Votre panier est vide. Ajoutez un monoski ou configurez un pack.</p></div>
+  <div class="cart-foot">
+    <div class="cart-total-line"><span>Total estimé</span><strong id="cart-total">0 €</strong></div>
+    <button type="button" class="btn-primary full" id="cart-checkout-btn">Préparer ma commande (démo)</button>
+    <p class="cart-note" id="cart-status">Livraison 48H France · Garantie 5 ans · service@snowgunz.com</p>
+  </div>
+</aside>
+
+<!-- CHATBOT -->
+<div class="chat-greeting" id="chat-greeting">
+  <span class="online-dot"></span>
+  <div><strong>Conseiller Snowgunz</strong><small>FR / EN / ES · Taille, flex, prix &amp; fixations</small></div>
+</div>
+<button type="button" class="chat-fab" id="chat-fab" aria-label="Ouvrir le conseiller Snowgunz">
+  <span class="fab-dot"></span>
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+</button>
+
+<section class="advisor-box" id="advisor-box" aria-label="Conseiller Snowgunz">
+  <div class="advisor-head">
+    <div class="advisor-title"><span class="online-dot"></span><div><strong>Conseiller Snowgunz</strong><small>Chamonix · Réponses instantanées (FR/EN/ES)</small></div></div>
+    <div class="advisor-head-btns">
+      <button type="button" id="advisor-reset" title="Réinitialiser">↺</button>
+      <button type="button" id="advisor-close" title="Fermer">✕</button>
+    </div>
+  </div>
+  <div class="advisor-log" id="advisor-log">
+    <div class="msg-bot">Bonjour ! Je suis le conseiller Snowgunz Chamonix (FR / EN / ES). Demandez-moi quelle taille choisir, les différences entre Alpine Rocket et Flake Shot, les fixations PROFX ou le Custom Design !</div>
+  </div>
+  <div class="advisor-chips" id="advisor-chips"></div>
+  <form class="advisor-form" id="advisor-form">
+    <input type="text" id="advisor-input" placeholder="Ex : je mesure 1m80 pour 78 kg en freeride..." autocomplete="off" />
+    <button type="submit">Envoyer</button>
+  </form>
+</section>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>
