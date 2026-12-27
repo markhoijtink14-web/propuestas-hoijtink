@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Villacampa Pyrénées — La Manufacture à Félix | Skis en bois artisanaux</title>
+<meta name="description" content="Fabrication artisanale de skis en bois dans les Pyrénées.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0d0f0d;
+  --forest:#16261d;
+  --forest-2:#1f3628;
+  --wood:#b8895a;
+  --wood-dk:#8d6338;
+  --cream:#f5efe3;
+  --cream-2:#ebe2d0;
+  --ink:#1b1b18;
+  --muted:#6b675c;
+  --radius:14px;
+  --header-h:68px;
+  --band-h:28px;
+  --maxw:1180px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 8px)}
+body{margin:0;font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:'Barlow Condensed',sans-serif;line-height:1.02;margin:0;text-transform:uppercase;letter-spacing:.01em}
+p{margin:0 0 1em}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.eyebrow{display:block;font-size:.78rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--wood);margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:.25s;font-family:inherit}
+.btn-primary{background:var(--wood);color:var(--black)}
+.btn-primary:hover{background:#cf9f6c;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{background:#fff;color:var(--black)}
+.btn-dark{background:var(--forest);color:var(--cream)}
+.btn-dark:hover{background:var(--forest-2)}
+
+/* Band */
+.band{background:#000;color:#bdb8a9;font-size:.7rem;text-align:center;padding:6px 12px;line-height:1.3;min-height:var(--band-h);display:flex;align-items:center;justify-content:center;letter-spacing:.02em}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(13,15,13,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{height:var(--header-h);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;min-width:0}
+.logo img{height:44px;width:auto;border-radius:6px}
+.logo span{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.15rem;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+nav ul{list-style:none;display:flex;gap:28px;margin:0;padding:0;align-items:center}
+nav a{color:#e8e2d3;text-decoration:none;font-size:.88rem;font-weight:500;letter-spacing:.04em;transition:.2s}
+nav a:hover{color:var(--wood)}
+.nav-cta{background:var(--wood);color:var(--black)!important;padding:9px 18px;border-radius:999px;font-weight:600}
+.nav-cta:hover{background:#cf9f6c;color:var(--black)!important}
+.burger{display:none;width:44px;height:44px;border:1px solid rgba(255,255,255,.25);border-radius:10px;background:transparent;cursor:pointer;position:relative;flex:none}
+.burger span{position:absolute;left:11px;right:11px;height:2px;background:#fff;transition:.3s}
+.burger span:nth-child(1){top:14px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:28px}
+.burger[aria-expanded="true"] span:nth-child(1){top:21px;transform:rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){top:21px;transform:rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;min-height:calc(100vh - var(--header-h) - var(--band-h));min-height:calc(100svh - var(--header-h) - var(--band-h));display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:var(--black);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.2)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,15,13,.55) 0%,rgba(13,15,13,.55) 45%,rgba(13,15,13,.92) 100%)}
+.hero-in{position:relative;z-index:2;padding:80px 20px 40px}
+.hero h1{font-size:clamp(3rem,10vw,7.5rem);font-weight:800;max-width:14ch}
+.hero h1 em{font-style:normal;color:var(--wood)}
+.hero p.sub{font-size:clamp(1rem,2.2vw,1.25rem);max-width:56ch;color:#e6e0d1;margin:22px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.guar{position:relative;z-index:2;border-top:1px solid rgba(255,255,255,.18);background:rgba(13,15,13,.7)}
+.guar ul{list-style:none;margin:0 auto;padding:18px 20px;max-width:var(--maxw);display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.guar li{font-size:.82rem;color:#e6e0d1;display:flex;gap:10px;align-items:flex-start;line-height:1.35}
+.guar li b{display:block;color:#fff;font-family:'Barlow Condensed',sans-serif;font-size:1.05rem;text-transform:uppercase;letter-spacing:.05em}
+.guar li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--wood);margin-top:7px}
+
+/* Sections */
+section{padding:clamp(64px,9vw,120px) 0}
+.light{background:var(--cream)}
+.cream2{background:var(--cream-2)}
+.dark{background:var(--forest);color:var(--cream)}
+.black{background:var(--black);color:var(--cream)}
+h2{font-size:clamp(2.2rem,5.5vw,4rem);font-weight:700;margin-bottom:20px}
+.lead{max-width:62ch;font-size:1.05rem;color:var(--muted)}
+.dark .lead,.black .lead{color:#c9c3b2}
+.head{margin-bottom:44px}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.split .ph{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;background:#222}
+.split .ph img{width:100%;height:100%;object-fit:cover}
+.split.rev .ph{order:2}
+
+/* Cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(0,0,0,.08);transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.15)}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:var(--cream-2)}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .ph img{transform:scale(1.05)}
+.card .body{padding:22px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:2rem;font-weight:700;color:var(--forest)}
+.card .use{font-size:.92rem;color:var(--muted);margin:8px 0 14px}
+.specs{list-style:none;margin:0 0 18px;padding:0;font-size:.85rem;border-top:1px solid #eee}
+.specs li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid #eee}
+.specs li span:first-child{color:var(--muted)}
+.specs li span:last-child{font-weight:600;text-align:right}
+.price{margin-top:auto;display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.price strong{font-family:'Barlow Condensed',sans-serif;font-size:1.8rem;color:var(--wood-dk)}
+.price small{color:var(--muted);font-size:.78rem}
+.tag{display:inline-block;font-size:.7rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:var(--cream-2);color:var(--forest);padding:4px 10px;border-radius:999px;margin-bottom:10px;align-self:flex-start}
+.card.plain{background:var(--forest);color:var(--cream)}
+.card.plain h3{color:#fff}
+.card.plain .use{color:#c9c3b2}
+.card.plain .price strong{color:var(--wood)}
+.card.plain .price small{color:#aaa493}
+.note{margin-top:26px;font-size:.9rem;color:var(--muted)}
+
+/* Table -> cards */
+.tbl-wrap{background:#fff;border-radius:var(--radius);padding:8px 20px;box-shadow:0 10px 30px rgba(0,0,0,.06);margin-top:48px}
+.tbl-title{font-size:1.8rem;margin:34px 0 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{padding:14px 10px;text-align:left;border-bottom:1px solid #eee}
+th{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:1.05rem;color:var(--forest)}
+tr:last-child td{border-bottom:0}
+
+/* Story timeline */
+.tl{list-style:none;margin:30px 0 0;padding:0;border-left:2px solid var(--wood)}
+.tl li{position:relative;padding:0 0 22px 24px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--wood)}
+.tl b{font-family:'Barlow Condensed',sans-serif;font-size:1.5rem;color:var(--wood);display:block;line-height:1.1}
+
+/* Atelier */
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.pills span{border:1px solid rgba(255,255,255,.25);padding:8px 16px;border-radius:999px;font-size:.85rem}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
+.gallery div{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3}
+.gallery img{width:100%;height:100%;object-fit:cover}
+
+/* Eco */
+.eco{position:relative;color:#fff;overflow:hidden;background:var(--black)}
+.eco>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.eco::after{content:"";position:absolute;inset:0;background:rgba(13,15,13,.68)}
+.eco .wrap{position:relative;z-index:2}
+.eco .big{font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.6rem,4vw,2.6rem);text-transform:uppercase;line-height:1.1;max-width:24ch;margin-bottom:20px}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px)}
+.addr{display:grid;gap:18px;margin:26px 0}
+.addr div{border-left:2px solid var(--wood);padding-left:16px;font-size:.95rem}
+.addr b{display:block;font-family:'Barlow Condensed',sans-serif;font-size:1.2rem;text-transform:uppercase;letter-spacing:.05em;color:var(--wood)}
+form{background:#fff;color:var(--ink);border-radius:var(--radius);padding:clamp(20px,3vw,34px);display:grid;gap:16px}
+label{font-size:.82rem;font-weight:600;display:grid;gap:6px}
+input,textarea,select{font:inherit;width:100%;padding:12px 14px;border:1.5px solid #d9d3c2;border-radius:10px;background:var(--cream);color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--wood);border-color:var(--wood)}
+textarea{min-height:120px;resize:vertical}
+.msg{display:none;background:#e5f0e3;color:#1c4a22;padding:14px;border-radius:10px;font-weight:600;font-size:.92rem}
+.msg.show{display:block}
+
+/* Footer */
+footer{background:#000;color:#aaa493;padding:50px 0 30px;font-size:.88rem}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;margin-bottom:30px}
+footer h4{color:#fff;font-size:1.2rem;margin-bottom:12px;letter-spacing:.08em}
+footer a{text-decoration:none}
+footer a:hover{color:var(--wood)}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+footer img{height:54px;width:auto;border-radius:6px;margin-bottom:12px}
+.copy{border-top:1px solid #222;padding-top:20px;font-size:.78rem}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* Tablet */
+@media (max-width:980px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .guar ul{grid-template-columns:repeat(2,1fr)}
+  .split,.contact{grid-template-columns:1fr}
+  .split.rev .ph{order:0}
+  .split .ph{aspect-ratio:16/10}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .fgrid>div:first-child{grid-column:1/-1}
+}
+/* Mobile nav */
+@media (max-width:860px){
+  .burger{display:block}
+  nav{position:absolute;top:var(--header-h);left:0;right:0;background:var(--black);border-bottom:1px solid rgba(255,255,255,.1);max-height:0;overflow:hidden;transition:max-height .35s}
+  nav.open{max-height:480px}
+  nav ul{flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px}
+  nav li a{display:block;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:1rem}
+  nav li:last-child a{border:0;margin-top:12px;text-align:center}
+}
+/* Mobile */
+@media (max-width:640px){
+  .grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  .logo span{font-size:.98rem}
+  .logo img{height:38px}
+  .cta .btn{width:100%}
+  .guar ul{grid-template-columns:1fr;gap:10px;padding:16px 20px}
+  .hero-in{padding-top:60px}
+  .fgrid{grid-template-columns:1fr}
+  /* table to cards */
+  table,thead,tbody,tr,td{display:block}
+  thead{position:absolute;left:-9999px}
+  .tbl-wrap{background:none;padding:0;box-shadow:none}
+  tr{background:#fff;border-radius:var(--radius);padding:10px 16px;margin-bottom:14px;box-shadow:0 6px 18px rgba(0,0,0,.07)}
+  td{display:flex;justify-content:space-between;gap:12px;padding:9px 0;text-align:right}
+  td::before{content:attr(data-l);font-weight:600;color:var(--muted);text-align:left}
+  td:first-child{font-family:'Barlow Condensed',sans-serif;font-size:1.5rem;text-transform:uppercase;color:var(--forest);display:block;text-align:left}
+  td:first-child::before{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="band">Maquette non contractuelle réalisée par Hoijtink Digital — proposition de refonte</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Villacampa Pyrénées — accueil">
+      <img src="assets/img/logo.png" alt="Logo Villacampa">
+      <span>Villacampa Pyrénées</span>
+    </a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav id="menu" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#histoire">Histoire</a></li>
+        <li><a href="#skis">Les skis</a></li>
+        <li><a href="#atelier">Atelier</a></li>
+        <li><a href="#engagement">Engagement</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <img src="assets/img/hero.webp" alt="Skieurs en montée avec des skis en bois, photographie ancienne en noir et blanc">
+  <div class="hero-in wrap">
+    <span class="eyebrow">La Manufacture à Félix · Pyrénées</span>
+    <h1>Le ski en bois, <em>façonné</em> dans les Pyrénées</h1>
+    <p class="sub">Fabrication artisanale de skis en bois, héritière de la fabrique Pyrénéenne née à Nay au début du XX<sup>e</sup> siècle.</p>
+    <div class="cta">
+      <a href="#skis" class="btn btn-primary">Découvrir les skis</a>
+      <a href="#histoire" class="btn btn-ghost">Notre histoire</a>
+    </div>
+  </div>
+  <div class="guar">
+    <ul>
+      <li><div><b>Fabrication artisanale</b>Skis en bois</div></li>
+      <li><div><b>Pyrénées</b>Atelier à Bizanos</div></li>
+      <li><div><b>Deux arbres replantés</b>Par paire vendue</div></li>
+      <li><div><b>Série limitée</b>Depuis décembre 2017</div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="histoire" class="light">
+  <div class="wrap split">
+    <div class="ph rv"><img src="assets/img/histoire.webp" alt="Histoire de la fabrique Pyrénéenne" loading="lazy"></div>
+    <div class="rv">
+      <span class="eyebrow">Notre histoire</span>
+      <h2>Un savoir-faire pyrénéen retrouvé</h2>
+      <p class="lead">Au début du XX<sup>e</sup> siècle, à Nay (Pyrénées-Atlantiques), la fabrique Pyrénéenne produisait des skis d’une seule pièce en frêne. Elle avait été créée par Félix Villacampa, ébéniste.</p>
+      <ul class="tl">
+        <li><b>Début XX<sup>e</sup> siècle</b>La fabrique Pyrénéenne, à Nay, produit des skis monoblocs en frêne.</li>
+        <li><b>Début des années 2000</b>La marque s’éteint.</li>
+        <li><b>2015</b>La fabrication renaît sous le nom « La manufacture [à Félix] ».</li>
+        <li><b>2016</b>Premier prototype : le FLX.</li>
+        <li><b>Décembre 2017</b>Production en série limitée.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="skis" class="cream2">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">La gamme</span>
+      <h2>Nos skis en bois</h2>
+      <p class="lead">Chaque modèle est proposé à 1 541,67 € TTC, vendu sans fixation.</p>
+    </div>
+    <div class="grid">
+      <article class="card rv">
+        <div class="ph"><img src="assets/img/ski-camino.webp" alt="Paire de skis Camino" loading="lazy"></div>
+        <div class="body">
+          <span class="tag">Free Rando</span>
+          <h3>Camino</h3>
+          <p class="use">Ski de randonnée polyvalent, en poudreuse comme sur neige dure, qui absorbe les vibrations. Placage essence chêne.</p>
+          <ul class="specs">
+            <li><span>Tailles</span><span>169 / 176 / 184 cm</span></li>
+            <li><span>Poids (176 cm)</span><span>1,500 kg</span></li>
+            <li><span>Patin</span><span>95 mm</span></li>
+            <li><span>Rayon</span><span>19 m</span></li>
+            <li><span>Spatule / Talon</span><span>124 / 112 mm</span></li>
+          </ul>
+          <div class="price"><strong>1 541,67 €</strong><small>TTC · sans fixation</small></div>
+        </div>
+      </article>
+      <article class="card rv">
+        <div class="ph"><img src="assets/img/ski-picos.webp" alt="Paire de skis Picos" loading="lazy"></div>
+        <div class="body">
+          <span class="tag">Randonnée</span>
+          <h3>Picos</h3>
+          <p class="use">Randonnée sur tout type de neige, de l’hiver au printemps. Placage essence merisier.</p>
+          <ul class="specs">
+            <li><span>Tailles</span><span>162 / 171 / 180 cm</span></li>
+            <li><span>Poids (171 cm)</span><span>1,400 kg</span></li>
+            <li><span>Patin</span><span>89 mm</span></li>
+            <li><span>Rayon</span><span>19 m</span></li>
+          </ul>
+          <div class="price"><strong>1 541,67 €</strong><small>TTC · sans fixation</small></div>
+        </div>
+      </article>
+      <article class="card rv">
+        <div class="ph"><img src="assets/img/ski-montesierra.webp" alt="Paire de skis Montesierra" loading="lazy"></div>
+        <div class="body">
+          <span class="tag">Gamme</span>
+          <h3>Montesierra</h3>
+          <p class="use">Un modèle de la gamme Villacampa Pyrénées. Fiche technique détaillée sur demande.</p>
+          <div class="price"><strong>1 541,67 €</strong><small>TTC · sans fixation</small></div>
+        </div>
+      </article>
+      <article class="card rv">
+        <div class="ph"><img src="assets/img/castillo.jpg" alt="Skis Castillo" loading="lazy"></div>
+        <div class="body">
+          <span class="tag">Gamme</span>
+          <h3>Castillo</h3>
+          <p class="use">Un modèle de la gamme Villacampa Pyrénées.</p>
+          <div class="price"><strong>1 541,67 €</strong><small>TTC · sans fixation</small></div>
+        </div>
+      </article>
+      <article class="card plain rv">
+        <div class="body">
+          <span class="tag">Gamme</span>
+          <h3>Nieve Real</h3>
+          <p class="use">Un modèle de la gamme Villacampa Pyrénées.</p>
+          <div class="price"><strong>1 541,67 €</strong><small>TTC · sans fixation</small></div>
+        </div>
+      </article>
+      <article class="card plain rv">
+        <div class="body">
+          <span class="tag">Gamme</span>
+          <h3>Valverdé</h3>
+          <p class="use">Un modèle de la gamme Villacampa Pyrénées.</p>
+          <div class="price"><strong>1 541,67 €</strong><small>TTC · sans fixation</small></div>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="tbl-title rv">Camino &amp; Picos en un coup d’œil</h3>
+    <div class="tbl-wrap rv">
+      <table>
+        <thead><tr><th>Modèle</th><th>Taille de référence</th><th>Poids</th><th>Patin</th><th>Rayon</th><th>Placage</th></tr></thead>
+        <tbody>
+          <tr><td>Camino</td><td data-l="Taille de référence">176 cm</td><td data-l="Poids">1,500 kg</td><td data-l="Patin">95 mm</td><td data-l="Rayon">19 m</td><td data-l="Placage">Chêne</td></tr>
+          <tr><td>Picos</td><td data-l="Taille de référence">171 cm</td><td data-l="Poids">1,400 kg</td><td data-l="Patin">89 mm</td><td data-l="Rayon">19 m</td><td data-l="Placage">Merisier</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Camino : carbone UD, semelles PTEX 5000, carre haute dureté.</p>
+  </div>
+</section>
+
+<section id="atelier" class="dark">
+  <div class="wrap">
+    <div class="split rev">
+      <div class="ph rv"><img src="assets/img/fabrication.webp" alt="Skis en bois empilés portant le logo Villacampa" loading="lazy"></div>
+      <div class="rv">
+        <span class="eyebrow">Savoir-faire</span>
+        <h2>L’atelier, entre bois et précision</h2>
+        <p class="lead">La Manufacture à Félix fabrique des skis en bois de manière artisanale dans les Pyrénées. L’atelier est situé 19 rue Pasteur, 64320 Bizanos.</p>
+        <p class="lead">Au-delà des skis : longboards, skates urbains, vélo bois « Le Pyrénéen » et masterclass.</p>
+        <div class="pills"><span>Skis</span><span>Longboards</span><span>Skates urbains</span><span>Vélo « Le Pyrénéen »</span><span>Masterclass</span></div>
+      </div>
+    </div>
+    <div class="gallery">
+      <div class="rv"><img src="assets/img/manufacture.webp" alt="La manufacture" loading="lazy"></div>
+      <div class="rv"><img src="assets/img/spatules-camino.webp" alt="Spatules du ski Camino" loading="lazy"></div>
+      <div class="rv"><img src="assets/img/skis.jpg" alt="Skis Villacampa" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section id="engagement" class="eco">
+  <img src="assets/img/foret.webp" alt="Forêt des Pyrénées" loading="lazy">
+  <div class="wrap rv">
+    <span class="eyebrow">Éco-engagement</span>
+    <h2>Un couple de skis vendu, deux arbres replantés</h2>
+    <p class="big">Pour chaque paire de skis vendue, deux arbres sont replantés dans le massif.</p>
+    <p class="lead" style="color:#e0dac9">En partenariat avec le Conservatoire des Espaces Naturels d’Aquitaine et Pépinière-Environnement, entreprise d’insertion.</p>
+  </div>
+</section>
+
+<section id="contact" class="black">
+  <div class="wrap contact">
+    <div class="rv">
+      <span class="eyebrow">Contact</span>
+      <h2>Parlons de vos skis</h2>
+      <p class="lead">Une question sur un modèle, une taille ou une masterclass ? Écrivez-nous.</p>
+      <div class="addr">
+        <div><b>Contact web</b>11 rue de l’égalité, 65200 Bagnères-de-Bigorre</div>
+        <div><b>Siège</b>36 Route du Pic du Midi, 64530 Livron</div>
+        <div><b>Atelier</b>19 rue Pasteur, 64320 Bizanos</div>
+      </div>
+      <a class="btn btn-primary" href="mailto:contact@villacampa-pyrenees.com">contact@villacampa-pyrenees.com</a>
+    </div>
+    <form id="form" class="rv" novalidate>
+      <label>Nom<input type="text" name="nom" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Sujet
+        <select name="sujet">
+          <option>Un modèle de ski</option>
+          <option>Masterclass</option>
+          <option>Autre demande</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message"></textarea></label>
+      <button class="btn btn-dark" type="submit">Envoyer</button>
+      <div class="msg" id="msg" role="status">Merci, ceci est une maquette de démonstration.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <img src="assets/img/logo.png" alt="Logo Villacampa" loading="lazy">
+        <p>Villacampa Pyrénées — La Manufacture à Félix.<br>Fabrication artisanale de skis en bois dans les Pyrénées.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#histoire">Histoire</a></li>
+          <li><a href="#skis">Les skis</a></li>
+          <li><a href="#atelier">Atelier</a></li>
+          <li><a href="#engagement">Engagement</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Adresses</h4>
+        <ul>
+          <li>11 rue de l’égalité, 65200 Bagnères-de-Bigorre</li>
+          <li>36 Route du Pic du Midi, 64530 Livron</li>
+          <li>19 rue Pasteur, 64320 Bizanos</li>
+          <li><a href="mailto:contact@villacampa-pyrenees.com">contact@villacampa-pyrenees.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">Maquette non contractuelle réalisée par Hoijtink Digital — proposition de refonte. Site actuel : <a href="https://www.villacampa-pyrenees.com/" rel="noopener">villacampa-pyrenees.com</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('burger'),m=document.getElementById('menu');
+  function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')}
+  b.addEventListener('click',function(){set(!m.classList.contains('open'))});
+  m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+  document.getElementById('form').addEventListener('submit',function(e){
+    e.preventDefault();
+    document.getElementById('msg').classList.add('show');
+    this.reset();
+  });
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
