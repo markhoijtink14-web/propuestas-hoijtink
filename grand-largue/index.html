@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Chantier Naval Grand Largue — La plaisance classique d'aujourd'hui</title>
+<link rel="icon" type="image/jpeg" href="assets/img/logo.jpg">
+<meta name="description" content="Constructeur de bateaux en bois d'inspiration traditionnelle sur les plans de François Vivier, à Saint-Briac-sur-Mer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#10284a; --navy-2:#0a1c36; --white:#fff; --sand:#f1e9da; --sand-2:#e6dac4;
+  --wood:#7b3b22; --wood-2:#a0562f; --red:#b02a22; --ink:#1b2535; --muted:#5b6575;
+  --serif:"Marcellus","Cormorant Garamond",Georgia,serif;
+  --sans:"Source Sans 3","Inter",system-ui,sans-serif;
+  --max:1180px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:var(--sans);font-size:1.0625rem;line-height:1.65;color:var(--ink);background:var(--white);overflow-x:hidden;overflow-wrap:break-word}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;margin:0;letter-spacing:.005em}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+.sr{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;background:#fff;padding:8px 12px;z-index:100}
+
+/* bandeau maquette */
+.maq{background:var(--navy-2);color:#b9c4d6;font-size:.75rem;letter-spacing:.04em;text-align:center;padding:6px 16px;border-bottom:1px solid rgba(255,255,255,.08)}
+
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;border-bottom:3px solid var(--wood)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo img{height:52px;width:auto;max-width:60vw}
+nav.main ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+nav.main a{text-decoration:none;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;padding:6px 0;border-bottom:1px solid transparent;transition:border-color .2s}
+nav.main a:hover,nav.main a:focus-visible{border-color:var(--wood-2)}
+.burger{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;width:46px;height:46px;border-radius:2px;cursor:pointer;padding:0}
+.burger span,.burger span::before,.burger span::after{display:block;width:22px;height:2px;background:#fff;margin:0 auto;position:relative;transition:transform .25s,background .25s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-7px}.burger span::after{top:7px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;background:var(--navy-2);color:#fff;isolation:isolate}
+.hero picture,.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,28,54,.88) 0%,rgba(10,28,54,.55) 55%,rgba(10,28,54,.15) 100%)}
+.hero .wrap{padding-top:clamp(80px,14vw,170px);padding-bottom:clamp(70px,11vw,140px)}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--wood-2);display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.eyebrow::before{content:"";width:38px;height:1px;background:currentColor;flex:none}
+.hero .eyebrow{color:#e0b48f}
+.hero h1{font-size:clamp(2.4rem,6.4vw,5rem);max-width:12em;margin-bottom:24px}
+.hero p.lead{max-width:34em;font-size:1.15rem;color:#dbe3ef;margin-bottom:34px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;text-decoration:none;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;padding:15px 28px;border:1px solid transparent;border-radius:2px;transition:background .2s,color .2s,border-color .2s;cursor:pointer;font-family:var(--sans);text-align:center}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:#8f1f19}
+.btn-line{border-color:rgba(255,255,255,.7);color:#fff}.btn-line:hover{background:#fff;color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--wood)}
+.hero .tag{position:absolute;right:24px;bottom:18px;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+
+/* sections */
+section{padding:clamp(64px,9vw,120px) 0}
+.head{display:grid;grid-template-columns:auto 1fr;gap:0 28px;align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.num{font-family:var(--serif);font-size:.95rem;color:var(--wood);letter-spacing:.2em;border-top:1px solid var(--wood);padding-top:8px;align-self:start;grid-row:1/3}
+.head .eyebrow{margin-bottom:12px}
+.head h2{font-size:clamp(1.9rem,4vw,3.1rem);color:var(--navy)}
+.rule{height:1px;background:var(--sand-2);border:0;margin:0}
+
+/* présentation */
+.intro{background:var(--white)}
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,90px);align-items:start}
+.quote{font-family:var(--serif);font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1.4;color:var(--navy);border-left:3px solid var(--wood);padding-left:24px;margin:0 0 32px}
+.dropcap::first-letter{font-family:var(--serif);float:left;font-size:3.6em;line-height:.85;padding:6px 10px 0 0;color:var(--wood)}
+.facts{list-style:none;margin:32px 0 0;padding:0;border-top:1px solid var(--sand-2)}
+.facts li{display:flex;gap:18px;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--sand-2);font-size:.95rem}
+.facts b{font-weight:600;color:var(--navy);text-transform:uppercase;letter-spacing:.12em;font-size:.76rem;padding-top:3px}
+.facts span{text-align:right}
+.photos{display:grid;gap:18px}
+.photos img{width:100%;object-fit:cover;border-radius:2px}
+.photos .a{aspect-ratio:4/5}
+.photos .b{aspect-ratio:3/2;width:78%;margin-left:auto;margin-top:-70px;border:8px solid #fff}
+figcaption{font-size:.78rem;letter-spacing:.06em;color:var(--muted);margin-top:8px}
+.strip{margin-top:clamp(40px,6vw,72px)}
+.strip img{width:100%;max-width:744px;aspect-ratio:744/249;object-fit:cover;border-radius:2px}
+
+/* gamme */
+.gamme{background:var(--sand)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#fff;display:flex;flex-direction:column;border-bottom:3px solid var(--wood);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px -18px rgba(10,28,54,.5)}
+.card figure{margin:0;overflow:hidden}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+.card:hover img{transform:scale(1.03)}
+.card .body{padding:24px 24px 28px;display:flex;flex-direction:column;flex:1}
+.card .n{font-size:.72rem;letter-spacing:.2em;color:var(--wood);font-weight:600}
+.card h3{font-size:1.65rem;color:var(--navy);margin:6px 0 4px}
+.card .sub{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:14px;font-weight:600}
+.card p{font-size:.97rem;color:#344055}
+.card ul{margin:auto 0 0;padding:14px 0 0;list-style:none;border-top:1px solid var(--sand-2);font-size:.9rem;color:var(--muted)}
+.card li{padding:3px 0 3px 16px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.85em;width:7px;height:1px;background:var(--wood)}
+
+/* modes */
+.modes{background:var(--navy);color:#fff}
+.modes .head h2{color:#fff}.modes .num{color:#e0b48f;border-color:#e0b48f}.modes .eyebrow{color:#e0b48f}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.25)}
+.col{padding:32px 32px 8px 0}
+.col+.col{padding-left:32px;border-left:1px solid rgba(255,255,255,.18)}
+.col .n{font-family:var(--serif);color:#e0b48f;font-size:.95rem;letter-spacing:.2em}
+.col h3{font-size:1.7rem;margin:10px 0 14px}
+.col p{color:#cfd8e6;font-size:.98rem}
+.modes .foot{margin-top:40px;padding-top:28px;border-top:1px solid rgba(255,255,255,.25);display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;color:#cfd8e6}
+.modes .foot p{margin:0;max-width:44em}
+
+/* actualité */
+.news-box{display:grid;grid-template-columns:.8fr 1.2fr;background:var(--sand);align-items:stretch}
+.news-box figure{margin:0}
+.news-box img{width:100%;height:100%;min-height:320px;object-fit:cover}
+.news-txt{padding:clamp(28px,5vw,64px)}
+.news-txt h3{font-size:clamp(1.6rem,3vw,2.3rem);color:var(--navy);margin-bottom:18px}
+.dates{display:inline-block;border-top:1px solid var(--wood);border-bottom:1px solid var(--wood);padding:8px 0;margin-bottom:20px;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:var(--wood);font-weight:600}
+
+/* occasions */
+.occ{background:var(--white)}
+.occ-card{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);border:1px solid var(--sand-2);padding:clamp(24px,4vw,56px)}
+.occ-card h3{font-size:clamp(1.7rem,3vw,2.4rem);color:var(--navy);margin-bottom:6px}
+.occ-card .sub{color:var(--red);text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:600;margin-bottom:18px}
+.price{font-family:var(--serif);font-size:2.4rem;color:var(--wood);line-height:1}
+.price small{display:block;font-family:var(--sans);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+dl.spec{margin:0}
+dl.spec div{display:flex;gap:16px;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--sand-2)}
+dl.spec dt{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);font-weight:600;flex:none;padding-top:3px}
+dl.spec dd{margin:0;text-align:right}
+
+/* contact */
+.contact{background:var(--sand)}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,90px)}
+.coords p{margin-bottom:.4em}
+.coords .big{font-family:var(--serif);font-size:1.5rem;color:var(--navy)}
+.coords a{color:var(--navy);text-decoration-color:var(--wood);text-underline-offset:4px}
+.coords .blk{margin-bottom:28px}
+.coords .lbl{font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--wood);font-weight:600;display:block;margin-bottom:6px}
+form{display:grid;gap:18px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);font-weight:600;margin-bottom:6px}
+input,textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:1px solid #cdbf a5;border:1px solid #cbbd a3;border:1px solid #cabda3;border-radius:2px;padding:12px 14px}
+input:focus,textarea:focus{outline:2px solid var(--navy);outline-offset:1px}
+textarea{min-height:140px;resize:vertical}
+#msg{margin:0;padding:14px 16px;background:var(--navy);color:#fff;border-left:4px solid var(--red)}
+#msg[hidden]{display:none}
+
+footer{background:var(--navy-2);color:#b9c4d6;padding:48px 0 28px;font-size:.92rem}
+.foot-grid{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:center;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.12)}
+footer img{height:48px;width:auto}
+footer a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+.legal{padding-top:20px;font-size:.78rem;letter-spacing:.04em;color:#8c9ab0}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  .card,.card img{transition:none}
+}
+
+/* tablette */
+@media (max-width:1020px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .intro-grid,.contact-grid,.occ-card{grid-template-columns:1fr}
+  .news-box{grid-template-columns:1fr}
+  .news-box img{min-height:0;aspect-ratio:16/9}
+  .photos{max-width:560px}
+}
+@media (max-width:860px){
+  .burger{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:var(--navy);border-bottom:3px solid var(--wood);display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:8px 24px 20px}
+  nav.main a{display:block;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+  header.site .wrap{position:relative}
+  .cols{grid-template-columns:1fr}
+  .col,.col+.col{padding:28px 0;border-left:0}
+  .col+.col{border-top:1px solid rgba(255,255,255,.18)}
+}
+@media (max-width:620px){
+  body{font-size:1rem}
+  .wrap{padding:0 18px}
+  .cards,.row{grid-template-columns:1fr}
+  .head{grid-template-columns:1fr;gap:10px}
+  .num{grid-row:auto;justify-self:start;padding-right:30px}
+  .hero::after{background:linear-gradient(180deg,rgba(10,28,54,.55) 0%,rgba(10,28,54,.88) 100%)}
+  .hero .tag{display:none}
+  .btn{width:100%}
+  .facts li,dl.spec div{flex-direction:column;gap:2px}
+  .facts span,dl.spec dd{text-align:left}
+  .photos .b{width:86%;margin-top:-40px}
+  .logo img{height:44px}
+}
+</style>
+</head>
+<body>
+<a class="sr skip" href="#contenu">Aller au contenu</a>
+<div class="maq">Maquette non contractuelle réalisée par Hoijtink Digital — proposition de refonte</div>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#accueil" aria-label="Chantier Naval Grand Largue — accueil">
+      <img src="assets/img/logo.jpg" alt="Logo Grand Largue : deux voiles blanches et le nom en capitales blanches sur fond bleu marine" width="176" height="52">
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><span></span></button>
+    <nav class="main" id="nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#chantier">Le chantier</a></li>
+        <li><a href="#gamme">La gamme</a></li>
+        <li><a href="#formules">Formules</a></li>
+        <li><a href="#actualite">Actualité</a></li>
+        <li><a href="#occasions">Occasions</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+<div class="hero" id="accueil">
+  <img src="assets/img/stirven-spi.jpg" alt="Un Stir Ven sous spi turquoise, toutes voiles dehors" width="1600" height="1000" fetchpriority="high">
+  <div class="wrap">
+    <p class="eyebrow">Chantier naval · Saint-Briac-sur-Mer</p>
+    <h1>La plaisance classique d'aujourd'hui</h1>
+    <p class="lead">Bateaux en bois d'inspiration traditionnelle, construits sur les plans de l'architecte naval François Vivier.</p>
+    <div class="btns">
+      <a class="btn btn-red" href="#gamme">Découvrir la gamme</a>
+      <a class="btn btn-line" href="#contact">Nous contacter</a>
+    </div>
+  </div>
+  <span class="tag">Depuis 1998</span>
+</div>
+
+<section class="intro" id="chantier">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="num">01</span>
+      <p class="eyebrow">Le chantier</p>
+      <h2>Un savoir-faire, un architecte</h2>
+    </div>
+    <div class="intro-grid">
+      <div class="rv">
+        <blockquote class="quote">« Faire le choix d'un bateau GRAND LARGUE, c'est choisir à la fois d'excellentes qualités nautiques et une esthétique réussie. »</blockquote>
+        <p class="dropcap">Faire le choix d'un bateau GRAND LARGUE, c'est choisir à la fois d'excellentes qualités nautiques et une esthétique réussie qui permettront d'atteindre en navigation, grâce au savoir-faire de l'architecte naval François Vivier, un plaisir exceptionnel.</p>
+        <p>D'inspiration traditionnelle, le chantier a progressivement mis au point l'utilisation de la découpe numérique, qui permet de rendre compétitive la construction de bateaux en bois solides et durables et la réalisation de kits simplifiant le travail des constructeurs amateurs.</p>
+        <p>Le chantier est à disposition pour tout projet de construction, barre en main ou en kit, sur les plans de François Vivier, modèle de la gamme ou non.</p>
+        <ul class="facts">
+          <li><b>Création</b><span>1998, près de Dinan</span></li>
+          <li><b>Architecte</b><span>François Vivier</span></li>
+          <li><b>Gamme</b><span>6 modèles</span></li>
+          <li><b>Adresse</b><span>Saint-Briac-sur-Mer</span></li>
+        </ul>
+      </div>
+      <div class="photos rv">
+        <figure style="margin:0"><img class="a" src="assets/img/minahouet2.jpg" alt="Un Minahouët sous voile, vu de près" width="800" height="1000" loading="lazy"></figure>
+        <figure style="margin:0"><img class="b" src="assets/img/morbic12-terre.jpg" alt="Un Morbic 12 bleu posé sur sa remorque" width="900" height="600" loading="lazy"></figure>
+      </div>
+    </div>
+    <figure class="strip rv" style="margin-bottom:0">
+      <img src="assets/img/sortie-nautique.jpg" alt="Plusieurs voiliers traditionnels en sortie en mer" width="744" height="249" loading="lazy">
+      <figcaption>Sortie nautique de voiliers traditionnels.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="gamme" id="gamme">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="num">02</span>
+      <p class="eyebrow">La gamme</p>
+      <h2>Six modèles, une même élégance</h2>
+    </div>
+    <div class="cards">
+      <article class="card rv">
+        <figure><img src="assets/img/morbic12.jpg" alt="Un Morbic blanc manœuvré à la godille" width="800" height="600" loading="lazy"></figure>
+        <div class="body">
+          <span class="n">01</span><h3>Morbic</h3><p class="sub">Annexe à clin · 8, 10 ou 12 pieds</p>
+          <p>Petite annexe traditionnelle à clin, aux formes classiques de canot avec étrave.</p>
+          <ul><li>Morbic 8 : annexe très légère pour 3 personnes</li><li>Morbic 12 : dériveur léger pour 1 à 3 équipiers, voile au tiers, 2 bancs de nage</li></ul>
+        </div>
+      </article>
+      <article class="card rv">
+        <figure><img src="assets/img/minahouet.jpg" alt="Un Minahouët sous voile" width="800" height="600" loading="lazy"></figure>
+        <div class="body">
+          <span class="n">02</span><h3>Minahouët</h3><p class="sub">Voile-aviron</p>
+          <p>Dessiné par François Vivier : promenade familiale à la voile, remontée de ria à l'aviron, randonnée nautique, régates, pêche.</p>
+          <ul><li>Deux gréements : misaine traditionnelle ou sloup au tiers (gréable en cat-boat)</li><li>Kit contreplaqué découpé sur machine numérique</li></ul>
+        </div>
+      </article>
+      <article class="card rv">
+        <figure><img src="assets/img/beniguet.jpg" alt="Un Béniguet sous voile près de la côte" width="800" height="600" loading="lazy"></figure>
+        <div class="body">
+          <span class="n">03</span><h3>Béniguet</h3><p class="sub">Bateau à cabine</p>
+          <p>Pour la sortie à la journée : abri, sieste, nuit possible.</p>
+          <ul><li>Cockpit avec bancs de 2 mètres</li><li>Dérive métallique pivotante</li><li>Contreplaqué-époxy à clin, kit en découpe numérique</li></ul>
+        </div>
+      </article>
+      <article class="card rv">
+        <figure><img src="assets/img/stirven22.jpg" alt="Un Stir Ven 22 sous voile" width="800" height="600" loading="lazy"></figure>
+        <div class="body">
+          <span class="n">04</span><h3>Stir Ven 22</h3><p class="sub">Promenade rapide</p>
+          <p>Agréable à barrer, transportable sur remorque, gréé en une demi-heure.</p>
+          <ul><li>Nuit possible : 2 sous pont et 2 sous tente de cockpit</li><li>Dérive lest de 180 kg</li><li>Homologué catégorie de conception européenne C</li></ul>
+        </div>
+      </article>
+      <article class="card rv">
+        <figure><img src="assets/img/stirven19.jpg" alt="Un Stir Ven 19 rouge sous voile" width="800" height="600" loading="lazy"></figure>
+        <div class="body">
+          <span class="n">05</span><h3>Stir Ven 19</h3><p class="sub">Le petit frère</p>
+          <p>Un mètre de moins que le Stir Ven 22, pour 535 kg (ballast vide).</p>
+          <ul><li>Ballast liquide de 240 litres</li><li>Cockpit auto-videur</li><li>Gréement en un quart d'heure</li><li>Version petite cabine existante</li></ul>
+        </div>
+      </article>
+      <article class="card rv">
+        <figure><img src="assets/img/meaban.jpg" alt="Un Méaban bleu sous voile" width="800" height="600" loading="lazy"></figure>
+        <div class="body">
+          <span class="n">06</span><h3>Méaban</h3><p class="sub">Plaisance traditionnelle</p>
+          <p>La taille maximale pour rester transportable sur remorque. Étrave verticale, hiloires en bois verni.</p>
+          <ul><li>Sloup houari (version sloup bermudien possible)</li><li>4 couchettes, petit bloc cuisine</li><li>Cockpit étanche et autovideur</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="modes" id="formules">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="num">03</span>
+      <p class="eyebrow">Formules</p>
+      <h2>Barre en main, kit ou location</h2>
+    </div>
+    <div class="cols rv">
+      <div class="col"><span class="n">I</span><h3>Barre en main</h3><p>Le bateau construit au chantier, prêt à naviguer.</p></div>
+      <div class="col"><span class="n">II</span><h3>En kit</h3><p>Des kits issus de la découpe numérique, qui simplifient le travail des constructeurs amateurs.</p></div>
+      <div class="col"><span class="n">III</span><h3>À la location</h3><p>Les modèles de la gamme sont également disponibles à la location.</p></div>
+    </div>
+    <div class="foot rv">
+      <p>Un projet sur les plans de François Vivier, modèle de la gamme ou non ? Le chantier est à votre disposition.</p>
+      <a class="btn btn-line" href="mailto:embarquez@grand-largue.fr">Parler de mon projet</a>
+    </div>
+  </div>
+</section>
+
+<section id="actualite">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="num">04</span>
+      <p class="eyebrow">Actualité</p>
+      <h2>Rendez-vous au salon</h2>
+    </div>
+    <div class="news-box rv">
+      <figure><img src="assets/img/meaban.jpg" alt="Un Méaban bleu sous voile, modèle exposé au salon" width="800" height="900" loading="lazy"></figure>
+      <div class="news-txt">
+        <span class="dates">29 octobre – 1er novembre 2026</span>
+        <h3>Mille Sabords du Crouesty</h3>
+        <p>Grand Largue au Mille Sabords du Crouesty, au Village Nord.</p>
+        <p>Exposition d'un Méaban et d'un Petit Tréhot, la nouveauté et bateau personnel de l'architecte naval François Vivier.</p>
+        <a class="btn btn-navy" href="mailto:embarquez@grand-largue.fr?subject=Mille%20Sabords%20du%20Crouesty">Nous écrire</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="occ" id="occasions" style="padding-top:0">
+  <div class="wrap">
+    <hr class="rule" style="margin-bottom:clamp(64px,9vw,120px)">
+    <div class="head rv">
+      <span class="num">05</span>
+      <p class="eyebrow">Occasions</p>
+      <h2>Une occasion à saisir</h2>
+    </div>
+    <div class="occ-card rv">
+      <div>
+        <h3>Ebihen 16 misainier</h3>
+        <p class="sub">Construit en 2014</p>
+        <p>Canot traditionnel breton en petites lattes époxy, en contreplaqué, dessiné par l'architecte François Vivier. Bon état général.</p>
+        <p class="price">6 000 €<small>Départ chantier</small></p>
+      </div>
+      <dl class="spec">
+        <div><dt>Longueur</dt><dd>4,83 m</dd></div>
+        <div><dt>Construction</dt><dd>Contreplaqué, lattes époxy</dd></div>
+        <div><dt>Gréement</dt><dd>Misainier complet</dd></div>
+        <div><dt>Équipement</dt><dd>Aviron de godille, taud de mouillage</dd></div>
+        <div><dt>Moteur</dt><dd>Hors-bord Mercury 4 temps 6 CV</dd></div>
+        <div><dt>Remorque</dt><dd>Incluse</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="num">06</span>
+      <p class="eyebrow">Contact</p>
+      <h2>Embarquez avec nous</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="coords rv">
+        <div class="blk"><span class="lbl">Interlocuteur</span><p class="big">Pierre-Yves de la Rivière</p></div>
+        <div class="blk"><span class="lbl">Téléphone</span><p class="big"><a href="tel:+33299889193">02 99 88 91 93</a></p></div>
+        <div class="blk"><span class="lbl">Email</span><p><a href="mailto:embarquez@grand-largue.fr">embarquez@grand-largue.fr</a></p></div>
+        <div class="blk"><span class="lbl">Chantier</span><p>Zone d'Activité de la Ville au Coq<br>35800 Saint-Briac-sur-Mer</p></div>
+      </div>
+      <form id="form" class="rv" novalidate>
+        <div class="row">
+          <div><label for="nom">Nom</label><input id="nom" name="nom" type="text" autocomplete="name"></div>
+          <div><label for="mail">Email</label><input id="mail" name="mail" type="email" autocomplete="email"></div>
+        </div>
+        <div><label for="sujet">Sujet</label><input id="sujet" name="sujet" type="text" placeholder="Modèle, kit, location, occasion…"></div>
+        <div><label for="texte">Message</label><textarea id="texte" name="texte"></textarea></div>
+        <div><button class="btn btn-navy" type="submit">Envoyer</button></div>
+        <p id="msg" role="status" hidden>Merci, ceci est une maquette de démonstration.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <img src="assets/img/logo.jpg" alt="Logo Grand Largue" width="160" height="48" loading="lazy">
+      <p style="margin:0">Zone d'Activité de la Ville au Coq · 35800 Saint-Briac-sur-Mer<br>
+      <a href="tel:+33299889193">02 99 88 91 93</a> · <a href="mailto:embarquez@grand-largue.fr">embarquez@grand-largue.fr</a></p>
+    </div>
+    <p class="legal">La plaisance classique d'aujourd'hui · Maquette non contractuelle réalisée par Hoijtink Digital — proposition de refonte.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('burger'),n=document.getElementById('nav');
+  function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');}
+  b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+  n.addEventListener('click',function(e){if(e.target.tagName==='A')set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
+  document.getElementById('form').addEventListener('submit',function(e){
+    e.preventDefault();document.getElementById('msg').hidden=false;
+  });
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion:reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.1});
+    els.forEach(function(el){io.observe(el);});
+  }else{els.forEach(function(el){el.classList.add('in');});}
+})();
+</script>
+</body>
+</html>

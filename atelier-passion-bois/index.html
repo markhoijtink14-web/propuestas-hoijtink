@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Atelier Passion Bois — Ébénistes à Bayonne, Pays Basque</title>
+<link rel="icon" type="image/jpeg" href="assets/img/logo.jpg">
+<meta name="description" content="Atelier Passion Bois : ébénisterie, création de meubles sur mesure et restauration de meubles anciens à Bayonne, Pays Basque.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lin:#f4efe4;
+  --lin-2:#ebe3d3;
+  --bois:#d9bf98;
+  --bois-clair:#e6d2b0;
+  --noyer:#5a3d27;
+  --encre:#1d1914;
+  --gris:#5d554a;
+  --foret:#2f4a37;
+  --foret-2:#243a2b;
+  --filet:rgba(29,25,20,.18);
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Karla",system-ui,sans-serif;
+  --max:1240px;
+  --pad:clamp(1.25rem,4vw,3rem);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--lin);color:var(--encre);font-family:var(--sans);font-size:1.0625rem;line-height:1.65;overflow-x:hidden;overflow-wrap:break-word}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.wrap{max-width:var(--max);margin:0 auto;padding-inline:var(--pad)}
+.eyebrow{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:var(--foret);display:flex;align-items:center;gap:.9rem;margin-bottom:1.4rem}
+.eyebrow::before{content:"";width:2.4rem;height:1px;background:currentColor;flex:none}
+.num{font-family:var(--serif);font-style:italic;color:var(--noyer);font-size:1rem}
+h2{font-size:clamp(2.1rem,5vw,3.6rem)}
+section{padding-block:clamp(4rem,9vw,8rem)}
+.btn{display:inline-block;padding:.95rem 1.6rem;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;font-weight:500;border:1px solid var(--encre);transition:background .25s,color .25s,border-color .25s;cursor:pointer;font-family:var(--sans);background:none;color:var(--encre)}
+.btn-plein{background:var(--foret);border-color:var(--foret);color:#f4efe4}
+.btn-plein:hover{background:var(--foret-2)}
+.btn:hover{background:var(--encre);color:var(--lin)}
+.btn-plein:hover{color:#f4efe4}
+.btn-clair{border-color:#f4efe4;color:#f4efe4}
+.btn-clair:hover{background:#f4efe4;color:var(--encre)}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+
+/* bandeau */
+.maquette{background:var(--encre);color:#d9d0c0;font-size:.72rem;letter-spacing:.06em;text-align:center;padding:.45rem 1rem;line-height:1.4}
+
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(244,239,228,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--filet)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.8rem;text-decoration:none}
+.logo img{width:auto;height:46px;aspect-ratio:500/104;object-fit:contain;border:1px solid var(--filet)}
+.logo span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.logo span{font-family:var(--serif);font-size:1.35rem;font-weight:500;line-height:1}
+.logo small{display:block;font-family:var(--sans);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-top:.3rem}
+nav ul{display:flex;gap:1.8rem;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:.4rem 0;border-bottom:1px solid transparent}
+nav a:hover{border-color:var(--foret);color:var(--foret)}
+.burger{display:none;background:none;border:1px solid var(--encre);width:44px;height:44px;padding:0;cursor:pointer;position:relative}
+.burger span,.burger span::before,.burger span::after{position:absolute;left:11px;right:11px;height:1.5px;background:var(--encre);content:"";transition:transform .25s,top .25s,background .2s}
+.burger span{top:21px}
+.burger span::before{left:0;right:0;top:-6px}
+.burger span::after{left:0;right:0;top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* hero */
+.hero{padding:0;position:relative;background:var(--encre);color:#f4efe4;min-height:min(86vh,820px);display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,12,.25) 0%,rgba(20,16,12,.2) 35%,rgba(20,16,12,.82) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-block:clamp(3rem,8vw,6rem);width:100%}
+.hero .eyebrow{color:#e6d2b0}
+.hero h1{font-size:clamp(2.6rem,8vw,6rem);max-width:15ch;font-weight:500}
+.hero h1 em{font-style:italic;color:var(--bois-clair)}
+.hero p.lead{max-width:36rem;font-size:1.1rem;margin:1.6rem 0 2rem;color:#eadfca}
+
+/* frères */
+.duo{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.duo .txt h2{margin-bottom:1.6rem}
+.citation{font-family:var(--serif);font-style:italic;font-size:clamp(1.35rem,2.4vw,1.8rem);line-height:1.35;border-left:2px solid var(--foret);padding-left:1.3rem;margin:0 0 1.8rem;color:var(--noyer)}
+.duo figure{margin:0}
+.duo figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+figcaption{font-size:.78rem;color:var(--gris);margin-top:.7rem;letter-spacing:.04em}
+.signature{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gris);margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid var(--filet)}
+
+/* métiers */
+.metiers{background:var(--lin-2)}
+.metiers-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--encre);border-bottom:1px solid var(--encre)}
+.metier{padding:clamp(1.8rem,4vw,3.5rem) clamp(1.2rem,3vw,3rem);}
+.metier+.metier{border-left:1px solid var(--encre)}
+.metier h3{font-size:clamp(1.9rem,3.5vw,2.8rem);margin:.6rem 0 1.2rem}
+.metier ul{padding:0;margin:1.2rem 0 0;list-style:none}
+.metier li{padding:.55rem 0;border-top:1px solid var(--filet);font-size:.98rem}
+.metier li::before{content:"— ";color:var(--foret)}
+.sect-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem 3rem;margin-bottom:clamp(2rem,5vw,3.5rem)}
+.sect-head p{max-width:30rem;color:var(--gris);margin:0}
+
+/* galeries */
+.galerie{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.8rem)}
+.carte{margin:0;background:var(--bois);padding:.7rem .7rem 0;display:flex;flex-direction:column}
+.carte .cadre{overflow:hidden;background:var(--bois-clair)}
+.carte img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .8s ease}
+.carte:hover img{transform:scale(1.04)}
+.carte figcaption{padding:.9rem .3rem 1rem;color:var(--encre);font-size:.92rem;margin:0;display:flex;gap:.7rem;align-items:baseline;flex:1}
+.carte figcaption b{font-family:var(--serif);font-style:italic;font-weight:500;color:var(--noyer);font-size:1rem;flex:none}
+.carte.large{grid-column:span 2}
+.carte.large img{aspect-ratio:8/5}
+.restauration{background:var(--foret-2);color:#efe7d6}
+.restauration .eyebrow{color:#cdbf9f}
+.restauration .sect-head p{color:#cfc6b2}
+.restauration .num{color:var(--bois)}
+.resto-intro{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,5vw,5rem);margin-bottom:clamp(2.5rem,5vw,4rem);padding-bottom:clamp(2rem,4vw,3rem);border-bottom:1px solid rgba(239,231,214,.25)}
+.methodes{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.methodes li{border:1px solid rgba(239,231,214,.4);padding:.35rem .9rem;font-size:.85rem;letter-spacing:.04em}
+.creation .resto-intro{border-color:var(--filet)}
+
+/* savoir-faire */
+.etapes{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1rem,2.5vw,2rem);margin:0 0 clamp(3rem,6vw,5rem);padding:0;list-style:none;counter-reset:e}
+.etapes li{border-top:2px solid var(--foret);padding-top:1rem}
+.etapes li::before{counter-increment:e;content:"0" counter(e);font-family:var(--serif);font-style:italic;color:var(--noyer);font-size:1.1rem;display:block;margin-bottom:.4rem}
+.etapes strong{font-family:var(--serif);font-size:1.5rem;font-weight:500;display:block;line-height:1.15;margin-bottom:.4rem}
+.etapes span{font-size:.92rem;color:var(--gris);display:block}
+.sf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.5vw,2rem)}
+.sf-item img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.sf-item h3{font-size:1.7rem;margin:1.1rem 0 .5rem}
+.sf-item p{color:var(--gris);font-size:.97rem}
+.faits{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1.5rem,4vw,4rem);margin-top:clamp(3rem,6vw,5rem);padding-top:clamp(2rem,4vw,3rem);border-top:1px solid var(--encre)}
+.faits h3{font-size:1.6rem;margin-bottom:.8rem}
+.faits ul{margin:0;padding:0;list-style:none}
+.faits li{padding:.5rem 0;border-top:1px solid var(--filet)}
+
+/* stock */
+.stock{background:var(--lin-2)}
+.pieces{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.5rem)}
+.piece{background:var(--lin);border:1px solid var(--filet);display:flex;flex-direction:column}
+.piece .cadre{background:var(--bois);padding:.7rem}
+.piece img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.piece .vide{aspect-ratio:4/3;background:var(--bois-clair);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--noyer);text-align:center;padding:1rem}
+.piece .corps{padding:1.4rem 1.4rem 1.6rem;display:flex;flex-direction:column;flex:1}
+.piece h3{font-size:1.8rem;margin-bottom:.8rem}
+.piece dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem 1.2rem;margin:0 0 1.2rem;font-size:.95rem}
+.piece dt{color:var(--gris);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;padding-top:.2rem}
+.piece dd{margin:0}
+.prix{margin-top:auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem;border-top:1px solid var(--filet);padding-top:1rem}
+.prix strong{font-family:var(--serif);font-size:1.9rem;font-weight:500}
+.prix small{font-size:.75rem;color:var(--gris);letter-spacing:.08em}
+.dispo{display:inline-block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--foret);border:1px solid var(--foret);padding:.15rem .6rem;margin-bottom:.8rem;align-self:flex-start}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem)}
+.coord{font-style:normal;margin:1.6rem 0}
+.coord p{padding:.8rem 0;border-top:1px solid var(--filet);margin:0}
+.coord p:last-child{border-bottom:1px solid var(--filet)}
+.coord span{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gris)}
+.coord a{text-decoration:none;border-bottom:1px solid var(--foret)}
+form{display:grid;gap:1.1rem;background:var(--lin-2);padding:clamp(1.3rem,3vw,2.2rem);border:1px solid var(--filet)}
+label{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);display:grid;gap:.35rem}
+input,textarea,select{font:inherit;font-size:1rem;color:var(--encre);background:var(--lin);border:1px solid var(--filet);padding:.75rem .85rem;width:100%;border-radius:0;text-transform:none;letter-spacing:0}
+input:focus,textarea:focus,select:focus,.btn:focus-visible,a:focus-visible,.burger:focus-visible{outline:2px solid var(--foret);outline-offset:2px}
+textarea{min-height:140px;resize:vertical}
+#merci{display:none;border-left:3px solid var(--foret);padding:.6rem 1rem;background:var(--lin);margin:0}
+#merci.on{display:block}
+.note{font-size:.8rem;color:var(--gris);margin:0}
+
+/* footer */
+footer{background:var(--encre);color:#cfc6b4;padding:3rem 0 2rem;font-size:.92rem}
+.foot{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem}
+footer h4{font-family:var(--sans);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#a99f8b;font-weight:500;margin-bottom:.8rem}
+footer p{margin:0 0 .3rem}
+footer a{text-decoration:none;border-bottom:1px solid rgba(207,198,180,.4)}
+.legal{margin-top:2.5rem;padding-top:1.2rem;border-top:1px solid rgba(207,198,180,.2);font-size:.8rem;color:#a99f8b}
+
+/* reveal */
+@media (prefers-reduced-motion:no-preference){
+  .rv{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
+  .rv.in{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* tablette */
+@media (max-width:1000px){
+  .galerie{grid-template-columns:repeat(2,1fr)}
+  .carte.large{grid-column:span 2}
+  .etapes{grid-template-columns:repeat(2,1fr)}
+  .sf-grid{grid-template-columns:1fr 1fr}
+  .sf-grid .sf-item:last-child{grid-column:span 2}
+  .foot{grid-template-columns:1fr 1fr}
+  .foot>div:first-child{grid-column:span 2}
+}
+/* mobile / nav */
+@media (max-width:860px){
+  .burger{display:block}
+  nav{position:absolute;left:0;right:0;top:100%;background:var(--lin);border-bottom:1px solid var(--filet);display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:.5rem var(--pad) 1.2rem}
+  nav li{border-bottom:1px solid var(--filet)}
+  nav a{display:block;padding:.95rem 0;border:0}
+  header.site .wrap{position:relative}
+  .duo,.metiers-grid,.resto-intro,.contact-grid,.pieces,.faits{grid-template-columns:1fr}
+  .metier+.metier{border-left:0;border-top:1px solid var(--encre)}
+  .duo figure{order:-1}
+}
+@media (max-width:600px){
+  body{font-size:1rem}
+  .galerie{grid-template-columns:1fr}
+  .carte.large{grid-column:auto}
+  .carte.large img{aspect-ratio:4/5}
+  .etapes{grid-template-columns:1fr}
+  .sf-grid{grid-template-columns:1fr}
+  .sf-grid .sf-item:last-child{grid-column:auto}
+  .foot{grid-template-columns:1fr}
+  .foot>div:first-child{grid-column:auto}
+  .btns .btn{width:100%;text-align:center}
+  .logo small{display:none}
+  .hero{min-height:88vh}
+}
+</style>
+</head>
+<body>
+
+<div class="maquette">Maquette non contractuelle réalisée par Hoijtink Digital — proposition de refonte</div>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Atelier Passion Bois — accueil">
+      <img src="assets/img/logo.jpg" width="112" height="112" alt="Logo « passion bois » avec un petit arbre, sur fond de bois clair">
+      <span>Atelier Passion Bois<small>Ébénistes · Bayonne</small></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span></button>
+    <nav id="menu" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#atelier">L'atelier</a></li>
+        <li><a href="#creation">Création</a></li>
+        <li><a href="#restauration">Restauration</a></li>
+        <li><a href="#savoir-faire">Savoir-faire</a></li>
+        <li><a href="#boutique">Boutique</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-label="Présentation">
+  <img src="assets/img/atelier-exterieur.jpg" width="1600" height="1000" alt="L'atelier en bois vu à travers des roseaux, à Bayonne">
+  <div class="wrap">
+    <p class="eyebrow">Ébénisterie · Bayonne, Pays Basque</p>
+    <h1>Le bois, <em>notre passion</em>, notre métier.</h1>
+    <p class="lead">Fabrication de meubles sur mesure et restauration de meubles anciens, de la grume jusqu'à la dernière touche de vernis.</p>
+    <div class="btns">
+      <a class="btn btn-plein" href="#creation">Découvrir nos créations</a>
+      <a class="btn btn-clair" href="#contact">Confier une restauration</a>
+    </div>
+  </div>
+</section>
+
+<section id="atelier">
+  <div class="wrap duo">
+    <div class="txt rv">
+      <p class="eyebrow"><span class="num">01</span> Les frères · L'atelier</p>
+      <h2>Ébénistes, designers et restaurateurs.</h2>
+      <blockquote class="citation">« Le bois, cette matière noble et chaude, est l'objet de notre passion. Sa transformation, son modelage, sa restauration est notre métier. »</blockquote>
+      <p>Jean-Michel et Alain Marticorena, frères, travaillent « depuis le siècle dernier ». Adeptes du 100 % fait maison, ils réalisent toutes les étapes à quatre mains : du premier coup de crayon jusqu'au vernis final.</p>
+      <p>Depuis l'été 2013, l'atelier occupe un nouveau bâtiment entièrement dédié à la fabrication et à la restauration de meubles.</p>
+      <p class="signature">Jean-Michel &amp; Alain Marticorena</p>
+    </div>
+    <figure class="rv">
+      <img src="assets/img/atelier-foret.jpg" width="1200" height="900" loading="lazy" alt="Lisière de forêt et bâtiments de l'atelier Passion Bois">
+      <figcaption>L'atelier, en lisière de forêt.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="metiers" aria-label="Nos deux métiers">
+  <div class="wrap">
+    <div class="metiers-grid">
+      <article class="metier rv">
+        <span class="num">I</span>
+        <h3>Création sur mesure</h3>
+        <p>Meubles design, contemporains et classiques. Toutes nos créations sont des pièces uniques, sur commande ou pour les foires et salons.</p>
+        <a class="btn" href="#creation">Voir les créations</a>
+      </article>
+      <article class="metier rv">
+        <span class="num">II</span>
+        <h3>Restauration</h3>
+        <p>Meubles marquetés et massifs, d'époque comme contemporains et art déco : remettre en état un objet tel qu'il était à l'origine.</p>
+        <a class="btn" href="#restauration">Voir les restaurations</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="creation" class="creation">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div>
+        <p class="eyebrow"><span class="num">02</span> Création sur mesure</p>
+        <h2>Des pièces uniques.</h2>
+      </div>
+    </div>
+    <div class="resto-intro rv">
+      <p>Fabrication de meubles sur mesure, design, contemporains et classiques. Toutes les créations sont des pièces uniques, réalisées sur commande ou pour les foires et salons.</p>
+      <p>Notre démarche est assistée par ordinateur : après avoir défini vos besoins, nous photographions le lieu, puis une ébauche en 3 dimensions est intégrée sur la photo pour visualiser le meuble avant sa fabrication.</p>
+    </div>
+    <div class="galerie">
+      <figure class="carte large rv"><div class="cadre"><img src="assets/img/creation-bureau-rorschach.jpg" width="1600" height="1000" loading="lazy" alt="Bureau « Rorschach » en chêne"></div><figcaption><b>01</b> Bureau « Rorschach », chêne</figcaption></figure>
+      <figure class="carte rv"><div class="cadre"><img src="assets/img/creation-console-gravity.jpg" width="1000" height="1250" loading="lazy" alt="Console « Gravity # 5 »"></div><figcaption><b>02</b> Console « Gravity # 5 »</figcaption></figure>
+      <figure class="carte rv"><div class="cadre"><img src="assets/img/creation-bureau-ministre.jpg" width="1000" height="1250" loading="lazy" alt="Bureau de Ministre à plateau en chêne"></div><figcaption><b>03</b> Bureau de Ministre</figcaption></figure>
+      <figure class="carte rv"><div class="cadre"><img src="assets/img/creation-fauteuil-chene.jpg" width="1000" height="1250" loading="lazy" alt="Fauteuil contemporain en chêne"></div><figcaption><b>04</b> Fauteuil contemporain en chêne</figcaption></figure>
+      <figure class="carte rv"><div class="cadre"><img src="assets/img/creation-meuble-art-deco-palissandre.jpg" width="1000" height="1250" loading="lazy" alt="Meuble art déco en palissandre"></div><figcaption><b>05</b> Meuble art déco en palissandre</figcaption></figure>
+      <figure class="carte rv"><div class="cadre"><img src="assets/img/creation-bibliotheque-kube.jpg" width="1000" height="1250" loading="lazy" alt="Bibliothèque contemporaine Kube en châtaignier"></div><figcaption><b>06</b> Bibliothèque contemporaine Kube, châtaignier</figcaption></figure>
+      <figure class="carte rv"><div class="cadre"><img src="assets/img/creation-bureau-art-deco-acajou.jpg" width="1000" height="1250" loading="lazy" alt="Bureau art déco en acajou de Cuba"></div><figcaption><b>07</b> Bureau art déco, acajou de Cuba</figcaption></figure>
+    </div>
+    <div class="btns rv" style="margin-top:2.5rem"><a class="btn btn-plein" href="mailto:contact@atelierpassionbois.com?subject=Projet%20de%20cr%C3%A9ation%20sur%20mesure">Parler de votre projet</a></div>
+  </div>
+</section>
+
+<section id="restauration" class="restauration">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div>
+        <p class="eyebrow"><span class="num">03</span> Restauration</p>
+        <h2>Remettre en état, tel qu'à l'origine.</h2>
+      </div>
+    </div>
+    <div class="resto-intro rv">
+      <div>
+        <p>Restaurer, c'est remettre en état un objet tel qu'il était à l'origine, dans le respect des méthodes ancestrales. Nous avons une affinité particulière pour l'âge d'or de l'ébénisterie française, les XVIIe et XVIIIe siècles.</p>
+      </div>
+      <ul class="methodes" aria-label="Méthodes ancestrales">
+        <li>Colles anciennes (os, poisson…)</li>
+        <li>Vernis gomme-laque au tampon</li>
+        <li>Déplacage</li>
+        <li>Décoloration</li>
+        <li>Patine</li>
+      </ul>
+    </div>
+    <div class="galerie">
+      <figure class="carte large rv"><div class="cadre"><img src="assets/img/restauration-secretaire-transition.jpg" width="1600" height="1000" loading="lazy" alt="Secrétaire d'époque Transition, marqueterie de bois de rose et bois de violette"></div><figcaption><b>01</b> Secrétaire époque Transition, marqueterie bois de rose et bois de violette</figcaption></figure>
+      <figure class="carte rv"><div class="cadre"><img src="assets/img/restauration-buffet-louis-xv.jpg" width="1000" height="1250" loading="lazy" alt="Buffet d'époque Louis XV restauré"></div><figcaption><b>02</b> Buffet époque Louis XV</figcaption></figure>
+      <figure class="carte rv"><div class="cadre"><img src="assets/img/restauration-bureau-plat-louis-xvi.jpg" width="1000" height="1250" loading="lazy" alt="Bureau plat d'époque Louis XVI restauré"></div><figcaption><b>03</b> Bureau plat d'époque Louis XVI</figcaption></figure>
+      <figure class="carte rv"><div class="cadre"><img src="assets/img/restauration-commode-louis-xv.jpg" width="1000" height="1250" loading="lazy" alt="Commode d'époque Louis XV restaurée"></div><figcaption><b>04</b> Commode époque Louis XV</figcaption></figure>
+      <figure class="carte rv"><div class="cadre"><img src="assets/img/restauration-bureau-cylindre.jpg" width="1000" height="1250" loading="lazy" alt="Bureau à cylindre d'époque Louis XVI en acajou"></div><figcaption><b>05</b> Bureau cylindre époque Louis XVI, acajou</figcaption></figure>
+      <figure class="carte rv"><div class="cadre"><img src="assets/img/restauration-buffet-art-deco.jpg" width="1000" height="1250" loading="lazy" alt="Buffet d'époque art déco restauré"></div><figcaption><b>06</b> Buffet époque art déco</figcaption></figure>
+    </div>
+    <div class="btns rv" style="margin-top:2.5rem"><a class="btn btn-clair" href="mailto:contact@atelierpassionbois.com?subject=Demande%20de%20restauration">Confier une restauration</a></div>
+  </div>
+</section>
+
+<section id="savoir-faire">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div>
+        <p class="eyebrow"><span class="num">04</span> Savoir-faire</p>
+        <h2>De la grume au vernis.</h2>
+      </div>
+      <p>100 % fait maison, toutes les étapes à quatre mains.</p>
+    </div>
+    <ol class="etapes rv">
+      <li><strong>La grume</strong><span>Scierie de bois local.</span></li>
+      <li><strong>Le crayon</strong><span>Le premier coup de crayon, puis l'ébauche en 3D.</span></li>
+      <li><strong>L'atelier</strong><span>Fabrication ou restauration, à quatre mains.</span></li>
+      <li><strong>Le vernis</strong><span>La dernière touche, pour finir.</span></li>
+    </ol>
+    <div class="sf-grid">
+      <article class="sf-item rv">
+        <img src="assets/img/scierie.jpg" width="1200" height="900" loading="lazy" alt="Scierie horizontale et grumes de bois local">
+        <h3>Une scierie de bois local</h3>
+        <p>Le travail commence à la grume : la scierie travaille du bois local.</p>
+      </article>
+      <article class="sf-item rv">
+        <img src="assets/img/atelier-foret.jpg" width="1200" height="900" loading="lazy" alt="Parcelle de forêt et bâtiments de l'atelier">
+        <h3>Une parcelle de forêt</h3>
+        <p>L'atelier a acquis une parcelle de forêt pour rendre à la terre sa consommation annuelle de bois.</p>
+      </article>
+      <article class="sf-item rv">
+        <img src="assets/img/atelier-exterieur.jpg" width="1200" height="900" loading="lazy" alt="Bardage en acacia de l'atelier, entouré de roseaux">
+        <h3>Un bâtiment pensé pour le bois</h3>
+        <p>Bardage extérieur en acacia du Pays Basque, panneaux acoustiques en cèdre.</p>
+      </article>
+    </div>
+    <div class="faits rv">
+      <div>
+        <h3>Énergie &amp; matière</h3>
+        <ul>
+          <li>Chauffage par chaudière biomasse, alimentée par le recyclage des copeaux et sciures.</li>
+          <li>Bardage extérieur en acacia du Pays Basque.</li>
+          <li>Panneaux acoustiques en cèdre.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Le bois au repos</h3>
+        <ul>
+          <li>Atmosphère de l'atelier stabilisée toute l'année entre 45 % et 60 % d'humidité.</li>
+          <li>Bâtiment entièrement dédié à la fabrication et à la restauration, depuis l'été 2013.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="boutique" class="stock">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div>
+        <p class="eyebrow"><span class="num">05</span> Boutique · Pièces en stock</p>
+        <h2>Pièces à emporter.</h2>
+      </div>
+      <p>Prix TTC.</p>
+    </div>
+    <div class="pieces">
+      <article class="piece rv">
+        <div class="cadre"><img src="assets/img/creation-bureau-ministre.jpg" width="1200" height="900" loading="lazy" alt="Bureau de Ministre, plateau en chêne et piètement en poirier"></div>
+        <div class="corps">
+          <span class="dispo">Disponible</span>
+          <h3>Bureau de Ministre</h3>
+          <dl>
+            <dt>Dimensions</dt><dd>L : 208 cm · H : 75 cm · P : 99 cm</dd>
+            <dt>Plateau</dt><dd>Chêne</dd>
+            <dt>Piètement</dt><dd>Poirier lamellé collé</dd>
+            <dt>Finition</dt><dd>Vernis acrylique mat</dd>
+          </dl>
+          <div class="prix"><strong>1 790 €</strong><small>TTC</small><a class="btn" href="mailto:contact@atelierpassionbois.com?subject=Bureau%20de%20Ministre">Me renseigner</a></div>
+        </div>
+      </article>
+      <article class="piece rv">
+        <div class="vide">Bibliothèque contemporaine</div>
+        <div class="corps">
+          <h3>Bibliothèque contemporaine</h3>
+          <dl>
+            <dt>Dimensions</dt><dd>L : 240 cm · H : 200 cm · P : 40 cm</dd>
+            <dt>Essence</dt><dd>Platane</dd>
+            <dt>Détails</dt><dd>Portes coulissantes, 4 tiroirs</dd>
+            <dt>Finition</dt><dd>Brut</dd>
+          </dl>
+          <div class="prix"><strong>2 400 €</strong><small>TTC</small><a class="btn" href="mailto:contact@atelierpassionbois.com?subject=Biblioth%C3%A8que%20contemporaine">Me renseigner</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div class="rv">
+      <p class="eyebrow"><span class="num">06</span> Contact &amp; accès</p>
+      <h2>Parlons de votre meuble.</h2>
+      <address class="coord">
+        <p><span>Atelier</span>Passion Bois - M.D.M.A sarl<br>6 Rue Fontaine de Guimbalet - ZI St Etienne<br>64100 Bayonne (Pays Basque)</p>
+        <p><span>Téléphone</span><a href="tel:+33559500783">05 59 50 07 83</a></p>
+        <p><span>Email</span><a href="mailto:contact@atelierpassionbois.com">contact@atelierpassionbois.com</a></p>
+        <p><span>Accès</span>TXIK TXAK ligne 32, arrêt « Henri de Navarre ».</p>
+      </address>
+      <div class="btns">
+        <a class="btn btn-plein" href="tel:+33559500783">Appeler l'atelier</a>
+        <a class="btn" href="mailto:contact@atelierpassionbois.com">Écrire un email</a>
+      </div>
+    </div>
+    <form id="form" class="rv" novalidate>
+      <label>Nom<input type="text" name="nom" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Votre projet
+        <select name="sujet">
+          <option>Création sur mesure</option>
+          <option>Restauration</option>
+          <option>Pièce de la boutique</option>
+          <option>Autre</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message"></textarea></label>
+      <button class="btn btn-plein" type="submit">Envoyer</button>
+      <p id="merci" role="status" aria-live="polite">Merci, ceci est une maquette de démonstration.</p>
+      <p class="note">Formulaire de démonstration : aucune donnée n'est envoyée.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h4>Atelier Passion Bois</h4>
+        <p>Ébénistes, designers et restaurateurs de meubles.</p>
+        <p>Jean-Michel &amp; Alain Marticorena</p>
+      </div>
+      <div>
+        <h4>Adresse</h4>
+        <p>Passion Bois - M.D.M.A sarl<br>6 Rue Fontaine de Guimbalet<br>ZI St Etienne<br>64100 Bayonne</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:+33559500783">05 59 50 07 83</a></p>
+        <p><a href="mailto:contact@atelierpassionbois.com">contact@atelierpassionbois.com</a></p>
+      </div>
+    </div>
+    <p class="legal">RC Bayonne 424 839 645 · Maquette non contractuelle réalisée par Hoijtink Digital — proposition de refonte.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('burger'),n=document.getElementById('menu');
+  function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')}
+  b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});
+  n.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+  document.getElementById('form').addEventListener('submit',function(e){
+    e.preventDefault();document.getElementById('merci').classList.add('on');
+  });
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
