@@ -198,6 +198,7 @@
   function renderCfg() {
     const l = layouts[cfg.layout];
     stage.classList.toggle('is-blueprint', cfg.view === 'blueprint');
+    const vc = $('#cfg-vc'); if (vc) vc.hidden = cfg.view === 'blueprint';
     const single = cfg.view === 'auto' && cfg.layout === '1x1';
     stage.classList.toggle('no-hs', !single);
     $('#stage-note').textContent = single ? 'Official image. Tap a + pin to inspect a detail.' : 'Official image, illustrative. Hotspots are available on the single-unit view.';
@@ -300,7 +301,7 @@
       if (/(extra|accessor|door|tunnel|\bled\b|light|side ?wall|window|puerta|tunel|luz|accesorio)/.test(q)) { parts.push(es ? 'Extras habituales: puertas con cremallera, túneles de conexión, luces LED y paredes laterales (con o sin ventanas).' : 'Popular extras: zip-in doors, connection tunnels, LED lights and side walls (with or without windows).'); }
       if (/(connect|unit|link|join|row|multiple|conectar|unir|varios)/.test(q) && !parts.length) { parts.push(es ? 'Puedes conectar varias unidades: 600 × 300, 900 × 300 o 600 × 600 cm. La altura se mantiene en 285 cm.' : 'You can connect several units: 600 × 300, 900 × 300 or 600 × 600 cm. Height stays 285 cm.'); actions.push(go(es ? 'Ver fila conectada' : 'See connected layouts', () => applyConfigurator('1x2', 'connected'))); }
       if (/(event|role|marathon|sport|exhibit|expo|trade|festival|activation|winter|ski|golf|first aid|vip|shop|merch|donde|use|used|feria|eventos|recommend)/.test(q) && !parts.length) {
-        parts.push(es ? 'Los escenarios del sitio (conceptos visuales): maratón y deporte, ferias, festivales, activaciones, deportes de invierno y golf. Y roles como puesto de primeros auxilios, sala VIP o tienda de merchandising.' : 'The site pictures it at marathon & sports, exhibitions, festivals, activations, winter sports and golf events (visual concepts), and in roles such as first aid post, VIP lounge or merch store.');
+        parts.push(es ? 'Los escenarios del sitio : maratón y deporte, ferias, festivales, activaciones, deportes de invierno y golf. Y roles como puesto de primeros auxilios, sala VIP o tienda de merchandising.' : 'The site pictures it at marathon & sports, exhibitions, festivals, activations, winter sports and golf events and in roles such as first aid post, VIP lounge or merch store.');
         actions.push(go(es ? 'Ver eventos' : 'See events', () => { location.hash = '#events'; }));
       }
       if (/(contact|phone|email|mail|address|breda|brochure|folder|pdf|contacto|telefono|direccion)/.test(q)) { parts.push('Creative Structures Holding B.V., Minervum 7049, 4817 ZL Breda, The Netherlands · +31 (0)76 2100401 · info@creativeairqbe.nl. Brochure: airqbe.com/wp-content/uploads/2021/12/CP004-4-Folder-AirQbe-A5-EN.pdf'); }

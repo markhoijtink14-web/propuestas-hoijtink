@@ -414,3 +414,47 @@ html.js .reveal.in { opacity: 1; transform: none; }
   html.js .reveal { opacity: 1; transform: none; transition: none; }
   .cover-img, .m-item img, .btn, .hotspot { transition: none; }
 }
+
+/* ---- Real photos first: typographic scenario cards + "Visual concept" labels on remaining renders ---- */
+.type-panel { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; padding: 26px 28px 28px; overflow: hidden; }
+.slide .type-panel { aspect-ratio: 4 / 3; }
+.slide img[src$="tradeshow-real.jpg"] { object-fit: contain; background: #fff; }
+.role-card .type-panel, .tp-square { aspect-ratio: 1 / 1; }
+.tp-43 { aspect-ratio: 4 / 3; }
+.tp-wide { aspect-ratio: 2000 / 877; }
+.tp-band { aspect-ratio: 2000 / 700; max-height: 72vh; padding: 40px max(20px, calc((100% - 1280px) / 2)); }
+.tp-black { background: var(--ink); color: #fff; }
+.tp-orange { background: var(--accent); color: #fff; }
+.tp-white { background: #fff; color: var(--ink); }
+.tp-kicker { font: 500 0.74rem var(--font-mono); letter-spacing: .14em; text-transform: uppercase; opacity: .85; }
+.tp-word { font: 700 clamp(2.2rem, 4.2vw, 3.6rem) var(--font-display); letter-spacing: -0.04em; line-height: 0.96; margin-top: auto; }
+.role-card .tp-word { font-size: clamp(2rem, 3vw, 2.6rem); }
+.tp-wide .tp-word, .tp-band .tp-word { font-size: clamp(2.6rem, 7vw, 6.4rem); }
+.tp-rule { display: block; width: 64px; height: 6px; background: var(--accent); }
+.tp-orange .tp-rule { background: #fff; }
+.tp-black .tp-rule { background: var(--accent); }
+.street-grid .type-panel { border: 1px solid var(--line-dark); }
+
+.vc-label { position: absolute; z-index: 4; top: 12px; left: 12px; background: var(--ink); color: #fff; font: 500 0.66rem var(--font-mono); letter-spacing: .12em; text-transform: uppercase; padding: 5px 9px; border-radius: 999px; pointer-events: none; }
+.vc-label[hidden] { display: none; }
+.cover-stage .vc-label { background: var(--ink); }
+.photo-stage .vc-label { top: 40px; left: auto; right: 12px; }
+
+/* Remaining renders kept small */
+.cover-stage { max-width: 400px; }
+.vc-fig { position: relative; }
+.base-equation .vc-fig img { width: min(300px, 80%); margin: 0 auto; }
+.variants .vc-fig img { width: 70%; margin: 0 auto; }
+.variants .vc-label, .base-equation .vc-label { font-size: 0.58rem; padding: 4px 7px; top: 8px; left: 8px; }
+.photo-stage > img, .photo-stage .hotspots { transform: scale(.74); transform-origin: 50% 52%; }
+.photo-stage.is-blueprint > img { transform: none; }
+.photo-stage.is-blueprint > img { padding: 44px 24px 24px; }
+
+.photo-stage .hotspots { position: absolute; inset: 0; pointer-events: none; }
+.photo-stage .hotspot { pointer-events: auto; }
+
+@media (max-width: 700px) {
+  .tp-band { aspect-ratio: auto; min-height: 300px; padding: 28px 20px 32px; }
+  .tp-band .tp-word { font-size: 2.6rem; }
+  .tp-wide { aspect-ratio: 4 / 3; }
+}
