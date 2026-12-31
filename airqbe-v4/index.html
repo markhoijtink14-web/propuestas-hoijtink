@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AirQ’be — Make every event unmistakably yours. · Creative Structures</title>
+  <meta name="description" content="A customizable inflatable event stand designed to bring your brand to life across events. 3 x 3 m, up in about ten minutes, by Creative Structures Breda.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/AirQbe-Logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="AirQ'be home">
+        <img src="assets/img/AirQbe-Logo.svg" alt="AirQ'be" width="248" height="54">
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="#covers">Covers</a>
+        <a href="#events">Events</a>
+        <a href="#roles">Roles</a>
+        <a href="#configurator">Configurator</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#details">Details</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-accent btn-sm" href="#quote">Request a quote</a>
+        <button class="mobile-toggle" id="mobile-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <a class="sticky-quote" id="sticky-quote" href="#quote">Request a quote</a>
+
+  <main id="main">
+    <!-- 2. HERO -->
+    <section class="hero" id="top">
+      <div class="container">
+        <h1 class="hero-title">Make every event <span class="accent">unmistakably yours.</span></h1>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-sub">A customizable inflatable event stand designed to bring your brand to life across events.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-accent" href="#quote">Get your AirQ’be</a>
+              <a class="btn btn-ghost" href="#covers">See it in action</a>
+            </div>
+            <dl class="hero-facts">
+              <div><dt>Size</dt><dd>3 × 3 m</dd></div>
+              <div><dt>Setup</dt><dd>~10 min</dd></div>
+              <div><dt>Roof load</dt><dd>150 kg</dd></div>
+            </dl>
+          </div>
+          <figure class="hero-figure">
+            <img src="assets/img/cover-airqbe-blue.jpg" alt="AirQ'be inflatable event stand with a white AirQ'be cover, black corners and blue feet" width="1600" height="1600" fetchpriority="high">
+            <figcaption class="mono-label">FIG. 01 · White AirQ’be cover · 3 × 3 m</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. COVERS -->
+    <section class="covers" id="covers" aria-labelledby="covers-title">
+      <div class="covers-track" id="covers-track">
+        <div class="covers-sticky">
+          <div class="container covers-grid">
+            <div class="covers-copy">
+              <span class="mono-kicker">01 · Covers</span>
+              <h2 id="covers-title">One stand. Every event. Your brand.</h2>
+              <p class="covers-hint">Tap the stand to try another cover. (Or let the scroll do the work)</p>
+              <p class="lead">Bold enough to stop a crowd, light enough to fit in a car boot. The AirQ’be gives you a 3 x 3 metre branded presence that goes up in under ten minutes and goes wherever your next event takes you.</p>
+              <p class="cover-caption" aria-live="polite"><span class="mono-label" id="cover-count">01 / 05</span><strong id="cover-name">White AirQ’be cover</strong></p>
+              <div class="cover-thumbs" id="cover-thumbs" role="group" aria-label="Choose a cover">
+                <button type="button" class="cover-thumb active" data-i="0" aria-label="White AirQ’be cover" aria-pressed="true"><img src="assets/img/cover-airqbe-blue.jpg" alt="" width="1600" height="1600" loading="lazy"></button>
+                <button type="button" class="cover-thumb" data-i="1" aria-label="Red Coca-Cola cover" aria-pressed="false"><img src="assets/img/cover-cocacola.jpg" alt="" width="886" height="886" loading="lazy"></button>
+                <button type="button" class="cover-thumb" data-i="2" aria-label="Black Creative Structures cover" aria-pressed="false"><img src="assets/img/cover-cs-black.jpg" alt="" width="635" height="747" loading="lazy"></button>
+                <button type="button" class="cover-thumb" data-i="3" aria-label="Light grey base unit" aria-pressed="false"><img src="assets/img/base-grey.jpg" alt="" width="1600" height="1600" loading="lazy"></button>
+                <button type="button" class="cover-thumb" data-i="4" aria-label="Gradient cover" aria-pressed="false"><img src="assets/img/cover-airqbe-gradient.jpg" alt="" width="1600" height="1600" loading="lazy"></button>
+              </div>
+            </div>
+            <button type="button" class="cover-stage" id="cover-stage" aria-label="Show next cover">
+              <img class="cover-img is-on" src="assets/img/cover-airqbe-blue.jpg" alt="AirQ'be stand with the white AirQ'be cover" width="1600" height="1600">
+              <img class="cover-img" src="assets/img/cover-cocacola.jpg" alt="AirQ'be stand with a red Coca-Cola branded cover" width="886" height="886" loading="lazy" aria-hidden="true">
+              <img class="cover-img" src="assets/img/cover-cs-black.jpg" alt="AirQ'be stand with a black Creative Structures branded cover" width="635" height="747" loading="lazy" aria-hidden="true">
+              <img class="cover-img" src="assets/img/base-grey.jpg" alt="AirQ'be light grey base unit without a cover" width="1600" height="1600" loading="lazy" aria-hidden="true">
+              <img class="cover-img" src="assets/img/cover-airqbe-gradient.jpg" alt="AirQ'be stand with a white to blue gradient cover" width="1600" height="1600" loading="lazy" aria-hidden="true">
+              <span class="stage-tag mono-label">Tap · next cover</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EVENTS -->
+    <section class="section section-grey" id="events" aria-labelledby="events-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="mono-kicker">02 · Events</span>
+            <h2 id="events-title">Picture it at your next event.</h2>
+          </div>
+          <p class="section-note">One AirQ’be, very different stages. These scenes are visual concepts that show how the AirQ’be could look in your own setting.</p>
+        </div>
+        <div class="carousel" data-carousel="events">
+          <div class="carousel-track" tabindex="0" aria-label="Event scenes, scroll horizontally">
+            <article class="slide">
+              <img src="assets/img/render-city.jpg" alt="Visual concept of an AirQ'be stand on a city plaza, used here to picture a marathon finish area" width="2000" height="1435" loading="lazy">
+              <div class="slide-body"><span class="mono-label">Marathon &amp; Sports</span><h3>Own the finish line</h3></div>
+            </article>
+            <article class="slide">
+              <img src="assets/img/visual-airqbe-connect2-scaled.jpg" alt="Visual concept of connected blue AirQ'be units in an exhibition hall" width="2560" height="1123" loading="lazy">
+              <div class="slide-body"><span class="mono-label">Exhibitions</span><h3>Stand out on the show floor.</h3><p>Skip the build days. One person sets up a custom architectural booth in about ten minutes</p></div>
+            </article>
+            <article class="slide">
+              <img src="assets/img/black-row.jpg" alt="Visual concept of a row of black connected AirQ'be units, picturing a festival meeting point" width="2000" height="877" loading="lazy">
+              <div class="slide-body"><span class="mono-label">Festivals</span><h3>Become the meeting point.</h3><p>Create shade and a sheltered place for people to hang out</p></div>
+            </article>
+            <article class="slide">
+              <img src="assets/img/banner-city.jpg" alt="Visual concept of an AirQ'be stand on a city plaza with a visitor walking in" width="2000" height="1220" loading="lazy">
+              <div class="slide-body"><span class="mono-label">Activations</span><h3>Pop up anywhere.</h3><p>Sampling, branches, street marketing or sales point</p></div>
+            </article>
+            <article class="slide">
+              <img src="assets/img/cover-airqbe-gradient.jpg" alt="AirQ'be stand with a white and blue gradient cover, used to picture a winter sports setting" width="1600" height="1600" loading="lazy">
+              <div class="slide-body"><span class="mono-label">Winter sports</span><h3>Peak visibility.</h3><p>At the foot of the slopes or at the top of a run</p></div>
+            </article>
+            <article class="slide">
+              <img src="assets/img/cover-cs-grey-outdoor.jpg" alt="Black Creative Structures branded AirQ'be stand in a green park with a person standing next to it" width="1867" height="881" loading="lazy">
+              <div class="slide-body"><span class="mono-label">Golf</span><h3>Hospitality on the green.</h3><p>A striking welcome point by the first tee</p></div>
+            </article>
+          </div>
+          <div class="carousel-ui">
+            <div class="dots" role="group" aria-label="Event slides"></div>
+            <div class="arrows">
+              <button type="button" class="arrow" data-dir="-1" aria-label="Previous event">&larr;</button>
+              <button type="button" class="arrow" data-dir="1" aria-label="Next event">&rarr;</button>
+            </div>
+          </div>
+        </div>
+        <p class="concept-note mono-label">All scenes are visual concepts, illustrated here with official AirQ’be imagery.</p>
+      </div>
+    </section>
+
+    <!-- 5. REAL -->
+    <section class="section" id="real" aria-labelledby="real-title">
+      <div class="container real-grid">
+        <figure class="real-figure reveal">
+          <img src="assets/img/tradeshow-real.jpg" alt="Real photo of a white AirQ'be with printed side panels inside an exhibition hall, visitors walking in" width="1080" height="1080" loading="lazy">
+          <figcaption class="mono-label">PHOTO · Exhibition hall · not a render</figcaption>
+        </figure>
+        <div class="real-copy reveal">
+          <span class="mono-kicker">03 · In the field</span>
+          <h2 id="real-title">Not a render. <span class="accent">The real thing.</span></h2>
+          <p class="lead">The AirQ’be at work and ready for tour. A base unit with one cover design, complete on every side and visitors walking straight in.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ROLES -->
+    <section class="section section-grey" id="roles" aria-labelledby="roles-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="mono-kicker">04 · Roles</span>
+            <h2 id="roles-title">One stand. Many roles.</h2>
+          </div>
+          <p class="section-note">The same AirQ’be can be a first aid post in the morning and a VIP lounge in the afternoon. Here are some of the roles it can take on. All scenes are visual concepts.</p>
+        </div>
+        <div class="carousel" data-carousel="roles">
+          <div class="carousel-track" tabindex="0" aria-label="Roles, scroll horizontally">
+            <article class="role-card"><img src="assets/img/base-grey.jpg" alt="Light grey AirQ'be base unit, picturing a first aid post" width="1600" height="1600" loading="lazy"><div class="role-body"><span class="mono-label">Role 01 / 07</span><h3>First aid post</h3></div></article>
+            <article class="role-card"><img src="assets/img/cover-airqbe-gradient.jpg" alt="AirQ'be with a white and blue gradient cover, picturing a sales point at the summit" width="1600" height="1600" loading="lazy"><div class="role-body"><span class="mono-label">Role 02 / 07</span><h3>Sales point at the summit</h3></div></article>
+            <article class="role-card"><img src="assets/img/cover-cs-black.jpg" alt="AirQ'be with a black Creative Structures cover, picturing a VIP lounge" width="635" height="747" loading="lazy"><div class="role-body"><span class="mono-label">Role 03 / 07</span><h3>VIP lounge</h3></div></article>
+            <article class="role-card"><img src="assets/img/cover-cs-grey-person.jpg" alt="Black AirQ'be with a person standing beside it, picturing an officials post" width="776" height="857" loading="lazy"><div class="role-body"><span class="mono-label">Role 04 / 07</span><h3>Officials post</h3></div></article>
+            <article class="role-card"><img src="assets/img/banner-city.jpg" alt="AirQ'be on a city plaza, picturing a meeting point" width="2000" height="1220" loading="lazy"><div class="role-body"><span class="mono-label">Role 05 / 07</span><h3>Meeting point</h3></div></article>
+            <article class="role-card"><img src="assets/img/sidewall-1.jpg" alt="AirQ'be with a side wall fitted, picturing a shop on the boulevard" width="1600" height="1600" loading="lazy"><div class="role-body"><span class="mono-label">Role 06 / 07</span><h3>Shop on the boulevard</h3></div></article>
+            <article class="role-card"><img src="assets/img/cover-cocacola.jpg" alt="Red Coca-Cola branded AirQ'be, picturing a merch store at the beach stadium" width="886" height="886" loading="lazy"><div class="role-body"><span class="mono-label">Role 07 / 07</span><h3>Merch store at the beach stadium</h3></div></article>
+          </div>
+          <div class="carousel-ui">
+            <div class="dots" role="group" aria-label="Role cards"></div>
+            <div class="arrows">
+              <button type="button" class="arrow" data-dir="-1" aria-label="Previous role">&larr;</button>
+              <button type="button" class="arrow" data-dir="1" aria-label="Next role">&rarr;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FOOD AND DRINK STREET -->
+    <section class="section section-black" aria-labelledby="street-title">
+      <div class="container street-grid">
+        <div class="reveal">
+          <span class="mono-kicker on-dark">05 · Connected</span>
+          <h2 id="street-title">A full food and drink street</h2>
+        </div>
+        <figure class="reveal">
+          <img src="assets/img/connected-visual.jpg" alt="Several blue and white AirQ'be units connected in a row inside an exhibition hall, a visitor walking past" width="2000" height="877" loading="lazy">
+          <figcaption class="mono-label">Visual concept · connected units</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 8. FOUR STANDS -->
+    <section class="startline" aria-labelledby="start-title">
+      <div class="container reveal">
+        <h2 id="start-title">Four stands. <span class="accent">One start line.</span></h2>
+      </div>
+      <figure class="bleed reveal">
+        <img src="assets/img/black-row.jpg" alt="A row of black AirQ'be units connected side by side" width="2000" height="877" loading="lazy">
+      </figure>
+    </section>
+
+    <!-- 9. STAND OUT / BLEND IN -->
+    <section class="section" aria-labelledby="blend-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="blend-title">Stand out. <span class="accent">Or blend in.</span></h2>
+        </div>
+        <div class="duo">
+          <figure class="reveal">
+            <img src="assets/img/render-city.jpg" alt="Official visual of the AirQ'be stand on a city plaza between glass towers" width="2000" height="1435" loading="lazy">
+            <figcaption><span class="mono-label">Visual</span><strong>In the city</strong></figcaption>
+          </figure>
+          <figure class="reveal">
+            <img src="assets/img/cover-cs-grey-outdoor.jpg" alt="Black Creative Structures branded AirQ'be stand outdoors in a park with trees" width="1867" height="881" loading="lazy">
+            <figcaption><span class="mono-label">Visual</span><strong>On the golf course</strong></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. SAME BASE -->
+    <section class="section section-grey" aria-labelledby="base-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="base-title">Same base. <span class="accent">New story.</span></h2>
+        </div>
+        <div class="base-equation reveal">
+          <figure>
+            <img src="assets/img/base-grey.jpg" alt="The AirQ'be base unit in light grey" width="1600" height="1600" loading="lazy">
+            <figcaption><span class="mono-label">Part 1</span><strong>The base unit</strong></figcaption>
+          </figure>
+          <span class="plus" aria-hidden="true">+</span>
+          <figure>
+            <img src="assets/img/cover-airqbe-blue.jpg" alt="The same base unit wearing a white AirQ'be cover" width="1600" height="1600" loading="lazy">
+            <figcaption><span class="mono-label">Part 2</span><strong>Your cover</strong></figcaption>
+          </figure>
+        </div>
+        <div class="variants reveal">
+          <figure><img src="assets/img/cover-cocacola.jpg" alt="Red Coca-Cola cover variant" width="886" height="886" loading="lazy"></figure>
+          <figure><img src="assets/img/cover-cs-black.jpg" alt="Black Creative Structures cover variant" width="635" height="747" loading="lazy"></figure>
+          <figure><img src="assets/img/cover-airqbe-gradient.jpg" alt="Gradient cover variant" width="1600" height="1600" loading="lazy"></figure>
+          <figure><img src="assets/img/base-black.jpg" alt="Carbon black base unit without a cover" width="1600" height="1600" loading="lazy"></figure>
+        </div>
+        <div class="ceiling reveal">
+          <img src="assets/img/usp-print-inside.jpg" alt="Close-up of the inside ceiling of an AirQ'be carrying the AirQ'be logo print" width="1400" height="1400" loading="lazy">
+          <p class="ceiling-line">Even the ceiling inside can carry your print.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. CONFIGURATOR -->
+    <section class="section section-black" id="configurator" aria-labelledby="cfg-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="mono-kicker on-dark">06 · Configurator</span>
+            <h2 id="cfg-title">Build your setup.</h2>
+          </div>
+          <p class="section-note">Switch layouts, base colour and cover on the real AirQ’be photos, tap the + pins to inspect details, then prepare your brief.</p>
+        </div>
+
+        <div class="studio-grid">
+          <div class="studio-stage">
+            <div class="view-tabs" role="group" aria-label="Photo view">
+              <button class="view-tab active" type="button" data-view="auto" aria-pressed="true">Real setup</button>
+              <button class="view-tab" type="button" data-view="roof" aria-pressed="false">Roof load</button>
+              <button class="view-tab" type="button" data-view="connected" aria-pressed="false">Connected</button>
+              <button class="view-tab" type="button" data-view="blueprint" aria-pressed="false">Technical drawing</button>
+            </div>
+
+            <div class="photo-stage" id="photo-stage">
+              <div class="ruler-top" aria-hidden="true">
+                <span class="ruler-line"></span>
+                <span class="ruler-pill" id="dim-width-badge">WIDTH · 300 cm</span>
+                <span class="ruler-line"></span>
+              </div>
+              <div class="ruler-bottom-left" aria-hidden="true">
+                <span class="ruler-pill" id="dim-height-badge">H · 285 cm (opening 232 cm)</span>
+              </div>
+
+              <img id="cfg-photo" src="assets/img/cover-airqbe-blue.jpg" alt="AirQ'be configuration preview, single unit with white AirQ'be cover" width="1600" height="1600" loading="lazy">
+
+              <div class="hotspots" id="hotspots">
+                <button type="button" class="hotspot active" style="top:19%; left:50%;" data-hs="roof" aria-label="Inspect: 150 kg roof"><span>+</span></button>
+                <button type="button" class="hotspot" style="top:40%; left:50%;" data-hs="ceiling" aria-label="Inspect: ceiling print"><span>+</span></button>
+                <button type="button" class="hotspot" style="top:62%; left:50%;" data-hs="arch" aria-label="Inspect: opening height"><span>+</span></button>
+                <button type="button" class="hotspot" style="top:52%; left:22%;" data-hs="velcro" aria-label="Inspect: velcro connection"><span>+</span></button>
+                <button type="button" class="hotspot" style="top:84%; left:70%;" data-hs="feet" aria-label="Inspect: reinforced feet"><span>+</span></button>
+              </div>
+
+              <div class="mini-plan" aria-hidden="true">
+                <small id="dim-depth-badge">DEPTH · 300 cm</small>
+                <div class="mini-grid" id="cube-grid"></div>
+              </div>
+            </div>
+            <p class="stage-note mono-label" id="stage-note">Official image. Hotspots are available on the single-unit view.</p>
+
+            <div class="hs-inspector" aria-live="polite">
+              <img id="hs-img" src="assets/img/usp-roof.jpg" alt="Close-up of the AirQ'be roof" width="1400" height="1400" loading="lazy">
+              <div>
+                <span class="mono-label on-dark">Hotspot inspector · tap any + pin</span>
+                <strong id="hs-title">150 kg roof load</strong>
+                <p id="hs-desc">The roof carries up to 150 kg: lights, signage, speakers or even a scooter on top.</p>
+              </div>
+            </div>
+
+            <div class="studio-metrics">
+              <div><span>Outside dimensions</span><strong id="cfg-dims">300 × 300 × 285 cm</strong></div>
+              <div><span>Floor area</span><strong id="cfg-area">9 m²</strong></div>
+              <div><span>Installation</span><strong id="cfg-setup">1 person, about 10 min (single unit)</strong></div>
+            </div>
+          </div>
+
+          <div class="studio-panel">
+            <div class="ctrl-group">
+              <span class="mono-label on-dark">01 · Layout</span>
+              <div class="ctrl-row" role="group" aria-label="Layout">
+                <button class="ctrl-btn active" type="button" data-layout="1x1" aria-pressed="true">1 × 1 · 300 × 300 cm</button>
+                <button class="ctrl-btn" type="button" data-layout="1x2" aria-pressed="false">1 × 2 · 600 × 300 cm</button>
+                <button class="ctrl-btn" type="button" data-layout="1x3" aria-pressed="false">1 × 3 · 900 × 300 cm</button>
+                <button class="ctrl-btn" type="button" data-layout="2x2" aria-pressed="false">2 × 2 · 600 × 600 cm</button>
+              </div>
+            </div>
+
+            <div class="ctrl-group">
+              <span class="mono-label on-dark">02 · Base colour</span>
+              <div class="ctrl-row" role="group" aria-label="Base colour">
+                <button class="ctrl-btn active" type="button" data-frame="black" aria-pressed="true">Carbon Black</button>
+                <button class="ctrl-btn" type="button" data-frame="grey" aria-pressed="false">Light Grey</button>
+              </div>
+            </div>
+
+            <div class="ctrl-group">
+              <span class="mono-label on-dark">03 · Cover</span>
+              <div class="cover-select" role="group" aria-label="Cover">
+                <button type="button" class="cover-opt" data-cover="none" aria-pressed="false"><img src="assets/img/base-black.jpg" alt="" width="1600" height="1600" loading="lazy"><span>Bare base</span></button>
+                <button type="button" class="cover-opt active" data-cover="airqbe" aria-pressed="true"><img src="assets/img/cover-airqbe-blue.jpg" alt="" width="1600" height="1600" loading="lazy"><span>AirQ’be white</span></button>
+                <button type="button" class="cover-opt" data-cover="cocacola" aria-pressed="false"><img src="assets/img/cover-cocacola.jpg" alt="" width="886" height="886" loading="lazy"><span>Coca-Cola red</span></button>
+                <button type="button" class="cover-opt" data-cover="cs" aria-pressed="false"><img src="assets/img/cover-cs-black.jpg" alt="" width="635" height="747" loading="lazy"><span>CS black</span></button>
+                <button type="button" class="cover-opt" data-cover="gradient" aria-pressed="false"><img src="assets/img/cover-airqbe-gradient.jpg" alt="" width="1600" height="1600" loading="lazy"><span>Gradient</span></button>
+              </div>
+              <p class="ctrl-hint">Base colour shows on the bare base unit. Covers are adhesive print polyester, fully brandable.</p>
+            </div>
+
+            <div class="ctrl-group">
+              <span class="mono-label on-dark">04 · Popular extras</span>
+              <div class="ctrl-checks">
+                <label class="ctrl-check"><input type="checkbox" id="opt-doors"> <span>Zip-in doors</span></label>
+                <label class="ctrl-check"><input type="checkbox" id="opt-tunnels"> <span>Connection tunnels</span></label>
+                <label class="ctrl-check"><input type="checkbox" id="opt-led"> <span>LED lights</span></label>
+                <label class="ctrl-check"><input type="checkbox" id="opt-walls"> <span>Side walls (with or without windows)</span></label>
+                <label class="ctrl-check"><input type="checkbox" id="opt-box"> <span>Transport box</span></label>
+              </div>
+            </div>
+
+            <form class="studio-form" id="cfg-quote-form" novalidate>
+              <span class="mono-label on-dark">05 · Quote brief for this exact setup</span>
+              <label class="sr-only" for="cfg-spec-readonly">Your configuration</label>
+              <input type="text" id="cfg-spec-readonly" class="spec-ro" readonly value="">
+              <div class="form-2col">
+                <div><label class="sr-only" for="cfg-name">Your name</label><input type="text" id="cfg-name" placeholder="Your name"></div>
+                <div><label class="sr-only" for="cfg-email">Email</label><input type="email" id="cfg-email" placeholder="Work email"></div>
+              </div>
+              <div class="form-2col">
+                <div><label class="sr-only" for="cfg-sector">Event type</label>
+                <select id="cfg-sector">
+                  <option>Marathon &amp; Sports</option>
+                  <option>Exhibitions</option>
+                  <option>Festivals</option>
+                  <option>Activations</option>
+                  <option>Winter sports</option>
+                  <option>Golf</option>
+                  <option>Other</option>
+                </select></div>
+                <div><label class="sr-only" for="cfg-city">City / Country</label><input type="text" id="cfg-city" placeholder="City / Country"></div>
+              </div>
+              <div class="form-btns">
+                <button class="btn btn-accent" type="submit">Prepare quote brief</button>
+                <button class="btn btn-ghost-dark" type="button" id="cfg-ask-bot">Ask the specialist</button>
+              </div>
+              <div class="form-status" id="cfg-form-status" role="status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. BUILT TO GO EVERYWHERE -->
+    <section class="section" id="everywhere" aria-labelledby="go-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="go-title">Built to go <span class="accent">everywhere.</span></h2>
+        </div>
+        <div class="go-grid reveal">
+          <div class="go-item"><span class="mono-label">01</span><h3>Up in 10 minutes</h3><p>One person is enough.</p></div>
+          <div class="go-item"><span class="mono-label">02</span><h3>Fits in a car boot</h3><p>Packs neatly into any car trunk.</p></div>
+          <div class="go-item"><span class="mono-label">03</span><h3>Made for outdoors</h3><p>UV resistant, waterproof and wind resistant.</p></div>
+          <div class="go-item"><span class="mono-label">04</span><h3>Connectable</h3><p>Connect multiple AirQ’be’s.</p></div>
+        </div>
+
+        <div class="steps reveal">
+          <ol class="steps-grid">
+            <li class="step"><span class="mono-label">Step 1</span><img src="assets/img/Stap1-Opbouw-Tekengebied-1-v2.svg" alt="Illustration: roll the AirQ'be out" width="321" height="378" loading="lazy"><h3>Roll it out</h3></li>
+            <li class="step"><span class="mono-label">Step 2</span><img src="assets/img/Stap2-Opbouw-Tekengebied-1-v2.svg" alt="Illustration: fold it open with the legs facing upward" width="321" height="378" loading="lazy"><h3>Fold it open with the legs facing upward</h3></li>
+            <li class="step"><span class="mono-label">Step 3</span><img src="assets/img/Stap3-Opbouw-Tekengebied-1-v2.svg" alt="Illustration: inflate the ceiling and turn it upside down" width="321" height="378" loading="lazy"><h3>Inflate the ceiling and turn it upside down</h3></li>
+            <li class="step"><span class="mono-label">Step 4</span><img src="assets/img/Stap4-Opbouw-Tekengebied-1-v2.svg" alt="Illustration: inflate the legs and help it up" width="321" height="378" loading="lazy"><h3>Inflate legs and help it up</h3></li>
+          </ol>
+          <figure class="steps-photo">
+            <img src="assets/img/installation-legs.jpg" alt="Real photo of the inflatable legs of an AirQ'be being set up by one person" width="1207" height="611" loading="lazy">
+            <figcaption class="mono-label">PHOTO · Setting up the legs</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. GALLERY -->
+    <section class="section section-grey" id="gallery" aria-labelledby="gal-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="mono-kicker">07 · Gallery</span>
+            <h2 id="gal-title">The AirQ’be, up close.</h2>
+          </div>
+          <p class="section-note">Official product shots, connected units, the trade-show photo, details, side walls, transport and installation. Click any photo to enlarge.</p>
+        </div>
+        <div class="masonry" id="masonry">
+          <button type="button" class="m-item" data-cap="Real photo: AirQ'be in an exhibition hall"><img src="assets/img/tradeshow-real.jpg" alt="Real photo of a white AirQ'be with printed side panels in an exhibition hall" width="1080" height="1080" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Carbon black base unit"><img src="assets/img/base-black.jpg" alt="Carbon black AirQ'be base unit in the studio" width="1600" height="1600" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Connected units in an exhibition hall"><img src="assets/img/connected-black.jpg" alt="Several black and blue AirQ'be units connected in an exhibition hall" width="2000" height="877" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="White AirQ'be cover"><img src="assets/img/cover-airqbe-blue.jpg" alt="AirQ'be with a white cover, black corners and blue feet" width="1600" height="1600" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Roof load: a scooter on the roof"><img src="assets/img/roof-loaded-scooter.jpg" alt="A scooter standing on the roof of an AirQ'be, showing the 150 kg roof load" width="1264" height="1600" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Light grey base unit"><img src="assets/img/base-grey.jpg" alt="Light grey AirQ'be base unit in the studio" width="1600" height="1600" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Detail: air valve"><img src="assets/img/usp-valves.jpg" alt="Close-up of an air valve on an AirQ'be leg" width="1400" height="1400" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Coca-Cola branded cover"><img src="assets/img/cover-cocacola.jpg" alt="Red Coca-Cola branded AirQ'be cover" width="886" height="886" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Installation: setting up the legs"><img src="assets/img/installation-legs.jpg" alt="Real photo of the inflatable legs being set up" width="1207" height="611" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Detail: reinforced feet"><img src="assets/img/usp-feet.jpg" alt="Close-up of a reinforced foot of the AirQ'be" width="1400" height="1400" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="A row of black units"><img src="assets/img/black-row.jpg" alt="A row of black AirQ'be units connected side by side" width="2000" height="877" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Black Creative Structures cover"><img src="assets/img/cover-cs-black.jpg" alt="AirQ'be with a black Creative Structures branded cover" width="635" height="747" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Detail: mounting hook"><img src="assets/img/usp-hooks.jpg" alt="Close-up of a mounting hook on the AirQ'be" width="1400" height="1400" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Visual: AirQ'be in the city"><img src="assets/img/render-city.jpg" alt="Official visual of the AirQ'be stand on a city plaza" width="2000" height="1435" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Side walls"><img src="assets/img/sidewall-1.jpg" alt="AirQ'be with a side wall fitted" width="1600" height="1600" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Gradient cover"><img src="assets/img/cover-airqbe-gradient.jpg" alt="AirQ'be with a white to blue gradient cover" width="1600" height="1600" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Detail: velcro connection"><img src="assets/img/usp-velcro.jpg" alt="Close-up of the velcro connection between two units" width="1400" height="1400" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Black stand with a visitor outdoors"><img src="assets/img/cover-cs-grey-outdoor.jpg" alt="Black Creative Structures AirQ'be in a park with a person next to it" width="1867" height="881" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Side wall variant"><img src="assets/img/sidewall-2.jpg" alt="AirQ'be with a second side wall variant" width="1600" height="1600" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Transport box"><img src="assets/img/transportbox.jpg" alt="Wooden transport box on wheels for the AirQ'be" width="1200" height="1200" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Detail: roof and print"><img src="assets/img/usp-roof.jpg" alt="Close-up of the AirQ'be roof corner with a print" width="1400" height="1400" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Black stand with a person, 10 minutes installation"><img src="assets/img/cover-cs-grey-person.jpg" alt="Black Creative Structures AirQ'be with a person standing beside it" width="776" height="857" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Connected units, blue covers"><img src="assets/img/connected-visual.jpg" alt="Connected blue AirQ'be units in an exhibition hall" width="2000" height="877" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Detail: print inside the ceiling"><img src="assets/img/usp-print-inside.jpg" alt="Inside ceiling of the AirQ'be carrying a print" width="1400" height="1400" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="OV-10 electric blower"><img src="assets/img/ov10-blower.jpg" alt="OV-10 electric blower with hose" width="1000" height="1000" loading="lazy"></button>
+          <button type="button" class="m-item" data-cap="Features overview"><img src="assets/img/features-overview.jpg" alt="Diagram of AirQ'be features: roof load, mounting hooks, air valves, velcro connection, reinforced feet" width="665" height="826" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. TESTIMONIALS + FEATURES -->
+    <section class="section" aria-labelledby="voices-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="mono-kicker">08 · Clients</span>
+            <h2 id="voices-title">Straight from <span class="accent">clients.</span></h2>
+          </div>
+        </div>
+        <div class="quotes reveal">
+          <blockquote class="quote">
+            <p>“Creative Products have offered 100’s of our clients a visually beautiful canvas to present their products. From Caterpillar to Vodacom, Huawei, Cannondale etc who have used our products multiple times to activate their brands successfully. … rapidly deployed with small manpower and low logistics.”</p>
+            <footer><strong>Paul van der Riet</strong><span>Creative Event Solutions, Cape Town, South Africa</span></footer>
+          </blockquote>
+          <blockquote class="quote">
+            <p>“Yes, very happy with our structure. Good looking and easier than you think to put up and take down. Worth every bit of the investment.”</p>
+            <footer><strong>Robert Colegate</strong><span>GP Sail, London, United Kingdom</span></footer>
+          </blockquote>
+        </div>
+        <div class="features reveal">
+          <div class="feature"><h3>Top quality</h3><p>UV resistant, waterproof, flame retardant and wind resistant.</p></div>
+          <div class="feature"><h3>Flexible</h3><p>One base unit, many cover designs.</p></div>
+          <div class="feature"><h3>Fast and easy installation</h3><p>One person, about 10 minutes.</p></div>
+          <div class="feature"><h3>Connectable</h3><p>Connect multiple AirQ’be’s.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. DETAILS -->
+    <section class="section section-grey" id="details" aria-labelledby="details-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="mono-kicker">09 · Specifications</span>
+            <h2 id="details-title">The details</h2>
+          </div>
+        </div>
+        <div class="details-grid">
+          <table class="spec-table reveal">
+            <caption class="sr-only">AirQ’be specifications</caption>
+            <tbody>
+              <tr><th scope="row">Outside dimensions</th><td>300 x 300 x 285 cm (W x D x H)</td></tr>
+              <tr><th scope="row">Opening height</th><td>232 cm</td></tr>
+              <tr><th scope="row">Roof load</th><td>150 kg</td></tr>
+              <tr><th scope="row">Operating temperature</th><td>−20 °C to +70 °C</td></tr>
+              <tr><th scope="row">Wind limit</th><td>Max. wind force 6 (Beaufort scale)</td></tr>
+              <tr><th scope="row">Base unit</th><td>Drop stitch (8 cm), carbon fibre finish in light grey</td></tr>
+              <tr><th scope="row">Cover</th><td>Adhesive print polyester, fully brandable</td></tr>
+              <tr><th scope="row">Solid details</th><td>5 air valves, lashing blocks, velcro connection, reinforced feet</td></tr>
+              <tr><th scope="row">Installation</th><td>1 person, about 10 minutes</td></tr>
+              <tr><th scope="row">Popular extras</th><td>Zip-in doors, connection tunnels, LED lights, side walls (with or without windows)</td></tr>
+            </tbody>
+          </table>
+          <div class="drawings reveal">
+            <figure><img src="assets/img/drawing-1.png" alt="Technical line drawing of the assembled AirQ'be with dimensions" width="657" height="715" loading="lazy"><figcaption class="mono-label">Drawing 1 · Assembled</figcaption></figure>
+            <figure><img src="assets/img/drawing-2.png" alt="Technical line drawing of the AirQ'be leg structure with dimensions" width="657" height="715" loading="lazy"><figcaption class="mono-label">Drawing 2 · Structure</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 16. 150 KG -->
+    <section class="section section-black" aria-labelledby="load-title">
+      <div class="container load-grid">
+        <div class="load-copy reveal">
+          <span class="mono-kicker on-dark">10 · Roof load</span>
+          <h2 id="load-title">Up to 150 kg on the roof.</h2>
+          <div class="count" aria-live="off"><span id="count-num" data-target="150">150</span><span class="count-unit">kg</span></div>
+          <p class="lead on-dark">Lights, signage, speakers or a scooter. The roof is built to carry it.</p>
+        </div>
+        <figure class="reveal">
+          <img src="assets/img/roof-loaded-scooter.jpg" alt="A scooter standing on the roof of an AirQ'be, proving the 150 kg roof load" width="1264" height="1600" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 17. QUOTE -->
+    <section class="quote-section" id="quote" aria-labelledby="quote-title">
+      <div class="quote-hero">
+        <div class="container quote-hero-inner">
+          <h2 id="quote-title">Get your AirQ’be.</h2>
+          <a class="btn btn-black" href="#quote-form">Request a quote</a>
+        </div>
+      </div>
+      <div class="container quote-body">
+        <div class="quote-left">
+          <h3 class="quote-tagline">One stand. Every event. Your brand.</h3>
+          <div class="cs-note">
+            <span class="mono-label">CREATIVE STRUCTURES</span>
+            <p>AirQ’be is a product designed and built by Creative Structures, a global leader in designing and producing premium tent structures, furniture and flooring for the hospitality, sports and event industries.</p>
+          </div>
+        </div>
+        <form class="quote-form" id="quote-form" novalidate>
+          <div class="form-2col">
+            <div><label for="q-name">Name</label><input type="text" id="q-name" autocomplete="name"></div>
+            <div><label for="q-company">Company</label><input type="text" id="q-company" autocomplete="organization"></div>
+          </div>
+          <div class="form-2col">
+            <div><label for="q-email">Email</label><input type="email" id="q-email" autocomplete="email"></div>
+            <div><label for="q-type">Event type</label>
+              <select id="q-type">
+                <option>Marathon &amp; Sports</option>
+                <option>Exhibitions</option>
+                <option>Festivals</option>
+                <option>Activations</option>
+                <option>Winter sports</option>
+                <option>Golf</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div><label for="q-msg">Message</label><textarea id="q-msg" rows="4"></textarea></div>
+          <button class="btn btn-black" type="submit">Request a quote</button>
+          <div class="form-status" id="q-status" role="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/img/AirQbe-Logo.svg" alt="AirQ'be" width="248" height="54" loading="lazy">
+        <p>Make every event unmistakably yours.</p>
+      </div>
+      <div>
+        <span class="mono-label on-dark">Creative Structures</span>
+        <p>Creative Structures Holding B.V.<br>Minervum 7049<br>4817 ZL Breda, The Netherlands</p>
+      </div>
+      <div>
+        <span class="mono-label on-dark">Contact</span>
+        <p><a href="tel:+31762100401">+31 (0)76 2100401</a><br><a href="mailto:info@creativeairqbe.nl">info@creativeairqbe.nl</a></p>
+      </div>
+      <div>
+        <span class="mono-label on-dark">Documentation</span>
+        <p><a href="https://airqbe.com/wp-content/uploads/2021/12/CP004-4-Folder-AirQbe-A5-EN.pdf" target="_blank" rel="noopener">Official brochure (PDF)</a><br><a href="#configurator">Configurator</a><br><a href="#details">The details</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© AirQ’be · Creative Structures Holding B.V.</span>
+      <span>Concept demo · Hoijtink Digital</span>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close photo viewer">&times;</button>
+    <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Previous photo">&larr;</button>
+    <figure class="lb-fig">
+      <img id="lb-img" alt="" width="1600" height="1600">
+      <figcaption id="lb-cap" class="mono-label on-dark"></figcaption>
+    </figure>
+    <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Next photo">&rarr;</button>
+  </div>
+
+  <!-- CHATBOT (rule-based, no generative AI) -->
+  <div class="chat-greeting" id="chat-greeting">
+    <strong><span class="online-dot"></span>AirQ’be Specialist</strong>
+    Ask about sizes, covers or the 150 kg roof
+  </div>
+  <button class="chat-fab" id="chat-fab" type="button" aria-label="Open AirQ'be specialist chat" aria-expanded="false" aria-controls="advisor-box">
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M4 4h16v12H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+  </button>
+
+  <aside class="advisor-box" id="advisor-box" aria-label="AirQ'be specialist chat">
+    <div class="advisor-head">
+      <div class="advisor-head-title">
+        <span class="online-dot"></span>
+        <div><strong>AirQ’be Specialist</strong><small>Instant answers · EN / ES</small></div>
+      </div>
+      <div class="advisor-head-btns">
+        <button id="advisor-reset" type="button" aria-label="Reset chat" title="Reset chat">&#8634;</button>
+        <button id="advisor-close" type="button" aria-label="Close chat" title="Close">&times;</button>
+      </div>
+    </div>
+    <div class="advisor-log" id="advisor-log" aria-live="polite"></div>
+    <div class="advisor-chips"></div>
+    <form class="advisor-form" id="advisor-form">
+      <label class="sr-only" for="advisor-input">Your question</label>
+      <input type="text" id="advisor-input" placeholder="Ask about specs, covers, events..." autocomplete="off" required>
+      <button type="submit">Send</button>
+    </form>
+  </aside>
+
+  <script src="app.js?v=4"></script>
+</body>
+</html>
