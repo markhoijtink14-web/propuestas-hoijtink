@@ -25,7 +25,13 @@
   /* ---------- Sticky quote button hides while the quote section is on screen ---------- */
   const sq = $('#sticky-quote'), quoteSec = $('#quote');
   if (sq && quoteSec && 'IntersectionObserver' in window) {
-    new IntersectionObserver(es => es.forEach(e => sq.classList.toggle('is-hidden', e.isIntersecting)), { threshold: 0.25 }).observe(quoteSec);
+    const heroSec = $('#top'), mq = window.matchMedia('(max-width: 700px)');
+    const state = { quote: false, hero: false };
+    const apply = () => sq.classList.toggle('is-hidden', state.quote || (state.hero && mq.matches));
+    new IntersectionObserver(es => es.forEach(e => { state.quote = e.isIntersecting; apply(); }), { threshold: 0.25 }).observe(quoteSec);
+    /* On mobile the fixed button would cover the hero photo, so it waits until the hero scrolls away */
+    if (heroSec) new IntersectionObserver(es => es.forEach(e => { state.hero = e.isIntersecting; apply(); }), { threshold: 0.05 }).observe(heroSec);
+    mq.addEventListener && mq.addEventListener('change', apply);
   }
 
   /* ---------- Cover viewer ---------- */
